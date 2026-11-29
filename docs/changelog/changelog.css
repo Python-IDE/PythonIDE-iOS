@@ -72,5 +72,22 @@ html.changelog-page {
 .changelog-release li p { margin: .2em 0 0; line-height: 1.6; white-space: pre-line; }
 .changelog-release strong { color: var(--ink); }
 
-:lang(zh) .changelog-release li::marker,
-:lang(ja) .changelog-release li::marker { content: counter(list-item) "、"; }
+.changelog-libraries { margin-top: 16px; border-top: 1px solid var(--line); }
+.changelog-libraries summary {
+  padding: 12px 0;
+  color: var(--ink);
+  font-weight: 600;
+  cursor: pointer;
+}
+.changelog-libraries ul {
+  margin: 0;
+  padding-inline-start: 1.35em;
+  columns: 15rem;
+  column-gap: 24px;
+  font-variant-numeric: tabular-nums;
+}
+.changelog-libraries li { break-inside: avoid; }
+.changelog-libraries li + li { margin-top: 4px; }
+
+:lang(zh) .changelog-release ol > li::marker,
+:lang(ja) .changelog-release ol > li::marker { content: counter(list-item) "、"; }

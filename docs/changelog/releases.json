@@ -5,231 +5,579 @@
       "version": "1.8.7",
       "highlights": [
         {
-          "id": "v187SQLite",
+          "id": "v187LibraryUpdates",
           "localizations": {
             "en": {
-              "title": "SQLite database browser",
-              "detail": "Open tables and records, keep your column in view as you page through data, and run read-only SQL in the editor."
+              "title": "68 Python library updates",
+              "detail": "Updated 68 libraries and dependencies, including NumPy 2.5.5 and Matplotlib 3.11.2, with improved iOS compatibility."
             },
             "es": {
-              "title": "Explorador de bases de datos SQLite",
-              "detail": "Abre tablas y registros, conserva la columna visible al cambiar de página y ejecuta consultas SQL de solo lectura en el editor."
+              "title": "68 actualizaciones de bibliotecas de Python",
+              "detail": "Actualizamos 68 bibliotecas y dependencias, entre ellas NumPy 2.5.5 y Matplotlib 3.11.2, con mejoras de compatibilidad en iOS."
             },
             "pt-BR": {
-              "title": "Navegador de bancos de dados SQLite",
-              "detail": "Abra tabelas e registros, mantenha a coluna visível ao mudar de página e execute consultas SQL de somente leitura no editor."
+              "title": "68 atualizações de bibliotecas Python",
+              "detail": "Atualizamos 68 bibliotecas e dependências, incluindo NumPy 2.5.5 e Matplotlib 3.11.2, com melhorias de compatibilidade no iOS."
             },
             "de": {
-              "title": "SQLite-Datenbankbrowser",
-              "detail": "Öffne Tabellen und Datensätze, behalte beim Blättern die aktuelle Spalte im Blick und führe SQL-Leseabfragen im Editor aus."
+              "title": "68 Python-Bibliotheksupdates",
+              "detail": "68 Bibliotheken und Abhängigkeiten wurden aktualisiert, darunter NumPy 2.5.5 und Matplotlib 3.11.2, mit besserer iOS-Kompatibilität."
             },
             "fr": {
-              "title": "Explorateur de bases SQLite",
-              "detail": "Parcourez les tables et les enregistrements, gardez la colonne visible en changeant de page et exécutez des requêtes SQL en lecture seule dans l’éditeur."
+              "title": "68 mises à jour de bibliothèques Python",
+              "detail": "Mise à jour de 68 bibliothèques et dépendances, dont NumPy 2.5.5 et Matplotlib 3.11.2, avec une meilleure compatibilité iOS."
             },
             "zh-Hans": {
-              "title": "SQLite 数据库浏览器",
-              "detail": "打开数据库后可逐层查看表和记录，翻页时保留当前列，也可在编辑器中运行只读 SQL 查询。"
+              "title": "68 项 Python 库更新",
+              "detail": "更新 NumPy 2.5.5、Matplotlib 3.11.2 等 68 项库与配套依赖，改进 iOS 兼容性。"
             },
             "zh-Hant": {
-              "title": "SQLite 資料庫瀏覽器",
-              "detail": "開啟資料庫後可逐層瀏覽資料表和記錄，換頁時保留目前的欄位，也可在編輯器中執行唯讀 SQL 查詢。"
+              "title": "68 項 Python 套件更新",
+              "detail": "更新 NumPy 2.5.5、Matplotlib 3.11.2 等 68 項套件和相依項目，改善 iOS 相容性。"
             },
             "ja": {
-              "title": "SQLite データベースブラウザ",
-              "detail": "テーブルを開いてレコードを確認でき、ページを切り替えても表示中の列が維持され、エディタで読み取り専用の SQL クエリを実行できます。"
+              "title": "Pythonライブラリ68項目を更新",
+              "detail": "NumPy 2.5.5、Matplotlib 3.11.2など、68項目のライブラリと依存パッケージを更新し、iOSとの互換性を改善しました。"
             },
             "ko": {
-              "title": "SQLite 데이터베이스 탐색기",
-              "detail": "테이블과 레코드를 열어보고, 페이지를 넘겨도 보던 열을 유지하며, 편집기에서 읽기 전용 SQL 쿼리를 실행할 수 있습니다."
+              "title": "Python 라이브러리 68개 업데이트",
+              "detail": "NumPy 2.5.5와 Matplotlib 3.11.2 등 라이브러리와 종속 항목 68개를 업데이트하고 iOS 호환성을 개선했습니다."
             },
             "ru": {
-              "title": "Просмотр баз данных SQLite",
-              "detail": "Открывайте таблицы и записи, сохраняйте текущий столбец в поле зрения при смене страницы и выполняйте SQL-запросы на чтение в редакторе."
+              "title": "68 обновлений библиотек Python",
+              "detail": "Обновлены 68 библиотек и зависимостей, включая NumPy 2.5.5 и Matplotlib 3.11.2, с улучшенной совместимостью на iOS."
             }
+          },
+          "websiteDetails": {
+            "en": "Updated Python libraries and dependencies including NumPy 2.5.5, Matplotlib 3.11.2, IPython 9.19.1, lxml 6.2.0, Black 26.10.1, pip 26.3, Pydantic 2.14.4, cryptography 50.0.2, and Dulwich 1.2.22. The corresponding offline packages were refreshed, and native loading issues with Tokenizers and bcrypt on iOS were fixed. Expand the library list below to see all 68 versions.",
+            "es": "Actualizamos bibliotecas de Python y sus dependencias, como NumPy 2.5.5, Matplotlib 3.11.2, IPython 9.19.1, lxml 6.2.0, Black 26.10.1, pip 26.3, Pydantic 2.14.4, cryptography 50.0.2 y Dulwich 1.2.22. También se actualizaron los paquetes relacionados para instalar sin conexión y se corrigieron los problemas de carga nativa de Tokenizers y bcrypt en iOS. Despliega la lista de bibliotecas de abajo para ver las 68 versiones.",
+            "pt-BR": "Atualizamos bibliotecas Python e suas dependências, como NumPy 2.5.5, Matplotlib 3.11.2, IPython 9.19.1, lxml 6.2.0, Black 26.10.1, pip 26.3, Pydantic 2.14.4, cryptography 50.0.2 e Dulwich 1.2.22. Os pacotes para instalação offline correspondentes também foram atualizados, e corrigimos a falha no carregamento nativo do Tokenizers e do bcrypt no iOS. Expanda a lista abaixo para conferir as 68 versões.",
+            "de": "Aktualisiert wurden Python-Bibliotheken und ihre Abhängigkeiten, darunter NumPy 2.5.5, Matplotlib 3.11.2, IPython 9.19.1, lxml 6.2.0, Black 26.10.1, pip 26.3, Pydantic 2.14.4, cryptography 50.0.2 und Dulwich 1.2.22. Die zugehörigen Offline-Pakete wurden aktualisiert und Probleme beim Laden der nativen Bibliotheken von Tokenizers und bcrypt unter iOS behoben. Die Liste unten enthält alle 68 Versionen.",
+            "fr": "Mise à jour de bibliothèques Python et de leurs dépendances, dont NumPy 2.5.5, Matplotlib 3.11.2, IPython 9.19.1, lxml 6.2.0, Black 26.10.1, pip 26.3, Pydantic 2.14.4, cryptography 50.0.2 et Dulwich 1.2.22. Les paquets d’installation hors ligne correspondants sont actualisés et les problèmes de chargement natif de Tokenizers et bcrypt sous iOS sont corrigés. Dépliez la liste ci-dessous pour consulter les 68 versions.",
+            "zh-Hans": "更新 NumPy 2.5.5、Matplotlib 3.11.2、IPython 9.19.1、lxml 6.2.0、Black 26.10.1、pip 26.3、Pydantic 2.14.4、cryptography 50.0.2 和 Dulwich 1.2.22 等库与配套依赖。同步更新相关离线安装包，并修复 Tokenizers 和 bcrypt 在 iOS 上的原生库加载问题。下方可展开完整的 68 项版本清单。",
+            "zh-Hant": "更新 NumPy 2.5.5、Matplotlib 3.11.2、IPython 9.19.1、lxml 6.2.0、Black 26.10.1、pip 26.3、Pydantic 2.14.4、cryptography 50.0.2 和 Dulwich 1.2.22 等套件及相依項目。同步更新相關離線安裝套件，並修正 Tokenizers 和 bcrypt 在 iOS 載入原生程式庫的問題。下方可展開完整的 68 項版本清單。",
+            "ja": "NumPy 2.5.5、Matplotlib 3.11.2、IPython 9.19.1、lxml 6.2.0、Black 26.10.1、pip 26.3、Pydantic 2.14.4、cryptography 50.0.2、Dulwich 1.2.22 などのライブラリと依存パッケージを更新しました。対応するオフラインインストール用パッケージも更新し、iOS で Tokenizers と bcrypt のネイティブライブラリを読み込む際の問題を修正しました。下の一覧を展開すると、全68項目のバージョンを確認できます。",
+            "ko": "NumPy 2.5.5, Matplotlib 3.11.2, IPython 9.19.1, lxml 6.2.0, Black 26.10.1, pip 26.3, Pydantic 2.14.4, cryptography 50.0.2, Dulwich 1.2.22 등 Python 라이브러리와 종속 항목을 업데이트했습니다. 관련 오프라인 설치 패키지도 업데이트했으며 iOS에서 Tokenizers와 bcrypt 네이티브 라이브러리를 불러오는 문제를 수정했습니다. 아래 목록을 펼치면 68개 항목의 버전을 모두 볼 수 있습니다.",
+            "ru": "Обновлены библиотеки Python и их зависимости, в том числе NumPy 2.5.5, Matplotlib 3.11.2, IPython 9.19.1, lxml 6.2.0, Black 26.10.1, pip 26.3, Pydantic 2.14.4, cryptography 50.0.2 и Dulwich 1.2.22. Обновлены соответствующие пакеты для автономной установки и исправлены проблемы загрузки нативных библиотек Tokenizers и bcrypt на iOS. Чтобы увидеть версии всех 68 позиций, разверните список ниже."
           }
         },
         {
-          "id": "v187SSHQuickConnect",
+          "id": "v187EditorTools",
           "localizations": {
             "en": {
-              "title": "SSH Quick Connect",
-              "detail": "After entering your password, confirm the new host’s fingerprint to connect, or cancel and retry at the same address."
+              "title": "Code checks and formatting",
+              "detail": "Check Python types, select by code structure and preview fixes, and check, safely fix and format JavaScript and TypeScript."
             },
             "es": {
-              "title": "Conexión rápida por SSH",
-              "detail": "Tras introducir la contraseña, puedes confirmar la huella del nuevo servidor para conectarte o cancelar y volver a intentarlo con la misma dirección."
+              "title": "Comprobación y formato de código",
+              "detail": "Comprueba tipos de Python, selecciona por estructura, previsualiza correcciones y revisa, corrige de forma segura y formatea JavaScript y TypeScript."
             },
             "pt-BR": {
-              "title": "Conexão rápida via SSH",
-              "detail": "Depois de inserir a senha, confirme a impressão digital do novo servidor para se conectar ou cancele e tente novamente no mesmo endereço."
+              "title": "Verificação e formatação de código",
+              "detail": "Verifique tipos em Python, selecione por estrutura, visualize correções e verifique, corrija com segurança e formate JavaScript e TypeScript."
             },
             "de": {
-              "title": "SSH-Schnellverbindung",
-              "detail": "Bestätige nach der Passworteingabe den Fingerabdruck des neuen Servers oder brich ab und versuche es mit derselben Adresse erneut."
+              "title": "Codeprüfung und Formatierung",
+              "detail": "Prüfe Python-Typen, wähle Code nach Struktur aus und sieh Korrekturen vorab, oder prüfe, korrigiere und formatiere JavaScript und TypeScript."
             },
             "fr": {
-              "title": "Connexion SSH rapide",
-              "detail": "Après avoir saisi le mot de passe, confirmez l’empreinte du nouveau serveur pour vous connecter, ou annulez et réessayez avec la même adresse."
+              "title": "Vérification et formatage du code",
+              "detail": "Vérifiez les types Python, sélectionnez selon la structure du code, prévisualisez les corrections et vérifiez, corrigez et formatez JavaScript et TypeScript."
             },
             "zh-Hans": {
-              "title": "SSH 快速连接",
-              "detail": "输入密码后可确认新主机的指纹再连接，取消后可在原地址重试。"
+              "title": "代码检查与格式化",
+              "detail": "Python 支持类型检查、结构选区和修正预览，JavaScript 与 TypeScript 支持检查、修复和排版。"
             },
             "zh-Hant": {
-              "title": "SSH 快速連線",
-              "detail": "輸入密碼後可確認新主機的指紋再連線，取消後可用原位址重試。"
+              "title": "程式碼檢查與排版",
+              "detail": "Python 支援型別檢查、結構化選取與修正預覽，JavaScript 和 TypeScript 支援檢查、修正與排版。"
             },
             "ja": {
-              "title": "SSH クイック接続",
-              "detail": "パスワード入力後に新しいホストのフィンガープリントを確認して接続でき、キャンセルした場合は同じアドレスで再試行できます。"
+              "title": "コードチェックと整形",
+              "detail": "Pythonの型チェック、構造単位の選択、修正プレビューと、JavaScript・TypeScriptのチェック、安全な修正、整形に対応しました。"
             },
             "ko": {
-              "title": "SSH 빠른 연결",
-              "detail": "비밀번호를 입력한 뒤 새 호스트의 지문을 확인해 연결하거나, 취소하고 같은 주소로 다시 시도할 수 있습니다."
+              "title": "코드 검사와 서식 정리",
+              "detail": "Python 타입 검사, 구조별 선택과 수정안 미리보기를 지원하며 JavaScript와 TypeScript를 검사, 수정, 정리할 수 있습니다."
             },
             "ru": {
-              "title": "Быстрое подключение по SSH",
-              "detail": "После ввода пароля можно подтвердить отпечаток ключа нового сервера или отменить подключение и повторить попытку с тем же адресом."
+              "title": "Проверка и форматирование кода",
+              "detail": "Проверяйте типы Python, выделяйте код по структуре и просматривайте исправления, проверяйте, безопасно исправляйте и форматируйте JavaScript и TypeScript."
             }
+          },
+          "websiteDetails": {
+            "en": "The Python editor checks argument, assignment, and return types, restores issue markers for recent scripts after a restart, and lets you preview and undo fixes. Expand or shrink selections by code structure, jump to a selected Python name’s definition, and remove unused imports with one tap. JavaScript and TypeScript support syntax and undefined-name checks, safe fixes, and one-tap formatting. Edits can be undone.",
+            "es": "El editor de Python comprueba los tipos de parámetros, asignaciones y valores de retorno, recupera las marcas de problemas de scripts recientes al reiniciar y permite previsualizar y deshacer las correcciones. Puedes ampliar o reducir la selección según la estructura del código, ir a la definición de un nombre de Python y eliminar importaciones sin usar con un toque. El editor de JavaScript y TypeScript detecta errores de sintaxis y nombres sin definir, ofrece correcciones seguras y aplica formato con un toque. Los cambios se pueden deshacer.",
+            "pt-BR": "O editor Python verifica os tipos dos parâmetros, das atribuições e dos valores de retorno. Ao reiniciar, ele recupera os marcadores de problemas dos scripts recentes e permite visualizar e desfazer correções. Amplie ou reduza a seleção pela estrutura do código, vá até a definição de um nome Python e remova importações não utilizadas com um toque. JavaScript e TypeScript têm verificação de sintaxe e nomes indefinidos, correções seguras e formatação com um toque. Você pode desfazer as alterações.",
+            "de": "Der Python-Editor prüft die Typen von Argumenten, Zuweisungen und Rückgabewerten und stellt beim Neustart die Problemmarkierungen zuletzt bearbeiteter Skripte wieder her. Du kannst Korrekturen vorab ansehen und rückgängig machen, die Auswahl nach Codestruktur vergrößern oder verkleinern, zur Definition eines gewählten Python-Namens springen und ungenutzte Importe per Tippen entfernen. JavaScript und TypeScript unterstützen die Prüfung von Syntax und undefinierten Namen, sichere Korrekturen und Formatierung per Tippen. Änderungen lassen sich rückgängig machen.",
+            "fr": "L’éditeur Python vérifie les types des arguments, des affectations et des valeurs de retour. Au redémarrage, il restaure les marques de problèmes des scripts récents et permet de prévisualiser et d’annuler les corrections. Étendez ou réduisez la sélection selon la structure du code, accédez à la définition d’un nom Python sélectionné et supprimez les imports inutilisés d’un geste. JavaScript et TypeScript bénéficient du contrôle de la syntaxe et des noms non définis, de corrections sûres et du formatage en un geste. Les modifications peuvent être annulées.",
+            "zh-Hans": "Python 编辑器可检查参数、赋值和返回值的类型，重启后恢复近期脚本的问题标记，并支持预览修正和撤销。选区可按代码结构扩大或缩小，选中 Python 名称可跳转定义，未使用的导入可一键移除。JavaScript 和 TypeScript 支持语法与未定义名称检查、安全修正和一键格式化，修改可以撤销。",
+            "zh-Hant": "Python 編輯器可檢查參數、指派值與回傳值的型別，重新啟動後會還原近期腳本的問題標記，也支援預覽與復原修正。可依程式碼結構擴大或縮小選取範圍，選取 Python 名稱即可跳至定義，未使用的匯入也能一鍵移除。JavaScript 和 TypeScript 支援語法及未定義名稱檢查、安全修正與一鍵排版，且可以復原修改。",
+            "ja": "Python エディタは引数、代入、戻り値の型を確認し、再起動後に最近のスクリプトの問題マーカーを復元します。修正のプレビューと取り消しにも対応しました。コードの構造に沿って選択範囲を拡大・縮小でき、選んだ Python 名の定義に移動したり、未使用のインポートをワンタップで削除したりできます。JavaScript と TypeScript は構文や未定義名のチェック、安全な修正、ワンタップ整形に対応しています。編集は取り消せます。",
+            "ko": "Python 편집기는 인수, 대입값, 반환값의 타입을 검사하고 재시작 후 최근 스크립트의 문제 표시를 복원합니다. 수정안을 미리 보고 적용한 수정을 실행 취소할 수 있습니다. 코드 구조에 따라 선택 범위를 넓히거나 줄이고, 선택한 Python 이름의 정의로 이동하거나 사용하지 않는 임포트를 한 번에 지울 수 있습니다. JavaScript와 TypeScript는 문법 및 정의되지 않은 이름 검사, 안전한 수정과 한 번에 서식 정리를 지원합니다. 적용한 변경은 실행 취소할 수 있습니다.",
+            "ru": "Редактор Python проверяет типы аргументов, присваиваний и возвращаемых значений, восстанавливает отметки проблем недавних скриптов после перезапуска и позволяет просматривать и отменять исправления. Можно расширять или сужать выделение по структуре кода, переходить к определению выбранного имени Python и удалять неиспользуемые импорты одним касанием. Для JavaScript и TypeScript доступны проверка синтаксиса и неопределённых имён, безопасные исправления и форматирование одним касанием. Изменения можно отменить."
+          }
+        },
+        {
+          "id": "v187SQLite",
+          "localizations": {
+            "en": {
+              "title": "SQLite, Picture in Picture and SSH",
+              "detail": "Browse SQLite and run read-only SQL, view live Python output in automatic Picture in Picture, and confirm a new SSH host’s fingerprint when connecting."
+            },
+            "es": {
+              "title": "SQLite, imagen dentro de imagen y SSH",
+              "detail": "Consulta SQLite con SQL de solo lectura, mira la salida de Python en imagen dentro de imagen automática y confirma la huella de un servidor SSH nuevo."
+            },
+            "pt-BR": {
+              "title": "SQLite, Picture in Picture e SSH",
+              "detail": "Navegue no SQLite com consultas SQL de leitura, veja a saída do Python em Picture in Picture automático e confirme a impressão digital de novos hosts SSH."
+            },
+            "de": {
+              "title": "SQLite, Bild-in-Bild und SSH",
+              "detail": "Durchsuche SQLite mit Nur-Lese-SQL, sieh die Python-Ausgabe im automatischen Bild-in-Bild und bestätige beim SSH-Verbindungsaufbau neue Host-Fingerabdrücke."
+            },
+            "fr": {
+              "title": "SQLite, image dans l’image et SSH",
+              "detail": "Consultez SQLite en lecture seule, suivez la sortie Python en image dans l’image automatique et confirmez l’empreinte d’un nouvel hôte SSH."
+            },
+            "zh-Hans": {
+              "title": "SQLite、画中画与 SSH",
+              "detail": "浏览 SQLite 数据并运行只读 SQL，在自动画中画中看 Python 输出，SSH 快速连接可确认新主机指纹。"
+            },
+            "zh-Hant": {
+              "title": "SQLite、子母畫面與 SSH",
+              "detail": "瀏覽 SQLite 並執行唯讀 SQL，透過自動子母畫面查看 Python 輸出，SSH 快速連線可確認新主機指紋。"
+            },
+            "ja": {
+              "title": "SQLite・ピクチャインピクチャ・SSH",
+              "detail": "SQLiteの読み取り専用SQL、Python出力の自動ピクチャ・イン・ピクチャ、新しいSSHホストのフィンガープリント確認に対応しました。"
+            },
+            "ko": {
+              "title": "SQLite, 화면 속 화면, SSH",
+              "detail": "읽기 전용 SQL로 SQLite를 살펴보고 Python 출력을 자동 화면 속 화면으로 보며 새로운 SSH 호스트의 지문을 확인할 수 있습니다."
+            },
+            "ru": {
+              "title": "SQLite, «Картинка в картинке» и SSH",
+              "detail": "Просматривайте SQLite в режиме чтения, следите за выводом Python в автоматической «Картинке в картинке» и подтверждайте отпечатки новых SSH-хостов."
+            }
+          },
+          "websiteDetails": {
+            "en": "The SQLite browser displays tables, runs read-only SQL, and keeps the current columns when you page through results. Turn on automatic Picture in Picture in the local terminal’s More menu to show live output in a portrait window when a Python script runs. Closing that window leaves the script running. SSH Quick Connect lets you confirm a new host’s fingerprint after entering the password and retry the same address after canceling. The SSH tab and Settings use the same icon.",
+            "es": "Explora tablas de SQLite, ejecuta consultas SQL de solo lectura y conserva las columnas visibles al cambiar de página. Activa la imagen dentro de imagen automática en el menú «···» de la terminal local para ver la salida de Python en directo en una ventana vertical cuando se ejecuta un script. Si cierras la ventana, el script sigue ejecutándose. La conexión rápida SSH permite confirmar la huella del servidor nuevo tras introducir la contraseña y reintentar en la misma dirección si cancelas. La pestaña SSH y Ajustes usan el mismo icono.",
+            "pt-BR": "Abra tabelas do SQLite, execute consultas SQL somente leitura e mantenha as colunas atuais ao mudar de página. Ative o Picture in Picture automático no menu «···» do terminal local para ver a saída do Python ao vivo em uma janela vertical durante a execução. O script continua mesmo após fechar a janela. Na conexão rápida SSH, confirme a impressão digital de um host novo após inserir a senha e tente novamente no mesmo endereço após cancelar. A aba SSH e os Ajustes usam o mesmo ícone.",
+            "de": "Der SQLite-Browser zeigt Tabellen an, führt Nur-Lese-Abfragen aus und behält beim Blättern die aktuellen Spalten bei. Wenn du im Menü „···“ des lokalen Terminals das automatische Bild-in-Bild aktivierst, erscheint die laufende Python-Ausgabe beim Start eines Skripts in einem Hochformatfenster. Beim Schließen des Fensters läuft das Skript weiter. Die SSH-Schnellverbindung lässt dich nach Eingabe des Passworts den Fingerabdruck eines neuen Hosts bestätigen und nach einem Abbruch dieselbe Adresse erneut versuchen. Der SSH-Tab und die Einstellungen verwenden dasselbe Symbol.",
+            "fr": "Le navigateur SQLite affiche les tables, exécute des requêtes SQL en lecture seule et conserve les colonnes lors des changements de page. Activez l’image dans l’image automatique via le menu « ··· » du terminal local pour suivre en direct la sortie Python dans une fenêtre en mode portrait au lancement d’un script. Le script continue à s’exécuter lorsque la fenêtre est fermée. La connexion rapide SSH permet de confirmer l’empreinte d’un nouvel hôte après avoir saisi le mot de passe et de réessayer à la même adresse après une annulation. L’onglet SSH et les réglages utilisent la même icône.",
+            "zh-Hans": "SQLite 数据库浏览器可浏览数据表、运行只读 SQL，翻页时保留当前列。从本地终端「···」菜单开启自动画中画后，运行 Python 会自动打开竖版小窗，显示实时输出，关掉小窗后脚本继续运行。SSH 快速连接支持输入密码后确认新主机指纹，取消后可在原地址重试。SSH 底栏与设置使用同款图标。",
+            "zh-Hant": "SQLite 資料庫瀏覽器可查看資料表及執行唯讀 SQL，換頁時保留目前的欄位。從本機終端機的「⋯」選單開啟自動子母畫面後，執行 Python 會自動開啟直向小視窗，顯示即時輸出。關閉小視窗後，腳本會繼續執行。SSH 快速連線支援輸入密碼後確認新主機的指紋，取消後可用相同位址重試。SSH 分頁列與設定使用同款圖示。",
+            "ja": "SQLite ブラウザでテーブルを確認し、読み取り専用の SQL を実行できます。ページを移動しても表示中の列が維持されます。ローカルターミナルの「···」メニューで自動ピクチャ・イン・ピクチャをオンにすると、Python 実行時に縦長の小窓でライブ出力を表示します。小窓を閉じてもスクリプトの実行は続きます。SSH クイック接続では、パスワード入力後に新規ホストのフィンガープリントを確認でき、キャンセル後は同じアドレスで再試行できます。SSH タブと設定で同じアイコンを使います。",
+            "ko": "SQLite 브라우저에서 테이블을 보고 읽기 전용 SQL을 실행하며 페이지를 바꿔도 현재 열을 유지합니다. 로컬 터미널의 ‘···’ 메뉴에서 자동 화면 속 화면을 켜면 Python 실행 시 실시간 출력이 세로형 작은 창에 표시됩니다. 작은 창을 닫아도 스크립트 실행은 계속됩니다. SSH 빠른 연결은 비밀번호를 입력한 후 새 호스트의 지문을 확인할 수 있고, 취소 후 같은 주소로 다시 시도할 수 있습니다. SSH 탭과 설정에 같은 아이콘을 사용합니다.",
+            "ru": "Браузер SQLite показывает таблицы, выполняет SQL-запросы только для чтения и сохраняет выбранные столбцы при смене страницы. Включите автоматическую «Картинку в картинке» в меню «···» локального терминала, чтобы видеть вывод запущенного Python-скрипта в вертикальном окне. Закрытие окна не останавливает скрипт. Быстрое SSH-подключение запрашивает подтверждение отпечатка нового хоста после ввода пароля и позволяет повторить подключение к тому же адресу после отмены. Вкладка SSH и настройки используют одинаковый значок."
           }
         },
         {
           "id": "v187WorkspaceFiles",
           "localizations": {
             "en": {
-              "title": "Sharing and Copying",
-              "detail": "Share folders as ZIP archives, share selected MiniApp collections from Home, and copy MiniApps and collections between your device and iCloud."
+              "title": "File management and iPad navigation",
+              "detail": "See search results as they arrive, use ZIP and batch sharing, copy MiniApps and collections to or from iCloud, and navigate more easily on iPad."
             },
             "es": {
-              "title": "Compartir y copiar",
-              "detail": "Comparte carpetas en ZIP y colecciones MiniApp seleccionadas desde Inicio, y copia MiniApps y colecciones entre tu dispositivo e iCloud."
+              "title": "Archivos y navegación en iPad",
+              "detail": "Ve los resultados de búsqueda por tandas, usa ZIP y el uso compartido por lotes, copia MiniApps y colecciones a o desde iCloud y navega mejor en iPad."
             },
             "pt-BR": {
-              "title": "Compartilhamento e cópia",
-              "detail": "Compartilhe pastas em ZIP e coleções de MiniApps selecionadas na tela inicial, e copie MiniApps e coleções entre seu dispositivo e o iCloud."
+              "title": "Arquivos e navegação no iPad",
+              "detail": "Veja resultados por etapas, use ZIP e compartilhamento em lote, copie MiniApps e coleções entre o dispositivo e o iCloud e navegue melhor no iPad."
             },
             "de": {
-              "title": "Teilen und kopieren",
-              "detail": "Teile Ordner als ZIP und ausgewählte MiniApp-Sammlungen und kopiere MiniApps und Sammlungen zwischen deinem Gerät und iCloud."
+              "title": "Dateiverwaltung und iPad-Navigation",
+              "detail": "Sieh Suchergebnisse nach und nach, nutze ZIP und teile mehrere Dateien, kopiere MiniApps und Sammlungen von oder nach iCloud und navigiere leichter auf dem iPad."
             },
             "fr": {
-              "title": "Partage et copie",
-              "detail": "Partagez des dossiers en ZIP et des collections MiniApp sélectionnées depuis l’accueil, et copiez des MiniApps et des collections entre votre appareil et iCloud."
+              "title": "Fichiers et navigation sur iPad",
+              "detail": "Consultez les résultats au fil de la recherche, utilisez ZIP et le partage groupé, copiez les MiniApps et collections entre l’appareil et iCloud et naviguez plus facilement sur iPad."
             },
             "zh-Hans": {
-              "title": "分享与复制",
-              "detail": "文件夹支持 ZIP 分享，MiniApp 合集可多选分享，MiniApp 和合集可在本机与 iCloud 间复制。"
+              "title": "文件管理与 iPad 导航",
+              "detail": "搜索逐批显示，支持 ZIP 和批量分享、MiniApp 与合集 iCloud 互拷，优化 iPad 底栏与编辑器导航。"
             },
             "zh-Hant": {
-              "title": "分享與複製",
-              "detail": "資料夾支援 ZIP 分享，MiniApp 合輯可多選分享，MiniApp 與合輯可在本機和 iCloud 間複製。"
+              "title": "檔案管理與 iPad 導覽",
+              "detail": "搜尋結果逐批顯示，支援 ZIP、批次分享和 MiniApp 與集合的 iCloud 互拷，改善 iPad 導覽。"
             },
             "ja": {
-              "title": "ファイル共有とコピー",
-              "detail": "フォルダを ZIP で共有したり、ホームで選んだ MiniApp コレクションを共有したりでき、MiniApp やコレクションは端末と iCloud の間でコピーできます。"
+              "title": "ファイル管理とiPadの操作",
+              "detail": "検索結果を順次表示し、ZIPや一括共有、MiniAppとコレクションのiCloud双方向コピーに対応して、iPadの操作を改善しました。"
             },
             "ko": {
-              "title": "공유 및 복사",
-              "detail": "폴더를 ZIP으로 공유하고 홈에서 선택한 MiniApp 컬렉션을 공유할 수 있으며, 기기와 iCloud 간에 MiniApp과 컬렉션을 복사할 수 있습니다."
+              "title": "파일 관리 및 iPad 탐색",
+              "detail": "검색 결과를 순차적으로 보고 ZIP과 일괄 공유를 사용하며 MiniApp과 모음을 iCloud와 양방향으로 복사하고 iPad에서 더 쉽게 이동할 수 있습니다."
             },
             "ru": {
-              "title": "Отправка и копирование файлов",
-              "detail": "Делитесь папками в ZIP и выбранными коллекциями MiniApp с главного экрана, а также копируйте MiniApp и коллекции между устройством и iCloud."
+              "title": "Файлы и навигация на iPad",
+              "detail": "Смотрите результаты по мере поиска, пользуйтесь ZIP и пакетным обменом, копируйте MiniApp и коллекции в iCloud и обратно и быстрее ориентируйтесь на iPad."
             }
-          }
-        },
-        {
-          "id": "v187MarioSample",
-          "localizations": {
-            "en": {
-              "title": "Mario sample",
-              "detail": "Run the Mario script in a newly created Samples folder to download and start the full project, then play it offline."
-            },
-            "es": {
-              "title": "Ejemplo de Mario",
-              "detail": "Ejecuta el script de Mario en los ejemplos recién creados para descargar e iniciar el proyecto completo y jugar después sin conexión."
-            },
-            "pt-BR": {
-              "title": "Exemplo do Mario",
-              "detail": "Execute o script do Mario nos exemplos recém-criados para baixar e abrir o projeto completo e jogar offline depois."
-            },
-            "de": {
-              "title": "Mario-Beispiel",
-              "detail": "Das Mario-Skript im neuen Beispielordner lädt beim ersten Start das vollständige Projekt, das sich danach offline spielen lässt."
-            },
-            "fr": {
-              "title": "Exemple Mario",
-              "detail": "Dans les nouveaux exemples, lancez le script Mario pour télécharger et démarrer le projet complet, puis y jouer hors ligne."
-            },
-            "zh-Hans": {
-              "title": "马里奥示例",
-              "detail": "新初始化的示例中，运行马里奥脚本会下载并启动完整项目，之后可以离线玩。"
-            },
-            "zh-Hant": {
-              "title": "瑪利歐範例",
-              "detail": "在新建立的範例中執行瑪利歐腳本，即可下載並啟動完整專案，之後可離線遊玩。"
-            },
-            "ja": {
-              "title": "マリオのサンプル",
-              "detail": "新しく作成されたサンプルでマリオのスクリプトを実行すると、プロジェクト全体がダウンロードされて起動し、次回からはオフラインで遊べます。"
-            },
-            "ko": {
-              "title": "마리오 예제",
-              "detail": "새로 생성된 예제에서 마리오 스크립트를 실행하면 전체 프로젝트를 다운로드해 바로 시작하고, 이후에는 오프라인에서 플레이할 수 있습니다."
-            },
-            "ru": {
-              "title": "Пример с Марио",
-              "detail": "Запустите скрипт Марио в новой папке примеров, чтобы загрузить и открыть весь проект, а затем играть без интернета."
-            }
+          },
+          "websiteDetails": {
+            "en": "File-content search shows results in batches as it finds matches, and folders can expand directly in the list. File management supports ZIP and batch sharing. Copy MiniApps and collections between the local workspace and iCloud in either direction. On iPad, the editor’s sidebar button sits beside Back, the tab bar hides in the editor and local terminal, and code can scroll behind the toolbar.",
+            "es": "Los resultados de búsqueda de contenido aparecen por tandas en cuanto se encuentran coincidencias. Puedes desplegar carpetas en la propia lista, usar ZIP y compartir varios archivos a la vez. Las MiniApps y colecciones se pueden copiar en ambos sentidos entre el espacio local e iCloud. En el editor del iPad, el botón de la barra lateral está junto a Atrás, la barra de pestañas se oculta en el editor y la terminal local, y el código se puede desplazar por detrás de la barra de herramientas.",
+            "pt-BR": "A busca no conteúdo dos arquivos mostra os resultados em etapas à medida que encontra correspondências, e as pastas podem ser expandidas na própria lista. Use ZIP, compartilhe vários arquivos de uma vez e copie MiniApps e coleções entre a área de trabalho local e o iCloud em ambos os sentidos. No iPad, o botão da barra lateral fica junto ao botão Voltar. A barra de abas se recolhe no editor e no terminal local, e o código pode rolar por trás da barra de ferramentas.",
+            "de": "Bei der Suche in Dateiinhalten erscheinen Treffer schrittweise. Ordner lassen sich in der Liste aufklappen. Die Dateiverwaltung unterstützt ZIP und das Teilen mehrerer Dateien. MiniApps und Sammlungen lassen sich in beide Richtungen zwischen dem lokalen Arbeitsbereich und iCloud kopieren. Auf dem iPad liegt die Seitenleistentaste des Editors neben der Zurück-Taste. Die Tableiste blendet sich im Editor und lokalen Terminal aus, und Code lässt sich hinter die Werkzeugleiste scrollen.",
+            "fr": "La recherche dans le contenu des fichiers affiche les résultats par lots dès qu’ils sont trouvés, et les dossiers peuvent se déplier dans la liste. La gestion des fichiers prend en charge les ZIP et le partage groupé. Les MiniApps et collections peuvent être copiées dans les deux sens entre l’espace local et iCloud. Sur iPad, le bouton de la barre latérale est à côté du bouton Retour. La barre d’onglets se masque dans l’éditeur et le terminal local, et le code défile derrière la barre d’outils.",
+            "zh-Hans": "内容搜索找到匹配后逐批显示，文件夹可在列表里原位展开。文件管理支持 ZIP 和批量分享，MiniApp 与合集可在本地和 iCloud 之间双向复制。iPad 编辑器的侧栏按钮紧邻返回键，底栏在编辑器和本地终端收起，代码可以滚到工具栏后方。",
+            "zh-Hant": "搜尋內容時會逐批顯示找到的結果，也可以直接在清單中展開資料夾。檔案管理支援 ZIP 和批次分享，MiniApp 與集合可以在本機和 iCloud 之間雙向複製。iPad 編輯器的側邊欄按鈕緊鄰返回鍵，分頁列在編輯器和本機終端機內收起，程式碼可以捲動到工具列後方。",
+            "ja": "ファイル内容の検索結果を見つかった分から順次表示し、一覧の中でフォルダを展開できます。ZIP と複数ファイルの一括共有に対応し、MiniApp とコレクションはローカルの作業領域と iCloud の間で双方向にコピーできます。iPad のエディタではサイドバーのボタンが戻るボタンの隣に並びます。エディタやローカルターミナルではタブバーが隠れ、コードはツールバーの背後までスクロールできます。",
+            "ko": "파일 내용 검색은 일치하는 항목을 찾는 대로 나누어 표시하며 목록에서 바로 폴더를 펼칠 수 있습니다. ZIP과 일괄 공유를 지원하며 MiniApp과 모음을 로컬 작업 공간과 iCloud 사이에서 양방향으로 복사할 수 있습니다. iPad에서는 편집기 사이드바 버튼이 뒤로 가기 옆에 표시됩니다. 편집기와 로컬 터미널에서는 탭 막대가 숨겨지며 코드가 도구 막대 뒤쪽까지 스크롤됩니다.",
+            "ru": "Поиск по содержимому файлов показывает совпадения порциями по мере их нахождения. Папки можно раскрывать прямо в списке. Доступны ZIP и отправка нескольких файлов за раз. MiniApp и коллекции можно копировать в обе стороны между локальной рабочей областью и iCloud. На iPad кнопка боковой панели редактора находится рядом с кнопкой «Назад». Панель вкладок скрывается в редакторе и локальном терминале, а код прокручивается за панелью инструментов."
           }
         },
         {
           "id": "v187PackageVersions",
           "localizations": {
             "en": {
-              "title": "Versions and updates",
-              "detail": "Use the Home package icon to install Seaborn or choose a compatible or exact library version, select text with the new Agent icon, and see the app version and online release notes in Settings."
+              "title": "PyPI, Community and appearance",
+              "detail": "Choose PyPI versions, resume profile setup from your Community avatar, get Turtle and AI preview fixes, select a black app icon and download the Mario example."
             },
             "es": {
-              "title": "Versiones y actualizaciones",
-              "detail": "Desde el icono de paquete de Inicio instala Seaborn o elige una versión compatible o exacta, usa el nuevo icono de selección de texto del Agente y consulta la versión y el historial web en Ajustes."
+              "title": "PyPI, comunidad y aspecto",
+              "detail": "Elige versiones de PyPI, retoma tu perfil desde el avatar de la comunidad, recibe mejoras en Turtle y la IA, elige un icono negro y descarga el ejemplo de Mario."
             },
             "pt-BR": {
-              "title": "Versões e atualizações",
-              "detail": "Pelo ícone de pacote na tela inicial, instale o Seaborn ou escolha a versão, use o novo ícone de seleção de texto no Agente e confira a versão do app e o histórico on-line nos Ajustes."
+              "title": "PyPI, comunidade e aparência",
+              "detail": "Escolha versões no PyPI, retome seu perfil pelo avatar da comunidade, veja melhorias no Turtle e nas prévias da IA, escolha um ícone preto e baixe o exemplo do Mario."
             },
             "de": {
-              "title": "Versionen und Updates",
-              "detail": "Installiere Seaborn oder wähle eine Version über das Paketsymbol, nutze das neue Textauswahlsymbol im Agenten und finde App-Version und Online-Verlauf in den Einstellungen."
+              "title": "PyPI, Community und Darstellung",
+              "detail": "Wähle PyPI-Versionen, setze dein Profil über den Community-Avatar fort, nutze Verbesserungen für Turtle und KI, wähle ein schwarzes Symbol und lade das Mario-Beispiel."
             },
             "fr": {
-              "title": "Versions et mises à jour",
-              "detail": "Installez Seaborn ou choisissez une version via l’icône de colis, utilisez la nouvelle icône de sélection de texte de l’Agent et retrouvez la version et l’historique en ligne dans les réglages."
+              "title": "PyPI, communauté et apparence",
+              "detail": "Choisissez les versions PyPI, reprenez votre profil depuis l’avatar de la communauté, retrouvez les améliorations de Turtle et de l’IA, choisissez une icône noire et téléchargez l’exemple Mario."
             },
             "zh-Hans": {
-              "title": "版本选择与更新",
-              "detail": "首页包裹图标直达库管理，可选版本、安装 Seaborn，Agent 更新「选择文本」图标，设置可查版本和官网日志。"
+              "title": "PyPI、社区与外观",
+              "detail": "PyPI 可选版本，修复社区 Turtle，头像可续填资料，改进 AI 预览，可选黑色图标并下载马里奥示例。"
             },
             "zh-Hant": {
-              "title": "版本選擇與更新",
-              "detail": "首頁包裹圖示直達套件管理，可選版本、安裝 Seaborn，Agent 更新「選取文字」圖示，設定可查版本與官網記錄。"
+              "title": "PyPI、社群與外觀",
+              "detail": "PyPI 可選版本，修正社群 Turtle，點頭像續填資料，改善 AI 預覽，可選黑底圖示及下載瑪利歐範例。"
             },
             "ja": {
-              "title": "バージョンの選択と更新",
-              "detail": "ホームのパッケージアイコンからバージョン選択と Seaborn の導入ができ、Agentのテキスト選択アイコンが新しくなり、設定でバージョンと公式サイトの更新履歴を確認できます。"
+              "title": "PyPI・コミュニティ・外観",
+              "detail": "PyPIのバージョン選択、アバターからのプロフィール再開、TurtleとAIプレビューの改善、黒いアイコンの選択、マリオのダウンロードに対応しました。"
             },
             "ko": {
-              "title": "버전 선택과 업데이트",
-              "detail": "홈 패키지 아이콘에서 Seaborn 설치와 버전 선택을 할 수 있고, Agent의 텍스트 선택 아이콘이 바뀌었으며 설정에서 앱 버전과 공식 업데이트 내역을 확인할 수 있습니다."
+              "title": "PyPI, 커뮤니티와 화면 스타일",
+              "detail": "PyPI 버전 선택, 커뮤니티 아바타에서 프로필 이어 쓰기, Turtle과 AI 미리보기 개선, 검은 앱 아이콘 선택과 마리오 예제 다운로드를 지원합니다."
             },
             "ru": {
-              "title": "Версии и обновления",
-              "detail": "В меню библиотек по значку пакета можно установить Seaborn и выбрать версию, в Агенте обновлён значок выделения текста, а в настройках доступны версия приложения и история на сайте."
+              "title": "PyPI, сообщество и оформление",
+              "detail": "Выбирайте версии PyPI, продолжайте заполнять профиль через аватар сообщества, пользуйтесь улучшениями Turtle и ИИ, выбирайте чёрный значок и скачивайте пример с Марио."
             }
+          },
+          "websiteDetails": {
+            "en": "PyPI results let you select a version and install directly. Installed-package details are simpler, and installation compatibility has improved for Paramiko, Seaborn, and pyaes. Community Turtle projects have launch and rerun fixes, and project cards show the Pro libraries required to run them. If you choose Later on the Community profile screen, tap the top-left avatar to resume your draft in the same sign-in session. If the required details are complete, the avatar opens your profile.\n\nAgent and editor AI display two complete lines in collapsed reasoning previews. Agent’s HTML preview has less space at the top. The tab bar icons and the double-snake app icon have been updated, and the black app icon is selectable in light mode.\n\nNewly initialized examples include a Mario script that downloads the complete project on first run, then works offline. Settings shows the installed version and opens the website changelog.",
+            "es": "Selecciona la versión e instala directamente desde los resultados de PyPI. Los detalles de los paquetes instalados son más sencillos y ha mejorado la compatibilidad de instalación de Paramiko, Seaborn y pyaes. Se corrigieron problemas al iniciar y volver a ejecutar proyectos Turtle de la comunidad, y sus fichas indican las bibliotecas Pro necesarias. Si eliges Más tarde en la pantalla del perfil de la comunidad, toca el avatar superior izquierdo para retomar el borrador en la misma sesión. Si ya completaste los datos obligatorios, el avatar abre tu perfil.\n\nLas vistas plegadas del razonamiento del Agent y de la IA del editor muestran dos líneas completas. La vista HTML del Agent tiene menos espacio arriba. Se actualizaron los iconos de las pestañas y el icono de las dos serpientes, cuya versión negra también puede elegirse en el modo claro.\n\nLos ejemplos recién inicializados incluyen un script de Mario que descarga el proyecto completo la primera vez y después funciona sin conexión. En Ajustes puedes ver la versión instalada y abrir el historial del sitio web.",
+            "pt-BR": "Escolha a versão e instale diretamente nos resultados do PyPI. Os detalhes de pacotes instalados estão mais simples e a instalação de Paramiko, Seaborn e pyaes está mais compatível. Corrigimos falhas ao abrir e executar novamente projetos Turtle da comunidade. Os cartões indicam as bibliotecas Pro necessárias para executar cada projeto. Se escolher Mais tarde na tela de perfil da comunidade, toque no avatar no canto superior esquerdo para retomar o rascunho na mesma sessão. Com os campos obrigatórios preenchidos, o avatar abre o perfil.\n\nO Agent e a IA do editor mostram duas linhas completas na prévia recolhida do raciocínio. A prévia HTML do Agent tem menos espaço no topo. Atualizamos os ícones das abas e o ícone das duas serpentes, e a opção preta pode ser escolhida também no modo claro.\n\nOs exemplos recém-inicializados incluem um script do Mario que baixa o projeto completo na primeira execução e depois funciona offline. Os Ajustes exibem a versão instalada e abrem o histórico de versões no site.",
+            "de": "In den PyPI-Suchergebnissen kannst du eine Version wählen und direkt installieren. Die Details installierter Pakete sind übersichtlicher. Die Kompatibilität bei der Installation von Paramiko, Seaborn und pyaes wurde verbessert. Probleme beim Start und erneuten Ausführen von Turtle-Projekten der Community wurden behoben. Die Projektkarten zeigen die zum Ausführen benötigten Pro-Bibliotheken. Wählst du auf der Community-Profilseite „Später“, kannst du oben links auf den Avatar tippen und den Entwurf in derselben Anmeldesitzung fortsetzen. Sind die Pflichtangaben vollständig, öffnet der Avatar dein Profil.\n\nDie eingeklappten Vorschauen der Gedankenschritte von Agent und Editor-KI zeigen zwei vollständige Zeilen. Über der HTML-Vorschau im Agent ist weniger Leerraum. Die Tab-Symbole und das App-Symbol mit den zwei Schlangen wurden aktualisiert. Die schwarze Variante kann auch im hellen Modus ausgewählt werden.\n\nBei neu initialisierten Beispielen enthält die Sammlung ein Mario-Skript, das das vollständige Projekt beim ersten Start herunterlädt. Danach läuft es offline. In den Einstellungen findest du die installierte Version und den Versionsverlauf auf der Website.",
+            "fr": "Choisissez une version et installez le paquet directement depuis les résultats PyPI. Les détails des paquets installés sont allégés et la compatibilité est améliorée pour Paramiko, Seaborn et pyaes. Le lancement et la relance des projets Turtle de la communauté ont été corrigés, et leurs fiches indiquent les bibliothèques Pro nécessaires. Si vous choisissez Plus tard sur l’écran du profil de la communauté, touchez l’avatar en haut à gauche pour reprendre le brouillon dans la même session. Si les champs obligatoires sont remplis, l’avatar ouvre votre profil.\n\nLes aperçus repliés du raisonnement d’Agent et de l’IA de l’éditeur affichent deux lignes complètes. L’aperçu HTML d’Agent a moins d’espace en haut. Les icônes des onglets et l’icône à deux serpents ont été actualisées. L’icône noire peut aussi être choisie en mode clair.\n\nLes exemples nouvellement initialisés comprennent un script Mario qui télécharge le projet complet à la première exécution. Il fonctionne ensuite hors ligne. Les réglages affichent la version installée et ouvrent l’historique des versions sur le site.",
+            "zh-Hans": "PyPI 搜索结果可直接选版本和安装，已安装详情更简洁，并改进 Paramiko、Seaborn 和 pyaes 的安装兼容性。修复社区 Turtle 作品启动和重跑的问题，作品卡片会提示运行所需的 Pro 库。在社区资料页点「稍后」后，可从左上角头像继续填写本次登录会话的草稿，必填资料已完成时直接进入个人主页。\n\n主 Agent 和编辑器 AI 的折叠思考预览可完整显示两行，Agent 的 HTML 预览减少顶部留白。更新了首页、设置、Agent、SSH 和社区的底栏图标，以及支持深色外观的双蛇 App 图标，浅色模式也可手动选用黑底图标。\n\n新初始化的示例中加入马里奥脚本，首次下载完整项目后可离线运行。设置里可以查看当前版本和官网更新日志。",
+            "zh-Hant": "PyPI 搜尋結果可直接選擇版本和安裝。已安裝套件的詳細資料更精簡，也改善了 Paramiko、Seaborn 和 pyaes 的安裝相容性。修正社群 Turtle 作品啟動和重新執行的問題，作品卡片會提示執行所需的 Pro 套件。在社群個人資料頁點選「稍後」後，可從左上角頭像繼續填寫本次登入階段的草稿。必填資料已完成時會直接開啟個人主頁。\n\n主 Agent 和編輯器 AI 的摺疊思考預覽可完整顯示兩行，Agent 的 HTML 預覽減少了頂部留白。更新首頁、設定、Agent、SSH 和社群的分頁列圖示，以及支援深色外觀的雙蛇 App 圖示，淺色模式也可手動選用黑底圖示。\n\n新初始化的範例加入瑪利歐腳本，首次下載完整專案後可離線執行。設定中可查看目前版本及前往官網版本記錄。",
+            "ja": "PyPI の検索結果からバージョンを選んでインストールできます。インストール済みパッケージの詳細を整理し、Paramiko、Seaborn、pyaes のインストール互換性を改善しました。コミュニティの Turtle 作品の起動・再実行の問題を修正し、実行に必要な Pro ライブラリを作品カードに表示します。コミュニティのプロフィール設定で「後で」を選んでも、左上のアバターから同じログインセッションの下書きを再開できます。必須項目を入力済みの場合はプロフィールが開きます。\n\nAgent とエディタの AI は、折りたたんだ思考プレビューでも2行を完全に表示します。Agent の HTML プレビューは上部の余白を減らしました。タブバーと2匹のヘビのアイコンを更新し、ライトモードでも黒いアプリアイコンを選べます。\n\n新しく初期化したサンプルには、初回実行時にプロジェクト全体をダウンロードするマリオのスクリプトが含まれます。ダウンロード後はオフラインで実行でき、設定ではインストール済みのバージョンと公式サイトの履歴を確認できます。",
+            "ko": "PyPI 검색 결과에서 버전을 골라 바로 설치할 수 있습니다. 설치된 패키지의 상세 정보가 간결해졌으며 Paramiko, Seaborn, pyaes의 설치 호환성을 개선했습니다. 커뮤니티 Turtle 작품의 시작 및 재실행 문제를 수정했고, 작품 카드에 실행에 필요한 Pro 라이브러리를 표시합니다. 커뮤니티 프로필에서 ‘나중에’를 선택한 뒤 왼쪽 상단 아바타를 누르면 같은 로그인 세션에서 작성 중인 내용을 이어갈 수 있습니다. 필수 정보를 모두 입력했다면 프로필이 바로 열립니다.\n\nAgent와 편집기 AI의 접힌 추론 미리보기에 두 줄이 온전히 표시됩니다. Agent의 HTML 미리보기 위쪽 여백이 줄었습니다. 탭 막대 아이콘과 두 뱀 앱 아이콘을 업데이트했으며 라이트 모드에서도 검은 앱 아이콘을 고를 수 있습니다.\n\n새로 초기화한 예제에는 처음 실행할 때 전체 프로젝트를 받는 마리오 스크립트가 포함됩니다. 다운로드한 뒤에는 오프라인에서 실행할 수 있습니다. 설정에서 설치된 버전을 보고 공식 웹사이트의 업데이트 내역을 열 수 있습니다.",
+            "ru": "Выбирайте версию и устанавливайте пакет прямо из результатов поиска PyPI. Карточки установленных пакетов стали проще, а совместимость установки Paramiko, Seaborn и pyaes улучшена. Исправлены запуск и повторный запуск проектов Turtle из сообщества. На карточках проектов показаны необходимые библиотеки Pro. Если на экране профиля сообщества выбрать «Позже», нажатие на аватар в левом верхнем углу продолжит заполнение черновика в том же сеансе. Если обязательные поля уже заполнены, откроется профиль.\n\nКраткие превью рассуждений Agent и ИИ в редакторе показывают две полные строки. У HTML-превью Agent стало меньше свободного места сверху. Обновлены значки вкладок и значок приложения с двумя змеями. Чёрный вариант можно выбрать и в светлом режиме.\n\nВ новые наборы примеров добавлен скрипт с Марио, который при первом запуске скачивает весь проект, а затем работает без интернета. Установленную версию и историю обновлений на сайте можно открыть в настройках."
           }
         }
-      ]
+      ],
+      "libraryUpdates": {
+        "localizations": {
+          "en": "Library updates",
+          "es": "Bibliotecas actualizadas",
+          "pt-BR": "Bibliotecas atualizadas",
+          "de": "Bibliotheksupdates",
+          "fr": "Bibliothèques mises à jour",
+          "zh-Hans": "本版库更新",
+          "zh-Hant": "本版套件更新",
+          "ja": "更新されたライブラリ",
+          "ko": "라이브러리 업데이트",
+          "ru": "Обновлённые библиотеки"
+        },
+        "rows": [
+          {
+            "name": "aiogram",
+            "version": "3.34.0"
+          },
+          {
+            "name": "aiohappyeyeballs",
+            "version": "2.7.1"
+          },
+          {
+            "name": "annotated-types",
+            "version": "0.8.0"
+          },
+          {
+            "name": "AnyIO",
+            "version": "4.16.0"
+          },
+          {
+            "name": "argon2-cffi-bindings",
+            "version": "26.2.0"
+          },
+          {
+            "name": "attrs",
+            "version": "26.1.0"
+          },
+          {
+            "name": "bitarray",
+            "version": "3.12.4"
+          },
+          {
+            "name": "Black",
+            "version": "26.10.1"
+          },
+          {
+            "name": "Brotli",
+            "version": "1.2.1"
+          },
+          {
+            "name": "charset-normalizer",
+            "version": "3.4.7"
+          },
+          {
+            "name": "Click",
+            "version": "8.5.1"
+          },
+          {
+            "name": "cloudpickle",
+            "version": "3.1.3"
+          },
+          {
+            "name": "contourpy",
+            "version": "1.4.0"
+          },
+          {
+            "name": "coverage",
+            "version": "7.17.5"
+          },
+          {
+            "name": "cryptography",
+            "version": "50.0.2"
+          },
+          {
+            "name": "decorator",
+            "version": "5.3.2"
+          },
+          {
+            "name": "dulwich",
+            "version": "1.2.22"
+          },
+          {
+            "name": "filelock",
+            "version": "4.3.1"
+          },
+          {
+            "name": "FontTools",
+            "version": "4.69.1"
+          },
+          {
+            "name": "fsspec",
+            "version": "2026.9.0"
+          },
+          {
+            "name": "httptools",
+            "version": "0.9.0"
+          },
+          {
+            "name": "HTTPX",
+            "version": "0.29.0"
+          },
+          {
+            "name": "idna",
+            "version": "3.20"
+          },
+          {
+            "name": "IPython",
+            "version": "9.19.1"
+          },
+          {
+            "name": "Jedi",
+            "version": "0.20.1"
+          },
+          {
+            "name": "jiter",
+            "version": "0.19.0"
+          },
+          {
+            "name": "Joblib",
+            "version": "1.6.0"
+          },
+          {
+            "name": "libyaml",
+            "version": "0.2.7"
+          },
+          {
+            "name": "lru-dict",
+            "version": "1.4.1"
+          },
+          {
+            "name": "lxml",
+            "version": "6.2.0"
+          },
+          {
+            "name": "markdown-it-py",
+            "version": "4.3.0"
+          },
+          {
+            "name": "Matplotlib",
+            "version": "3.11.2"
+          },
+          {
+            "name": "msgpack",
+            "version": "1.2.4"
+          },
+          {
+            "name": "msgspec",
+            "version": "0.22.0"
+          },
+          {
+            "name": "mypy-extensions",
+            "version": "1.2.0"
+          },
+          {
+            "name": "Narwhals",
+            "version": "2.29.0"
+          },
+          {
+            "name": "NumPy",
+            "version": "2.5.5"
+          },
+          {
+            "name": "packaging",
+            "version": "26.4"
+          },
+          {
+            "name": "parso",
+            "version": "0.8.7"
+          },
+          {
+            "name": "pathspec",
+            "version": "1.1.1"
+          },
+          {
+            "name": "pip",
+            "version": "26.3"
+          },
+          {
+            "name": "platformdirs",
+            "version": "4.14.8"
+          },
+          {
+            "name": "prompt_toolkit",
+            "version": "3.0.53"
+          },
+          {
+            "name": "pycparser",
+            "version": "3.12"
+          },
+          {
+            "name": "PyCryptodome",
+            "version": "3.24.1"
+          },
+          {
+            "name": "PyCryptodomex",
+            "version": "3.24.1"
+          },
+          {
+            "name": "Pydantic",
+            "version": "2.14.4"
+          },
+          {
+            "name": "pydantic-core",
+            "version": "2.50.5"
+          },
+          {
+            "name": "Pygments",
+            "version": "2.21.0"
+          },
+          {
+            "name": "PyNaCl",
+            "version": "1.6.2"
+          },
+          {
+            "name": "python-rapidjson",
+            "version": "1.26"
+          },
+          {
+            "name": "pytokens",
+            "version": "0.4.1"
+          },
+          {
+            "name": "pytz",
+            "version": "2026.6"
+          },
+          {
+            "name": "PyYAML",
+            "version": "6.0.4"
+          },
+          {
+            "name": "regex",
+            "version": "2026.11.25"
+          },
+          {
+            "name": "setproctitle",
+            "version": "1.3.8"
+          },
+          {
+            "name": "simplejson",
+            "version": "4.3.0"
+          },
+          {
+            "name": "threadpoolctl",
+            "version": "3.8.0"
+          },
+          {
+            "name": "tokenizers",
+            "version": "0.23.3"
+          },
+          {
+            "name": "toolz",
+            "version": "1.2.0"
+          },
+          {
+            "name": "Tornado",
+            "version": "6.6.1"
+          },
+          {
+            "name": "tqdm",
+            "version": "4.70.1"
+          },
+          {
+            "name": "ujson",
+            "version": "5.13.0"
+          },
+          {
+            "name": "urllib3",
+            "version": "2.8.0"
+          },
+          {
+            "name": "wcwidth",
+            "version": "0.2.14"
+          },
+          {
+            "name": "websocket-client",
+            "version": "1.9.2"
+          },
+          {
+            "name": "wrapt",
+            "version": "2.5.2"
+          },
+          {
+            "name": "yarl",
+            "version": "1.25.1"
+          }
+        ]
+      }
     },
     {
       "version": "1.8.6",

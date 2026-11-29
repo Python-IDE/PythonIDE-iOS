@@ -64,6 +64,23 @@
     }
   }
 
+  function libraryUpdatesSection(updates) {
+    const section = document.createElement("details");
+    section.className = "changelog-libraries";
+    const summary = document.createElement("summary");
+    summary.textContent = updates.localizations[language];
+    section.append(summary);
+
+    const list = document.createElement("ul");
+    for (const update of updates.rows) {
+      const item = document.createElement("li");
+      item.textContent = `${update.name} ${update.version}`;
+      list.append(item);
+    }
+    section.append(list);
+    return section;
+  }
+
   function releaseArticle(release) {
     const article = document.createElement("article");
     article.className = "changelog-release";
@@ -84,11 +101,12 @@
       const title = document.createElement("strong");
       const detail = document.createElement("p");
       title.textContent = notes.title;
-      detail.textContent = notes.detail;
+      detail.textContent = highlight.websiteDetails?.[language] ?? notes.detail;
       item.append(title, detail);
       list.append(item);
     }
     article.append(heading, list);
+    if (release.libraryUpdates) article.append(libraryUpdatesSection(release.libraryUpdates));
     return article;
   }
 
