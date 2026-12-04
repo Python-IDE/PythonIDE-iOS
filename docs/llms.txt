@@ -6,6 +6,7 @@
 
 - [Agent development](https://pythonide.xin/docs/pages/agent-development-index/): install Agent Skills and read coding rules for external agents.
 - [Developer docs portal](https://pythonide.xin/docs/): browsable AppUI, Widget, and native module documentation.
+- [Tkinter on iPhone and iPad](https://pythonide.xin/docs/pages/tkinter-module/): offline Tkinter scripts in PythonIDE 1.8.9.
 - [Agent Skills install](npx skills add Python-IDE/pythonide-skills -g): recommended global install for coding agents (Codex, Claude Code, Gemini CLI, etc.).
 - [Full AI context](https://pythonide.xin/llms-full.txt): combined generation rules, quick starts, and complete public API surfaces.
 
@@ -92,6 +93,7 @@
 - Use `widget` for iOS Home Screen widgets.
 - Use `scene` for 2D scene/game scripts.
 - Use `ui` only for Pythonista-compatible UI scripts.
+- Use the bundled `tkinter` for Tkinter scripts in the foreground editor or terminal on iPhone and iPad with PythonIDE 1.8.9 or later.
 - Use iOS native modules only when listed in the native capabilities schema.
 - Do not invent APIs. Do not use tkinter, PyQt, Flask, Streamlit, or browser/server frameworks for Mini Apps or widgets.
 - Output runnable Python code for PythonIDE unless the user asks for explanation only.

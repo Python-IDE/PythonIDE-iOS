@@ -144,6 +144,13 @@
 </div>
 </details>
 <details class="nav-collection">
+<summary><a href="../../collections/tkinter/">Tkinter</a></summary>
+<div class="nav-group">
+<div class="nav-group-title">快速上手</div>
+<a class="nav-link" href="../../pages/tkinter-module/">Tkinter</a>
+</div>
+</details>
+<details class="nav-collection">
 <summary><a href="../../collections/scene/">scene</a></summary>
 <div class="nav-group">
 <div class="nav-group-title">快速上手</div>
@@ -382,9 +389,9 @@ appui.run(body, state=state)</code></pre>
 <hr>
 <h2 id="api-参考"><a class="heading-anchor" href="#api-参考">#</a>API 参考</h2>
 <h3 id="先选运行时"><a class="heading-anchor" href="#先选运行时">#</a>先选运行时</h3>
-<div class="table-scroll"><table><thead><tr><th>目标</th><th>首选</th></tr></thead><tbody><tr><td>工具页、设置页、列表页、媒体控制</td><td><a href="../../pages/appui-module/">appui</a></td></tr><tr><td>主屏/锁屏/StandBy 小组件</td><td><a href="../../pages/widget-module/">widget</a></td></tr><tr><td>Pythonista 风格命令式 UI</td><td><a href="../../pages/ui-module/">ui</a></td></tr><tr><td>2D 游戏、物理、逐帧绘制</td><td><a href="../../pages/scene-module/">scene</a></td></tr><tr><td>系统能力（照片、定位等）</td><td>对应原生模块 + AppUI 按钮</td></tr><tr><td>纯脚本、日志输出</td><td>Python + <a href="../../pages/console-module/">console</a></td></tr></tbody></table></div>
+<div class="table-scroll"><table><thead><tr><th>目标</th><th>首选</th></tr></thead><tbody><tr><td>工具页、设置页、列表页、媒体控制</td><td><a href="../../pages/appui-module/">appui</a></td></tr><tr><td>主屏/锁屏/StandBy 小组件</td><td><a href="../../pages/widget-module/">widget</a></td></tr><tr><td>Pythonista 风格命令式 UI</td><td><a href="../../pages/ui-module/">ui</a></td></tr><tr><td>离线运行 Tkinter 脚本</td><td><a href="../../pages/tkinter-module/">Tkinter</a>（需 PythonIDE 1.8.9）</td></tr><tr><td>2D 游戏、物理、逐帧绘制</td><td><a href="../../pages/scene-module/">scene</a></td></tr><tr><td>系统能力（照片、定位等）</td><td>对应原生模块 + AppUI 按钮</td></tr><tr><td>纯脚本、日志输出</td><td>Python + <a href="../../pages/console-module/">console</a></td></tr></tbody></table></div>
 <h3 id="ui-与渲染"><a class="heading-anchor" href="#ui-与渲染">#</a>UI 与渲染</h3>
-<div class="table-scroll"><table><thead><tr><th>模块</th><th>导入名</th><th>用途</th></tr></thead><tbody><tr><td><a href="../../pages/appui-module/">appui</a></td><td><code>import appui</code></td><td>声明式原生界面与 MiniApp</td></tr><tr><td><a href="../../pages/aurora-system/">aurora_system</a></td><td><code>import aurora_system</code></td><td>相机、传感器等实时事件</td></tr><tr><td><a href="../../pages/aurora-toolkit/">aurora_toolkit</a></td><td><code>import aurora_toolkit</code></td><td>高频更新与批量刷新工具</td></tr><tr><td><a href="../../pages/ui-module/">ui</a></td><td><code>import ui</code></td><td>Pythonista 风格 UI</td></tr><tr><td><a href="../../pages/scene-module/">scene</a></td><td><code>import scene</code></td><td>2D 场景、<code>scene.run</code>、节点、Action、物理与 Classic 绘图</td></tr><tr><td><a href="../../pages/turtle-module/">turtle</a></td><td><code>import turtle</code></td><td>原生 turtle 绘图</td></tr></tbody></table></div>
+<div class="table-scroll"><table><thead><tr><th>模块</th><th>导入名</th><th>用途</th></tr></thead><tbody><tr><td><a href="../../pages/appui-module/">appui</a></td><td><code>import appui</code></td><td>声明式原生界面与 MiniApp</td></tr><tr><td><a href="../../pages/aurora-system/">aurora_system</a></td><td><code>import aurora_system</code></td><td>相机、传感器等实时事件</td></tr><tr><td><a href="../../pages/aurora-toolkit/">aurora_toolkit</a></td><td><code>import aurora_toolkit</code></td><td>高频更新与批量刷新工具</td></tr><tr><td><a href="../../pages/ui-module/">ui</a></td><td><code>import ui</code></td><td>Pythonista 风格 UI</td></tr><tr><td><a href="../../pages/tkinter-module/">Tkinter</a></td><td><code>import tkinter</code></td><td>前台运行桌面风格的窗口、控件和画布（需 1.8.9）</td></tr><tr><td><a href="../../pages/scene-module/">scene</a></td><td><code>import scene</code></td><td>2D 场景、<code>scene.run</code>、节点、Action、物理与 Classic 绘图</td></tr><tr><td><a href="../../pages/turtle-module/">turtle</a></td><td><code>import turtle</code></td><td>原生 turtle 绘图</td></tr></tbody></table></div>
 <h3 id="设备与传感器"><a class="heading-anchor" href="#设备与传感器">#</a>设备与传感器</h3>
 <div class="table-scroll"><table><thead><tr><th>模块</th><th>导入名</th><th>用途</th></tr></thead><tbody><tr><td><a href="../../pages/device-module/">device</a></td><td><code>import device</code></td><td>设备、屏幕、电池</td></tr><tr><td><a href="../../pages/location-module/">location</a></td><td><code>import location</code></td><td>定位、指南针、地理编码</td></tr><tr><td><a href="../../pages/motion-module/">motion</a></td><td><code>import motion</code></td><td>加速度计、陀螺仪、气压计</td></tr><tr><td><a href="../../pages/haptics-module/">haptics</a></td><td><code>import haptics</code></td><td>触觉反馈</td></tr><tr><td><a href="../../pages/biometric-module/">biometric</a></td><td><code>import biometric</code></td><td>Face ID / Touch ID</td></tr></tbody></table></div>
 <h3 id="系统服务"><a class="heading-anchor" href="#系统服务">#</a>系统服务</h3>

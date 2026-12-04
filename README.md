@@ -66,6 +66,10 @@ Python 脚本 → MiniApp / Widget / Shortcuts
 
 App Store 版 1.8.1 内置 Python 3.15.2 和 104 个发行包。可通过 PyPI 或 Wheel 安装其他兼容的纯 Python 包。
 
+### Tkinter 离线运行
+
+PythonIDE 1.8.9 在 iPhone 和 iPad 上内置 Tkinter。从编辑器运行现成的 `.py` 文件，即可离线打开 Tk 窗口并使用 `ttk` 控件，无需通过 PyPI 安装。宽窗口可双指横移，也可一键查看完整窗口。[查看用法与示例](https://pythonide.xin/docs/pages/tkinter-module/)
+
 ### 主要科学计算与开发包
 
 | 包 | 内置版本 | 用途 |
