@@ -7,6 +7,7 @@
 - [Agent development](https://pythonide.xin/docs/pages/agent-development-index/): install Agent Skills and read coding rules for external agents.
 - [Developer docs portal](https://pythonide.xin/docs/): browsable AppUI, Widget, and native module documentation.
 - [Tkinter on iPhone and iPad](https://pythonide.xin/docs/pages/tkinter-module/): offline Tkinter scripts in PythonIDE 1.8.9.
+- [Turtle in PythonIDE 1.8.9](https://pythonide.xin/docs/pages/turtle-module/#pythonide-1.8.9) covers the added standard names and the original CPython clock.
 - [Agent Skills install](npx skills add Python-IDE/pythonide-skills -g): recommended global install for coding agents (Codex, Claude Code, Gemini CLI, etc.).
 - [Full AI context](https://pythonide.xin/llms-full.txt): combined generation rules, quick starts, and complete public API surfaces.
 

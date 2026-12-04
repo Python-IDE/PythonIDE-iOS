@@ -70,6 +70,12 @@ App Store 版 1.8.1 内置 Python 3.15.2 和 104 个发行包。可通过 PyPI �
 
 PythonIDE 1.8.9 在 iPhone 和 iPad 上内置 Tkinter。从编辑器运行现成的 `.py` 文件，即可离线打开 Tk 窗口并使用 `ttk` 控件，无需通过 PyPI 安装。宽窗口可双指横移，也可一键查看完整窗口。[查看用法与示例](https://pythonide.xin/docs/pages/tkinter-module/)
 
+### Turtle 标准接口与原版时钟
+
+PythonIDE 1.8.9 为内置 `turtle` 补齐 27 个 CPython 3.15 公开名称，包括 `begin_poly()`、`end_poly()`、`get_poly()`、`clone()`、`setundobuffer()`、`shapetransform()`、`teleport()` 和 `no_animation()`。[查看完整接口清单](https://pythonide.xin/docs/pages/turtle-module/#pythonide-1.8.9)
+
+原版 `clock.py` 可直接在 1.8.9 编辑器离线运行。时钟指针使用脚本定义的形状，已在 iPhone 上确认秒针正常走动。[CPython 原版时钟](https://github.com/python/cpython/blob/v3.15.2/Lib/turtledemo/clock.py)
+
 ### 主要科学计算与开发包
 
 | 包 | 内置版本 | 用途 |

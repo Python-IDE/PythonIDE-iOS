@@ -11,6 +11,7 @@ AI one-page URL: https://pythonide.xin/docs/pages/agent-development-index/
 - Use `scene` for 2D scenes and game-style scripts.
 - Use `ui` for Pythonista-compatible view scripts.
 - Use [Tkinter](https://pythonide.xin/docs/pages/tkinter-module/) for requested Tkinter scripts in the foreground editor or terminal on iPhone and iPad with PythonIDE 1.8.9 or later.
+- Use the bundled [Turtle](https://pythonide.xin/docs/pages/turtle-module/#pythonide-1.8.9) for Turtle scripts. In PythonIDE 1.8.9 the original CPython clock runs unchanged with polygon recording and `ontimer()` callbacks during `mainloop()`.
 - Route native capabilities from `native_capabilities_schema.json` v2 by entry kind: `module` (`import`), `appui_bridge` (`appui` component), `topic` (no import), or `reference`.
 - Do not invent APIs or parameters.
 - Do not use PyQt, Flask, Streamlit, web servers, or browser UI frameworks.
