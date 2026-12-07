@@ -2,6 +2,296 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "1.8.9",
+      "highlights": [
+        {
+          "id": "v189GitSync",
+          "localizations": {
+            "en": {
+              "title": "Widgets, Git, and Terminal",
+              "detail": "Preview widgets live and publish extra-large widgets with state per configuration, track Git sync, and keep Matplotlib plots and styles separate for each run."
+            },
+            "es": {
+              "title": "Widgets, Git y Terminal",
+              "detail": "Previsualiza widgets en directo y publica tamaños extragrandes con estado por configuración, sigue la sincronización de Git y separa los gráficos y estilos de cada ejecución de Matplotlib."
+            },
+            "pt-BR": {
+              "title": "Widgets, Git e Terminal",
+              "detail": "Veja os widgets ao vivo e publique tamanhos extragrandes com estado por configuração, acompanhe a sincronização do Git e separe os gráficos e estilos de cada execução do Matplotlib."
+            },
+            "de": {
+              "title": "Widgets, Git und Terminal",
+              "detail": "Prüfe Widgets live und veröffentliche extragroße Widgets mit eigenem Status je Konfiguration, verfolge den Git-Abgleich und trenne Matplotlib-Diagramme und -Stile je Lauf."
+            },
+            "fr": {
+              "title": "Widgets, Git et Terminal",
+              "detail": "Prévisualisez les widgets en direct et publiez-les en très grand, suivez la synchronisation Git et gardez des graphiques et des styles Matplotlib propres à chaque exécution."
+            },
+            "zh-Hans": {
+              "title": "小组件、Git 与终端",
+              "detail": "实时预览和发布超大小组件，查看 Git 同步进度，Matplotlib 每次运行独立绘图和设置样式。"
+            },
+            "zh-Hant": {
+              "title": "小工具、Git 與終端機",
+              "detail": "即時預覽和發佈超大小工具，查看 Git 同步進度，Matplotlib 每次執行獨立繪圖與設定樣式。"
+            },
+            "ja": {
+              "title": "ウィジェット、Git、ターミナル",
+              "detail": "ウィジェットをリアルタイムで確認し、構成ごとに状態を保つ特大サイズを公開できるほか、Gitの同期進捗を確認し、Matplotlibのグラフとスタイルを実行ごとに分けられます。"
+            },
+            "ko": {
+              "title": "위젯, Git 및 터미널",
+              "detail": "위젯을 실시간으로 미리 보고 초대형으로 게시하며, Git 동기화 진행률을 확인하고 Matplotlib의 그래프와 스타일을 실행별로 분리합니다."
+            },
+            "ru": {
+              "title": "Виджеты, Git и терминал",
+              "detail": "Просматривайте виджеты сразу и публикуйте сверхбольшие конфигурации, следите за синхронизацией Git и разделяйте графики и стили разных запусков Matplotlib."
+            }
+          },
+          "websiteDetails": {
+            "en": "Adjust colors and values while the widget preview stays visible, and choose from Home Screen and Lock Screen sizes in the same menu. Publish a configuration to keep its state on the Home Screen. The Home Screen’s edit menu can select which configuration to display.\n\niOS 26 Files has a separate Git button, sync is ready sooner with progress, commits show seconds, the terminal reopens its keyboard and keeps output on failed starts, and the selected tab is mint.\n\nEach Matplotlib script run loads its project’s styles and saves its own charts. The surrounding session’s style is restored when the script ends. On iOS, Matplotlib skips an unsupported font scan.",
+            "es": "Ajusta colores y valores con la vista previa visible y elige los tamaños de la pantalla de inicio o de bloqueo en el mismo menú. Publica una configuración para mantener su estado en la pantalla de inicio. Puedes elegir la configuración desde el menú de edición del widget.\n\nEn iOS 26, Git tiene botón propio, la sincronización con progreso llega antes y los commits incluyen segundos, la terminal reabre el teclado y guarda la salida si falla, y la pestaña activa es menta.\n\nCada script de Matplotlib carga los estilos de su proyecto y guarda sus propios gráficos. Al terminar, se recupera el estilo de la sesión. En iOS se omite una búsqueda de fuentes no disponible.",
+            "pt-BR": "Ajuste cores e valores mantendo a prévia visível e escolha tamanhos da Tela de Início ou da Tela Bloqueada no mesmo menu. Publique uma configuração para preservar seu estado na Tela de Início. Você pode escolher a configuração no menu de edição do widget.\n\nNo iOS 26, o Git tem botão próprio, a sincronização chega antes com progresso e os commits mostram segundos, o terminal reabre o teclado e guarda a saída se não iniciar, e a aba ativa é verde-menta.\n\nCada execução de um script do Matplotlib carrega os estilos do projeto e salva seus próprios gráficos. Ao terminar, o estilo anterior da sessão é restaurado. No iOS, uma busca de fontes indisponível é ignorada.",
+            "de": "Passe Farben und Werte bei sichtbarer Vorschau an und wähle Größen für den Home-Bildschirm und den Sperrbildschirm im selben Menü. Veröffentliche eine Konfiguration, damit ihr Status auf dem Home-Bildschirm erhalten bleibt. Im Bearbeitungsmenü des Widgets kannst du die angezeigte Konfiguration auswählen.\n\niOS 26 zeigt Git separat, Sync ist früher verfügbar und zeigt den Fortschritt, Commits zeigen Sekunden, das Terminal öffnet die Tastatur und behält Ausgabe bei Startfehlern, der aktive Tab ist mint.\n\nJeder Matplotlib-Skriptlauf lädt die Stile seines Projekts und speichert seine eigenen Diagramme. Beim Abschluss wird der Stil der Sitzung wiederhergestellt. Unter iOS entfällt eine nicht verfügbare Schriftsuche.",
+            "fr": "Réglez les couleurs et les valeurs tout en gardant l’aperçu affiché, puis choisissez les tailles pour l’écran d’accueil ou l’écran verrouillé dans le même menu. Publiez une configuration pour conserver son état sur l’écran d’accueil. Le menu de modification du widget permet de choisir la configuration affichée.\n\niOS 26 affiche Git à part, la synchro démarre plus tôt avec progression et commits à la seconde, le terminal rouvre le clavier et garde la sortie si le lancement échoue, et l’onglet actif est menthe.\n\nChaque exécution d’un script Matplotlib charge les styles de son projet et enregistre ses propres graphiques. Le style de la session est rétabli à la fin. Sur iOS, une recherche de polices indisponible est ignorée.",
+            "zh-Hans": "调整颜色和数值时保留小组件预览，可在同一个菜单选择主屏幕或锁屏尺寸。发布后每份配置独立保存状态。长按主屏幕小组件进入编辑菜单，即可选择要显示的配置。\n\niOS 26 首页 Git 独立显示，同步更早、有进度、提交时间到秒，点终端重开键盘，启动失败保留输出，底栏选中薄荷绿。\n\n每次运行 Matplotlib 脚本时加载所在项目的绘图设置，并保存本次生成的图形。脚本结束时恢复当前会话原有的样式。iOS 跳过不适用的字体探测。",
+            "zh-Hant": "調整顏色和數值時會保留小工具預覽，也可在同一個選單選擇主畫面或鎖定畫面的尺寸。發佈後，每份設定會各自保存狀態。按住主畫面小工具開啟編輯選單，即可選擇要顯示的設定。\n\niOS 26 首頁 Git 獨立顯示，同步更早且有進度，提交時間到秒，點終端重開鍵盤，啟動失敗保留輸出，選取分頁薄荷綠。\n\n每次執行 Matplotlib 指令碼都會載入目前專案的繪圖設定，並儲存當次產生的圖表。執行結束時還原工作階段原有的樣式。iOS 會略過不適用的字型偵測。",
+            "ja": "プレビューを表示したまま色や数値を調整し、同じメニューからホーム画面とロック画面のサイズを選べます。公開した構成はホーム画面で個別に状態を保持します。ウィジェットの編集メニューで、表示する構成を選べます。\n\niOS 26のファイル画面でGitを独立表示し、同期の早期開始と進捗、秒単位のコミット時刻、ターミナルのキーボード再表示と起動失敗時の出力保持、選択タブのミント色に対応します。\n\nMatplotlibは実行ごとにプロジェクトの描画設定を読み込み、今回のグラフを保存します。スクリプトが終了すると、セッションのスタイルに戻ります。iOSでは未対応のフォント検索を省きます。",
+            "ko": "미리보기를 유지한 채 색상과 수치를 조정하고 같은 메뉴에서 홈 화면과 잠금 화면 크기를 선택할 수 있습니다. 게시한 구성은 홈 화면에서 개별 상태를 유지합니다. 위젯 편집 메뉴에서 표시할 구성을 선택할 수 있습니다.\n\niOS 26 파일 화면의 Git 버튼을 분리하고, 빠른 동기화와 진행률, 초 단위 커밋 시간, 터미널 키보드 복원과 시작 실패 시 출력 보존, 선택 탭의 민트색을 지원합니다.\n\nMatplotlib 스크립트는 실행할 때 프로젝트의 스타일을 불러와 그 실행에서 만든 그래프를 저장합니다. 스크립트가 끝나면 세션의 원래 스타일을 복원합니다. iOS에서는 지원되지 않는 글꼴 탐색을 건너뜁니다.",
+            "ru": "Меняйте цвета и значения, не закрывая предпросмотр, и выбирайте размеры для экрана «Домой» и экрана блокировки в одном меню. После публикации каждая конфигурация сохраняет своё состояние. В меню редактирования виджета можно выбрать, какую конфигурацию отображать.\n\nВ iOS 26 у Git отдельная кнопка, синхронизация доступна раньше и виден её прогресс, время коммитов до секунд, терминал возвращает клавиатуру и хранит вывод при сбое запуска, активная вкладка мятная.\n\nКаждый запуск скрипта Matplotlib загружает настройки графиков своего проекта и сохраняет графики этого запуска. По завершении восстанавливается стиль сеанса. На iOS пропускается недоступный поиск шрифтов."
+          }
+        },
+        {
+          "id": "v189FTPFileEditing",
+          "localizations": {
+            "en": {
+              "title": "FTP and FTPS file editing",
+              "detail": "Connect via Server in Home’s + menu, then preview images and ZIPs, reuse unchanged copies, sync before running, and keep drafts when autosave conflicts."
+            },
+            "es": {
+              "title": "Edición de archivos FTP y FTPS",
+              "detail": "Conéctate desde «Servidor» en el menú + de Inicio, abre imágenes y ZIP, reutiliza copias sin cambios, sincroniza al ejecutar y conserva borradores si hay conflictos al guardar."
+            },
+            "pt-BR": {
+              "title": "Edição de arquivos FTP e FTPS",
+              "detail": "Conecte-se em “Servidor” no menu + do Início, visualize imagens e ZIPs, reutilize cópias sem alterações, sincronize ao executar e preserve rascunhos em caso de conflito ao salvar."
+            },
+            "de": {
+              "title": "FTP- und FTPS-Dateien bearbeiten",
+              "detail": "Verbinde dich über „Server“ im Plus-Menü der Startseite, öffne Bilder und ZIP-Dateien, nutze unveränderte Kopien, synchronisiere vor dem Start und behalte Entwürfe bei Speicherkonflikten."
+            },
+            "fr": {
+              "title": "Modification de fichiers FTP et FTPS",
+              "detail": "Connectez-vous via « Serveur » dans le menu + de l’accueil, ouvrez les images et les ZIP, réutilisez les copies inchangées, synchronisez avant l’exécution et gardez les brouillons en cas de conflit."
+            },
+            "zh-Hans": {
+              "title": "FTP 和 FTPS 文件编辑",
+              "detail": "在首页「＋」点「服务器」，可预览图片和 ZIP、复用未变文件和增量同步，兼容服务器支持自动写回和冲突草稿。"
+            },
+            "zh-Hant": {
+              "title": "FTP 與 FTPS 檔案編輯",
+              "detail": "從首頁「＋」選「伺服器」，可預覽圖片與 ZIP、重用未變更副本及增量同步，相容伺服器支援自動儲存與衝突草稿。"
+            },
+            "ja": {
+              "title": "FTP・FTPS ファイルの編集",
+              "detail": "ホームの「＋」にある「サーバー」から接続し、画像と ZIP のプレビュー、未変更のコピーの再利用、実行前の差分同期、自動保存が競合した場合の下書き保持ができます。"
+            },
+            "ko": {
+              "title": "FTP 및 FTPS 파일 편집",
+              "detail": "홈의 +에서 ‘서버’로 연결하고, 이미지와 ZIP을 미리 보며, 변경 없는 사본 재사용, 실행 전 동기화, 자동 저장 충돌 시 초안 보존을 이용할 수 있습니다."
+            },
+            "ru": {
+              "title": "Редактирование файлов FTP и FTPS",
+              "detail": "Подключайтесь через «Сервер» в меню «+», открывайте изображения и ZIP, используйте копии неизменённых файлов, синхронизируйте перед запуском и сохраняйте черновики при конфликте автосохранения."
+            }
+          },
+          "websiteDetails": {
+            "en": "Tap Server in Home’s + menu to open the connection form. Browse with thumbnails and folder counts, edit with AI and tabs, autosave on compatible servers, run code with one tap, and extract ZIP files to the server.\n\nReopen with cached folders, item counts, thumbnails and text, sync changed dependencies before runs, and autosave on compatible servers with conflict drafts.\n\nImages and ZIP files open in the Home preview, with loading shown there and cached copies reused when the server version matches.",
+            "es": "En el menú + de Inicio, toca «Servidor» para abrir la configuración de la conexión. Explora con miniaturas y recuentos de carpetas, edita con IA y pestañas, guarda automáticamente en servidores compatibles, ejecuta código con un toque y extrae archivos ZIP en el servidor.\n\nRecupera recuentos, miniaturas y texto al reabrir, sincroniza cambios al ejecutar y guarda automáticamente en servidores compatibles, con borradores si hay conflictos.\n\nLas imágenes y los ZIP se abren en la vista previa de Inicio, que muestra la carga y reutiliza la copia cuando coincide la versión del servidor.",
+            "pt-BR": "No menu + do Início, toque em “Servidor” para abrir o formulário de conexão. Navegue com miniaturas e contagem de itens, edite com IA e abas, salve automaticamente em servidores compatíveis, execute código com um toque e extraia arquivos ZIP no servidor.\n\nReabra com contagens, miniaturas e textos em cache, sincronize alterações ao executar e salve automaticamente em servidores compatíveis com rascunhos em caso de conflito.\n\nImagens e arquivos ZIP abrem na visualização do Início, que mostra o carregamento e reutiliza a cópia quando a versão no servidor coincide.",
+            "de": "Tippe im Plus-Menü der Startseite auf „Server“, um das Verbindungsformular zu öffnen. Sieh Vorschaubilder und die Anzahl der Elemente pro Ordner, bearbeite Dateien mit KI und Tabs, speichere automatisch, starte Code per Tippen und entpacke ZIP-Dateien auf dem Server.\n\nÖffne Ordner mit Anzahl, Vorschaubildern und Text aus dem Cache, synchronisiere Änderungen beim Start und speichere auf kompatiblen Servern automatisch mit Entwürfen bei Konflikten.\n\nBilder und ZIP-Dateien öffnen sich in der Vorschau der Startseite, die den Ladevorgang anzeigt und bei gleichem Serverstand eine vorhandene Kopie nutzt.",
+            "fr": "Dans le menu + de l’accueil, touchez « Serveur » pour configurer la connexion. Affichez les miniatures et le nombre d’éléments par dossier, éditez avec l’IA et les onglets, sauvegardez automatiquement, lancez le code d’un toucher et extrayez les ZIP sur le serveur.\n\nRouvrez avec les compteurs, vignettes et textes en cache, synchronisez les changements à l’exécution et enregistrez automatiquement sur les serveurs compatibles avec reprise des brouillons.\n\nLes images et les ZIP s’ouvrent dans l’aperçu de l’accueil, qui affiche le chargement et réutilise la copie si la version du serveur correspond.",
+            "zh-Hans": "在首页「＋」里点「服务器」，打开「连接服务器」表单。 在首页查看缩略图和文件夹项数，用 AI 和多标签编辑，兼容服务器可自动写回，支持一键运行和解压 ZIP 到服务器。\n\n重进优先显示缓存的列表、项数、缩略图和正文，运行增量同步，支持兼容服务器自动写回及冲突草稿。\n\n图片和 ZIP 直接打开首页预览，加载状态在预览内显示，服务器版本吻合时重用缓存副本。",
+            "zh-Hant": "在首頁「＋」點一下「伺服器」，開啟「連線伺服器」表單。 在首頁查看縮圖與資料夾項目數，使用 AI 和多分頁編輯，相容伺服器可自動寫回，並支援一鍵執行和解壓縮 ZIP 到伺服器。\n\n重進優先顯示快取的列表、項目數、縮圖和內文，執行時同步變更，支援相容伺服器自動寫回及衝突草稿。\n\n圖片與 ZIP 直接開啟首頁預覽，載入狀態顯示在預覽內，伺服器版本相符時使用快取副本。",
+            "ja": "ホームの「＋」で「サーバー」をタップすると接続設定が開きます。 ホームでサムネイルとフォルダ内の項目数を確認でき、AI・タブでの編集、対応サーバーへの自動保存、ワンタップ実行、サーバーへの ZIP 展開ができます。\n\n再表示時に項目数・サムネイル・本文を復元し、実行時に変更を同期し、対応サーバーへの自動保存と競合時の下書き保持に対応します。\n\n画像とZIPはホームと同じプレビューで開き、読み込み状況を表示し、サーバーの版が一致する場合はキャッシュを再利用します。",
+            "ko": "홈의 +에서 ‘서버’를 탭하면 연결 양식이 열립니다. 홈에서 미리보기 이미지와 폴더 항목 수를 확인하고, AI와 탭으로 편집하고, 호환 서버에 자동 저장하고, 한 번 눌러 코드를 실행하거나 ZIP을 서버에 압축 해제할 수 있습니다.\n\n다시 열 때 항목 수, 축소판, 본문을 표시하고 실행할 때 변경을 동기화하며, 호환 서버에 자동 저장하고 충돌 시 초안을 보존합니다.\n\n이미지와 ZIP은 홈과 같은 미리 보기로 열리고, 로딩 상태를 표시하며 서버 버전이 일치하면 캐시된 사본을 사용합니다.",
+            "ru": "Нажмите «Сервер» в меню «+» на главном экране, чтобы открыть форму подключения. Смотрите миниатюры и число элементов в папках, редактируйте с ИИ и вкладками, сохраняйте изменения автоматически на совместимых серверах, запускайте код одним касанием и распаковывайте ZIP на сервере.\n\nПри повторном открытии видны число элементов, миниатюры и текст из кеша, перед запуском обновляются зависимости, а при конфликте автосохранения остаётся черновик.\n\nИзображения и ZIP открываются в предпросмотре главного экрана, где видна загрузка, а при совпадении версии на сервере используется сохранённая копия."
+          }
+        },
+        {
+          "id": "v189Tkinter",
+          "localizations": {
+            "en": {
+              "title": "Tkinter and Turtle",
+              "detail": "Tkinter runs offline with a localized in-app guide marked by a window icon, and Turtle adds 27 standard APIs and runs the original clock demo."
+            },
+            "es": {
+              "title": "Tkinter y Turtle",
+              "detail": "Tkinter funciona sin conexión y tiene una guía traducida con un icono de ventana, mientras que Turtle añade 27 interfaces estándar y ejecuta el reloj original."
+            },
+            "pt-BR": {
+              "title": "Tkinter e Turtle",
+              "detail": "O Tkinter roda offline e tem um guia traduzido com ícone de janela, e o Turtle ganha 27 APIs padrão e executa o relógio original."
+            },
+            "de": {
+              "title": "Tkinter und Turtle",
+              "detail": "Tkinter läuft offline und hat eine übersetzte Anleitung mit Fenstersymbol in der App, und Turtle ergänzt 27 Standard-APIs und startet das Original-Uhrbeispiel."
+            },
+            "fr": {
+              "title": "Tkinter et Turtle",
+              "detail": "Tkinter fonctionne hors ligne avec un guide traduit signalé par une icône de fenêtre, et Turtle ajoute 27 API standard et exécute l’horloge d’origine."
+            },
+            "zh-Hans": {
+              "title": "Tkinter 和 Turtle",
+              "detail": "Tkinter 可离线运行，十语指南带窗口图标，Turtle 补齐 27 个标准接口并可直接运行原版时钟。"
+            },
+            "zh-Hant": {
+              "title": "Tkinter 與 Turtle",
+              "detail": "Tkinter 可離線執行，十語指南附有視窗圖示，Turtle 補齊 27 個標準介面並可直接執行原版時鐘。"
+            },
+            "ja": {
+              "title": "Tkinter と Turtle",
+              "detail": "Tkinter はオフラインで動作し、ウインドウアイコン付きのガイドは各言語に対応し、Turtle は標準 API 27 件と元の時計デモを実行できます。"
+            },
+            "ko": {
+              "title": "Tkinter와 Turtle",
+              "detail": "Tkinter는 오프라인 실행과 창 아이콘이 표시된 현지화 가이드를 지원하며, Turtle은 표준 API 27개와 원본 시계 예제 실행을 지원합니다."
+            },
+            "ru": {
+              "title": "Tkinter и Turtle",
+              "detail": "Tkinter работает офлайн, его переведённое руководство отмечено значком окна, а Turtle поддерживает 27 новых стандартных API и запуск исходного примера часов."
+            }
+          },
+          "websiteDetails": {
+            "en": "Run Tkinter scripts offline with Chinese text and screen rotation, pan wide windows or fit them with one tap, and return to Tkinter after pygame.quit().\n\nTurtle adds 27 standard CPython 3.15 APIs, and the original clock.py runs offline in the editor without changes.\n\nThe in-app developer documentation includes the Tkinter guide and the seven other categories. A window icon identifies Tkinter.",
+            "es": "Ejecuta scripts de Tkinter sin conexión con texto en chino, rotación, desplazamiento lateral y vista completa con un toque, y vuelve a Tkinter tras pygame.quit().\n\nTurtle incorpora 27 interfaces estándar de CPython 3.15 y permite ejecutar el reloj original clock.py sin cambios y sin conexión.\n\nLa documentación para desarrolladores de la app incluye la guía de Tkinter y las otras siete categorías. Un icono de ventana identifica Tkinter.",
+            "pt-BR": "Execute scripts do Tkinter offline com texto em chinês, rotação de tela, deslocamento lateral e visualização completa com um toque, e volte ao Tkinter após pygame.quit().\n\nO Turtle ganhou 27 interfaces padrão do CPython 3.15 e executa o script de relógio original clock.py offline e sem alterações.\n\nA documentação para desenvolvedores no app inclui o guia do Tkinter e as outras sete categorias. Um ícone de janela identifica o Tkinter.",
+            "de": "Führe Tkinter-Skripte offline mit chinesischem Text und Bildschirmdrehung aus, verschiebe breite Fenster seitlich oder zeige sie per Tipp ganz an und kehre nach pygame.quit() zu Tkinter zurück.\n\nTurtle unterstützt 27 zusätzliche Standardschnittstellen aus CPython 3.15, und die Originaluhr clock.py läuft unverändert offline.\n\nDie Entwicklerdokumentation in der App enthält die Tkinter-Anleitung und die sieben weiteren Kategorien. Ein Fenstersymbol kennzeichnet Tkinter.",
+            "fr": "Exécutez Tkinter hors ligne avec du texte en chinois et la rotation d’écran, déplacez les fenêtres larges ou affichez-les en entier d’un toucher, puis revenez à Tkinter après pygame.quit().\n\nTurtle prend en charge 27 interfaces standard supplémentaires de CPython 3.15 et le script d’horloge d’origine clock.py s’exécute hors ligne sans modification.\n\nLa documentation pour les développeurs dans l’app comprend le guide Tkinter et les sept autres catégories. Une icône de fenêtre signale Tkinter.",
+            "zh-Hans": "离线运行现有 Tkinter 脚本，支持中文、横竖屏、宽窗口横移和一键看全，Pygame 退出后可切回。\n\n补齐 27 个 CPython 3.15 标准接口，原版时钟 clock.py 无需改动，可直接离线运行。\n\nApp 内开发者文档可查看 Tkinter 指南及其他七个分类。Tkinter 入口左侧显示窗口图标。",
+            "zh-Hant": "離線執行現有 Tkinter 指令稿，支援中文、直橫向、寬視窗橫移和一鍵顯示全視窗，Pygame 結束後可切回。\n\n補齊 27 個 CPython 3.15 標準介面，原版時鐘 clock.py 無需修改，可直接離線執行。\n\nApp 內開發者文件可查看 Tkinter 指南及其他七個分類。Tkinter 入口左側顯示視窗圖示。",
+            "ja": "Tkinter スクリプトをオフラインで実行でき、中国語表示、画面回転、横移動、ワンタップでの全体表示に対応し、Pygame 終了後は Tkinter に戻れます。\n\nCPython 3.15 の標準 API 27 個に対応し、オリジナルの時計スクリプト clock.py を変更せずにオフラインで実行できます。\n\nアプリ内の開発者向けドキュメントから、Tkinter のガイドとほかの 7 つのカテゴリを開けます。Tkinter の項目にはウインドウアイコンを表示します。",
+            "ko": "Tkinter 스크립트를 오프라인으로 실행하고 중국어 표시, 화면 회전, 가로 이동과 전체 보기를 이용하며, Pygame 종료 후 Tkinter로 돌아올 수 있습니다.\n\nCPython 3.15의 표준 인터페이스 27개를 추가했으며, 원본 시계 스크립트 clock.py를 수정 없이 오프라인에서 실행할 수 있습니다.\n\n앱 내 개발자 문서에서 Tkinter 가이드와 그 밖의 7개 분류를 열 수 있습니다. Tkinter 항목 왼쪽에 창 아이콘이 표시됩니다.",
+            "ru": "Запускайте скрипты Tkinter офлайн с китайским текстом и поворотом экрана, сдвигайте широкие окна или показывайте их целиком одним касанием и возвращайтесь в Tkinter после pygame.quit().\n\nTurtle поддерживает ещё 27 стандартных интерфейсов CPython 3.15, а оригинальный скрипт часов clock.py запускается офлайн без изменений.\n\nВ документации для разработчиков в приложении доступны руководство по Tkinter и ещё семь разделов. Раздел Tkinter отмечен значком окна."
+          }
+        },
+        {
+          "id": "v189PythonistaPyUI",
+          "localizations": {
+            "en": {
+              "title": "Pythonista UI and scenes",
+              "detail": "Open existing .pyui layouts and run scenes with improved textures, actions and shaders, bundled assets and 4× antialiasing on supported devices."
+            },
+            "es": {
+              "title": "Interfaces y escenas de Pythonista",
+              "detail": "Abre tus diseños .pyui y ejecuta escenas con mejoras en texturas, acciones y shaders, recursos incluidos y suavizado 4× en dispositivos compatibles."
+            },
+            "pt-BR": {
+              "title": "Interfaces e cenas do Pythonista",
+              "detail": "Abra layouts .pyui e execute cenas com melhorias em texturas, ações e shaders, recursos incluídos e suavização 4× nos dispositivos compatíveis."
+            },
+            "de": {
+              "title": "Pythonista-Oberflächen und -Szenen",
+              "detail": "Öffne vorhandene .pyui-Layouts und starte Szenen mit verbesserten Texturen, Aktionen und Shadern, enthaltenen Medien und 4-facher Kantenglättung auf unterstützten Geräten."
+            },
+            "fr": {
+              "title": "Interfaces et scènes Pythonista",
+              "detail": "Ouvrez vos fichiers .pyui et lancez vos scènes avec des textures, actions et shaders améliorés, des ressources intégrées et un anticrénelage 4× sur les appareils compatibles."
+            },
+            "zh-Hans": {
+              "title": "Pythonista 界面与场景",
+              "detail": "直接打开 .pyui，改进场景纹理、动作和着色器，保留随包素材，兼容设备支持 4× 抗锯齿。"
+            },
+            "zh-Hant": {
+              "title": "Pythonista 介面與場景",
+              "detail": "直接開啟 .pyui，改進場景紋理、動作與著色器，保留內建素材，相容裝置支援 4× 反鋸齒。"
+            },
+            "ja": {
+              "title": "Pythonista の画面とシーン",
+              "detail": "既存の .pyui を開けるほか、シーンのテクスチャ、アクション、シェーダーを改善し、内蔵素材と対応端末の 4 倍アンチエイリアスを利用できます。"
+            },
+            "ko": {
+              "title": "Pythonista 화면과 장면",
+              "detail": "기존 .pyui를 열고 개선된 텍스처, 동작과 셰이더, 내장 리소스 및 지원 기기의 4× 안티앨리어싱으로 장면을 실행할 수 있습니다."
+            },
+            "ru": {
+              "title": "Интерфейсы и сцены Pythonista",
+              "detail": "Открывайте файлы .pyui и запускайте сцены с улучшенными текстурами, действиями и шейдерами, встроенными ресурсами и 4-кратным сглаживанием на совместимых устройствах."
+            }
+          },
+          "websiteDetails": {
+            "en": "Original .pyui layouts support callbacks and drawing, with fixes for row insertion flicker, delayed animations, and navigation layout.\n\nOpen existing .pyui layouts and use scene scripts with embedded views, transitions, and classic drawing.\n\nOpen existing .pyui layouts and run scenes with improved textures, actions and shaders, bundled assets and 4× antialiasing on supported devices.",
+            "es": "Los diseños .pyui originales admiten acciones y dibujo, con correcciones en el parpadeo al añadir filas, las animaciones con retardo y las pantallas de navegación.\n\nAbre tus diseños .pyui y ejecuta scripts de escenas con vistas integradas, transiciones y dibujo clásico.\n\nAbre tus diseños .pyui y ejecuta escenas con mejoras en texturas, acciones y shaders, recursos incluidos y suavizado 4× en dispositivos compatibles.",
+            "pt-BR": "Os layouts .pyui originais aceitam ações e desenhos, com correções para a cintilação ao inserir linhas, as animações com atraso e o layout das telas de navegação.\n\nAbra seus layouts .pyui e execute scripts de cena com visualizações integradas, transições e desenho clássico.\n\nAbra layouts .pyui e execute cenas com melhorias em texturas, ações e shaders, recursos incluídos e suavização 4× nos dispositivos compatíveis.",
+            "de": "Originale .pyui-Dateien unterstützen Aktionen und Zeichenfunktionen, mit Korrekturen für flackernde Listen beim Einfügen, verzögerte Animationen und das Navigationslayout.\n\nÖffne vorhandene .pyui-Layouts und nutze Szenenskripte mit eingebetteten Ansichten, Übergängen und klassischem Zeichnen.\n\nÖffne vorhandene .pyui-Layouts und starte Szenen mit verbesserten Texturen, Aktionen und Shadern, enthaltenen Medien und 4-facher Kantenglättung auf unterstützten Geräten.",
+            "fr": "Les fichiers .pyui d’origine conservent leurs actions et le dessin, avec des correctifs pour le scintillement à l’ajout de lignes, les animations différées et la navigation.\n\nOuvrez vos mises en page .pyui et lancez des scripts de scène avec vues intégrées, transitions et dessin classique.\n\nOuvrez vos fichiers .pyui et lancez vos scènes avec des textures, actions et shaders améliorés, des ressources intégrées et un anticrénelage 4× sur les appareils compatibles.",
+            "zh-Hans": "原有 .pyui 可直接加载，支持控件回调和绘图，并修复列表增行闪白、延时动画报错和导航页遮挡。\n\n支持加载原有 .pyui，以及运行包含嵌入视图、场景切换和经典绘制的脚本。\n\n直接打开 .pyui，改进场景纹理、动作和着色器，保留随包素材，兼容设备支持 4× 抗锯齿。",
+            "zh-Hant": "原有 .pyui 可直接載入，支援控制項回呼與繪圖，並修正增列閃白、延遲動畫錯誤及導覽頁遮擋。\n\n支援載入原有 .pyui，以及執行包含嵌入視圖、場景切換和經典繪圖的指令碼。\n\n直接開啟 .pyui，改進場景紋理、動作與著色器，保留內建素材，相容裝置支援 4× 反鋸齒。",
+            "ja": "元の .pyui レイアウトでコールバックや描画を利用でき、行の追加時のちらつき、遅延アニメーション、ナビゲーション画面の表示を修正しました。\n\n既存の .pyui を開けるほか、ビューの埋め込みやシーン切り替え、クラシック描画にも対応します。\n\n既存の .pyui を開けるほか、シーンのテクスチャ、アクション、シェーダーを改善し、内蔵素材と対応端末の 4 倍アンチエイリアスを利用できます。",
+            "ko": "기존 .pyui 레이아웃에서 콜백과 그리기를 사용할 수 있으며, 행을 추가할 때의 깜박임과 지연 애니메이션 오류, 탐색 화면의 배치 문제를 수정했습니다.\n\n기존 .pyui 레이아웃을 열고 화면 삽입, 장면 전환, 클래식 그리기를 사용하는 스크립트를 실행할 수 있습니다.\n\n기존 .pyui를 열고 개선된 텍스처, 동작과 셰이더, 내장 리소스 및 지원 기기의 4× 안티앨리어싱으로 장면을 실행할 수 있습니다.",
+            "ru": "Исходные файлы .pyui поддерживают действия и рисование, а мерцание при добавлении строк, ошибки отложенной анимации и размещения экранов навигации исправлены.\n\nОткрывайте существующие .pyui и запускайте сценарии со встроенными представлениями, переходами и классической отрисовкой.\n\nОткрывайте файлы .pyui и запускайте сцены с улучшенными текстурами, действиями и шейдерами, встроенными ресурсами и 4-кратным сглаживанием на совместимых устройствах."
+          }
+        },
+        {
+          "id": "v189ExternalEditor",
+          "localizations": {
+            "en": {
+              "title": "External folders, Agent and tabs",
+              "detail": "Edit linked files in tabs, save to the original, resume Agent replies, use MiniApp in your language, and see smoother Community switching, editor returns, and three-tab AI input."
+            },
+            "es": {
+              "title": "Carpetas externas, Agent y pestañas",
+              "detail": "Edita archivos vinculados con pestañas y guarda en el original, retoma Agent y usa MiniApp en tu idioma, con mejoras en Comunidad, el regreso a Archivos y la entrada de IA con tres pestañas."
+            },
+            "pt-BR": {
+              "title": "Pastas externas, Agent e abas",
+              "detail": "Edite arquivos vinculados com abas e salve no original, retome respostas no Agent e use MiniApp no seu idioma, com melhorias na Comunidade, no retorno a Arquivos e na entrada de IA com três abas."
+            },
+            "de": {
+              "title": "Externe Ordner, Agent und Tabs",
+              "detail": "Bearbeite verknüpfte Dateien in Tabs, speichere im Original und setze Agent-Antworten fort, mit Verbesserungen bei Community, Rückkehr zu Dateien und KI-Eingabe bei drei Tabs."
+            },
+            "fr": {
+              "title": "Dossiers externes, Agent et onglets",
+              "detail": "Éditez les fichiers liés par onglets et enregistrez dans l’original, reprenez les réponses d’Agent et utilisez MiniApp dans votre langue, avec une saisie IA améliorée à trois onglets."
+            },
+            "zh-Hans": {
+              "title": "外部文件夹、Agent 与底栏",
+              "detail": "外部文件可多标签原地编辑，Agent 可续跑，MiniApp 随语言，社区切页、编辑器返回和三标签 AI 输入更稳。"
+            },
+            "zh-Hant": {
+              "title": "外部資料夾與 Agent",
+              "detail": "外部檔案可多標籤原地編輯，Agent 可續答，MiniApp 隨語言，社群換頁、編輯器返回和三標籤 AI 輸入更穩。"
+            },
+            "ja": {
+              "title": "外部フォルダ・Agent・タブ",
+              "detail": "外部ファイルをタブで編集して元のファイルに保存でき、Agent の回答再開、MiniApp の言語対応、コミュニティ切替、編集画面からの復帰、3 タブ時の AI 入力を改善しました。"
+            },
+            "ko": {
+              "title": "외부 폴더, Agent 및 탭",
+              "detail": "외부 파일을 다중 탭으로 편집해 원본에 저장하며, Agent 답변 재개, MiniApp 언어 적용, 커뮤니티 전환, 편집기 복귀 및 탭 세 개의 AI 입력을 개선했습니다."
+            },
+            "ru": {
+              "title": "Внешние папки, Agent и вкладки",
+              "detail": "Редактируйте связанные файлы во вкладках с сохранением в оригинал, продолжайте ответы Agent, пользуйтесь MiniApp на своём языке, возвращайтесь к файлам и вводите текст для ИИ при трёх вкладках."
+            }
+          },
+          "websiteDetails": {
+            "en": "Search and manage external folders with Git, Terminal and Agent, save edits in place, and get responsiveness improvements for startup, Files and Community scrolling, and tab switching.\n\nGit and More appear as separate buttons, section headings match Files, and the file and folder counts appear with the directory title. Opening an external file shows the editor without a brief loading spinner.\n\nLinked files open with controls for their format. Supported HTML files show Code, Preview, and Deploy right away. Turn on file tabs in More. Changes are saved to the original before switching or closing the active tab, and the draft is kept if saving fails.\n\nAgent approvals and errors follow the app language, and a reply can resume after an interruption without repeating completed file writes. The default MiniApp collection follows the app language.\n\nAgent lists connected folders in the current workspace, opens them when needed and lets you focus a conversation on a project from the composer’s + menu.\n\nWith three bottom tabs, the AI input stays at its usual height and opens the keyboard when tapped.\n\nReturning from an editor to the scrolled Files screen restores the compact bar without flashing an empty glass bar.",
+            "es": "Organiza carpetas externas con Git, Terminal y Agent, guarda en el original y disfruta de mejoras al iniciar, al recorrer Archivos y Comunidad y al cambiar de pestaña.\n\nGit y Más se muestran por separado, los encabezados usan el estilo de Archivos y los recuentos aparecen con el título. Al abrir un archivo externo, el editor evita el indicador de carga momentáneo.\n\nLos archivos vinculados se abren con los controles correspondientes a su formato. Los archivos HTML compatibles muestran Código, Vista previa y Desplegar desde el inicio. Activa las pestañas de archivos en Más. Los cambios se guardan en el original antes de cambiar o cerrar la pestaña activa. Si no se pueden guardar, se conserva el borrador.\n\nLas confirmaciones y los errores de Agent siguen el idioma de la app, y puedes reanudar una respuesta sin repetir las escrituras completadas. La colección de MiniApp predeterminada sigue el idioma de la app.\n\nAgent muestra las carpetas conectadas del espacio de trabajo y permite limitar la conversación a un proyecto desde el menú + del cuadro de entrada.\n\nCon tres pestañas inferiores, el campo de IA conserva su altura habitual y abre el teclado al tocarlo.\n\nAl volver del editor a Archivos después de desplazarte, la barra compacta se restaura sin mostrar una barra de cristal vacía.",
+            "pt-BR": "Pesquise e gerencie pastas externas com Git, Terminal e Agent, salve no arquivo original e aproveite melhorias na inicialização, na rolagem em Arquivos e na Comunidade e na troca de abas.\n\nGit e Mais aparecem em botões separados, os títulos das seções seguem o padrão de Arquivos e a contagem aparece junto ao título da pasta. O editor abre arquivos externos sem exibir o indicador de carregamento por um instante.\n\nOs arquivos vinculados abrem com os controles do seu formato. Os arquivos HTML compatíveis mostram Código, Prévia e Publicar logo ao abrir. Ative as abas de arquivos em Mais. As alterações são salvas no original antes de trocar ou fechar a aba ativa. Se o salvamento falhar, o rascunho é mantido.\n\nAs confirmações e os erros do Agent seguem o idioma do app, e respostas interrompidas podem ser retomadas sem repetir gravações concluídas. A coleção padrão de MiniApps segue o idioma do app.\n\nO Agent lista as pastas conectadas no espaço de trabalho e permite focar a conversa em um projeto pelo menu + do campo de entrada.\n\nCom três abas inferiores, o campo de IA mantém a altura habitual e abre o teclado ao ser tocado.\n\nAo voltar do editor para Arquivos após rolar a lista, a barra compacta reaparece sem piscar uma barra de vidro vazia.",
+            "de": "Durchsuche und verwalte externe Ordner mit Git, Terminal und Agent, speichere im Original und nutze Verbesserungen beim Start, beim Scrollen in Dateien und Community sowie beim Tabwechsel.\n\nGit und Mehr erscheinen als getrennte Tasten, die Abschnittstitel folgen dem Layout von Dateien und die Anzahlen erscheinen zusammen mit dem Ordnertitel. Externe Dateien öffnen sich im Editor ohne einen kurz aufblinkenden Ladeindikator.\n\nVerknüpfte Dateien öffnen sich mit den Steuerelementen für ihr Format. Bei geeigneten HTML-Dateien erscheinen Code, Vorschau und Bereitstellen sofort. Über Mehr lassen sich Dateitabs aktivieren. Beim Wechsel oder Schließen des aktiven Tabs werden Änderungen im Original gespeichert. Schlägt das Speichern fehl, bleibt der Entwurf erhalten.\n\nBestätigungen und Fehler von Agent folgen der App-Sprache, und Antworten lassen sich ohne erneutes Schreiben bereits gespeicherter Dateien fortsetzen. Die Standard-MiniApp-Sammlung folgt der App-Sprache.\n\nAgent listet verbundene Ordner im aktuellen Arbeitsbereich und kann über das Plusmenü im Eingabefeld auf ein Projekt eingeschränkt werden.\n\nBei drei unteren Tabs bleibt das KI-Eingabefeld auf seiner gewohnten Höhe und lässt sich zum Öffnen der Tastatur antippen.\n\nBei der Rückkehr vom Editor zur gescrollten Dateien-Ansicht erscheint die kompakte Leiste ohne aufblitzende leere Glasleiste.",
+            "fr": "Gérez vos dossiers externes avec Git, le terminal et Agent, enregistrez dans les fichiers d’origine et profitez d’un démarrage, d’un défilement et de changements d’onglet optimisés.\n\nGit et Plus s’affichent séparément, les en-têtes reprennent le style de Fichiers et le nombre d’éléments s’affiche avec le titre. L’ouverture d’un fichier externe dans l’éditeur évite le bref indicateur de chargement.\n\nLes fichiers liés s’ouvrent avec les commandes adaptées à leur format. Les fichiers HTML compatibles affichent immédiatement Code, Aperçu et Déployer. Activez les onglets de fichiers dans Plus. Les modifications sont enregistrées dans le fichier d’origine avant de changer ou de fermer l’onglet actif. En cas d’échec, le brouillon est conservé.\n\nLes confirmations et erreurs d’Agent suivent la langue de l’app, et la reprise d’une réponse ne répète pas les écritures terminées. La collection MiniApp par défaut suit la langue de l’app.\n\nAgent affiche les dossiers connectés de l’espace de travail et permet de limiter la conversation à un projet depuis le menu + de la zone de saisie.\n\nAvec trois onglets en bas, la saisie du chat IA garde sa hauteur habituelle et ouvre le clavier au toucher.\n\nAu retour de l’éditeur vers la liste Fichiers défilée, la barre compacte revient sans faire apparaître de barre de verre vide.",
+            "zh-Hans": "外部文件夹可搜索、批量操作、原地保存并使用 Git、终端和 Agent，另优化启动、文件滚动、社区和底栏切换。\n\nGit 和更多分别显示，分组标题沿用首页样式，目录项数和主标题同时进入。打开外部文件时，编辑器直接显示画布，正文就绪后呈现内容。\n\n外部文件打开即显示与格式相符的编辑控件，符合条件的 HTML 一打开就能看到「代码」「预览」「部署」。在「更多」中开启多文件标签后，切换或关闭当前标签前会先将修改保存到原文件。保存失败时会保留草稿。\n\nAgent 的确认与错误提示跟随 App 语言，继续回复时沿用已保存的工具结果，避免重复写入文件。 默认 MiniApp 合集随 App 语言显示。\n\nAgent 会列出当前工作区已连接的文件夹，按需打开目录，也可以从输入框的「＋」把对话限定在一个项目。\n\n底栏只显示三个标签时，AI 输入条与四标签时对齐，点按即可唤起键盘。\n\n从编辑器返回已经滚动的文件首页时，收起的底栏直接恢复，空玻璃长条不再闪现。",
+            "zh-Hant": "外部資料夾可搜尋、批次操作、儲存原檔並使用 Git、終端機及 Agent，另改善啟動、檔案捲動、社群和底部切換。\n\nGit 與更多選項分別顯示，分組標題沿用首頁樣式，項目數與主標題同時出現。開啟外部檔案時直接顯示編輯畫布，讀取後顯示內容。\n\n外部檔案開啟時會顯示符合格式的編輯控制項，支援的 HTML 檔案一開啟就能看到「程式碼」「預覽」「部署」。在「更多」中啟用多檔案標籤後，切換或關閉目前標籤前會先將修改儲存到原檔。儲存失敗時會保留草稿。\n\nAgent 的確認與錯誤提示會跟隨 App 語言，繼續回覆時沿用已儲存的工具結果，避免重複寫入檔案。 預設 MiniApp 合集會依 App 語言顯示。\n\nAgent 會列出目前工作區已連線的資料夾，依需要開啟目錄，也可從輸入框的「＋」將對話限定在一個專案。\n\n底部只顯示三個標籤時，AI 輸入列與四個標籤時對齊，點一下即可開啟鍵盤。\n\n從編輯器返回已捲動的檔案首頁時，收合的底欄直接恢復，空白的玻璃長條不再閃現。",
+            "ja": "外部フォルダの検索・一括操作、Git、ターミナル、Agent、元のファイルへの保存に対応し、起動、ファイルとコミュニティのスクロール、タブ切り替えを改善しました。\n\n外部フォルダでは Git と「その他」を別々に表示し、見出しは「ファイル」と同じスタイルにそろえ、項目数はタイトルと一緒に表示されます。外部ファイルを開くときに読み込み表示が一瞬だけ現れることもなくなりました。\n\n外部ファイルを開くと、形式に合った操作がすぐに表示されます。対応する HTML ファイルでは「コード」「プレビュー」「デプロイ」を最初から使えます。「その他」からファイルタブを有効にすると、選択中のタブを切り替えたり閉じたりする前に変更が元のファイルに保存されます。保存できない場合は下書きが残ります。\n\nAgent の確認やエラーはアプリの言語で表示され、回答の再開時に書き込み済みのファイルを再度変更しません。 既定の MiniApp コレクションはアプリの言語で表示されます。\n\nAgent は現在のワークスペースに接続されたフォルダを一覧に表示し、入力欄の「＋」から会話の対象を一つのプロジェクトに絞れます。\n\n下部タブが 3 つのときも、AI の入力欄は普段の高さに表示され、タップでキーボードを開けます。\n\nスクロール済みのファイル一覧に編集画面から戻ると、空のガラスバーが一瞬表示されることなく、縮小したタブバーに戻ります。",
+            "ko": "외부 폴더 검색과 일괄 작업, Git, 터미널, Agent 및 원본 저장을 지원하며 시작, 파일과 커뮤니티 스크롤 및 탭 전환을 개선했습니다.\n\n외부 폴더에서 Git과 더 보기 버튼이 따로 표시되고 섹션 제목은 파일 화면과 같으며 항목 수는 폴더 제목과 함께 나타납니다. 외부 파일을 열 때 편집기의 로딩 표시가 잠깐 깜빡이지 않습니다.\n\n외부 파일을 열면 형식에 맞는 조작 메뉴가 바로 표시됩니다. 지원되는 HTML 파일에서는 코드, 미리보기 및 배포를 곧바로 사용할 수 있습니다. 더 보기에서 파일 탭을 켜면 활성 탭을 전환하거나 닫기 전에 변경 사항을 원본에 저장합니다. 저장에 실패하면 초안을 보존합니다.\n\nAgent 확인과 오류는 앱 언어로 표시되며, 답변을 이어가도 이미 완료된 파일 쓰기를 반복하지 않습니다. 기본 MiniApp 모음은 앱 언어로 표시됩니다.\n\nAgent는 현재 작업 공간에 연결된 폴더를 표시하며, 입력란의 +에서 대화 범위를 하나의 프로젝트로 좁힐 수 있습니다.\n\n하단 탭이 세 개일 때도 AI 입력창이 평소 높이에 표시되며, 누르면 키보드가 열립니다.\n\n편집기에서 스크롤한 파일 화면으로 돌아갈 때 빈 유리 막대가 깜박이지 않고 접힌 탭 막대가 복원됩니다.",
+            "ru": "Ищите и сортируйте внешние папки, работайте с Git, терминалом и Agent и сохраняйте изменения в исходных файлах, а также оцените улучшения запуска, прокрутки файлов и сообщества и переключения вкладок.\n\nВнешние папки показывают Git и меню отдельно, используют заголовки разделов «Файлов» и отображают количество элементов одновременно с названием папки. При открытии внешнего файла в редакторе больше не мелькает индикатор загрузки.\n\nСвязанные файлы открываются с элементами управления для своего формата. Для поддерживаемых файлов HTML сразу доступны «Код», «Просмотр» и «Развёртывание». Включите вкладки файлов в меню «Ещё». Перед переключением или закрытием активной вкладки изменения сохраняются в исходный файл. Если сохранить их не удаётся, черновик остаётся доступным.\n\nПодтверждения и ошибки Agent отображаются на языке приложения, а продолжение ответа не повторяет уже выполненную запись файлов. Названия стандартной коллекции MiniApp теперь отображаются на языке приложения.\n\nAgent показывает подключённые папки текущей рабочей области, а через меню «+» поля ввода разговор можно ограничить одним проектом.\n\nПри трёх нижних вкладках поле ввода ИИ-чата остаётся на обычной высоте и открывает клавиатуру по касанию.\n\nПри возврате из редактора к прокрученному списку файлов компактная панель появляется без вспышки пустой стеклянной полосы."
+          }
+        }
+      ]
+    },
+    {
       "version": "1.8.8",
       "highlights": [
         {
