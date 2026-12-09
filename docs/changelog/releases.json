@@ -2,6 +2,260 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "1.9.0",
+      "highlights": [
+        {
+          "id": "v190FileSheets",
+          "localizations": {
+            "en": {
+              "title": "File creation and Trash",
+              "detail": "On iPhone with tabs off, iOS 26 and later puts search and New at the bottom and keeps your place, with a larger New sheet, Markdown previews, and 7-day Trash recovery."
+            },
+            "es": {
+              "title": "Creación de archivos y papelera",
+              "detail": "En iPhone sin pestañas opcionales, iOS 26 sitúa Buscar y Crear abajo y conserva tu posición, con un panel Crear más grande, vista previa de Markdown y 7 días en la papelera."
+            },
+            "pt-BR": {
+              "title": "Criação de arquivos e Lixeira",
+              "detail": "No iPhone sem abas opcionais, iOS 26 traz busca e Criar embaixo e mantém a posição ao voltar, com painel de criação maior, prévia do Markdown e 7 dias na Lixeira."
+            },
+            "de": {
+              "title": "Dateien erstellen und Papierkorb",
+              "detail": "Ab iOS 26 stehen ohne optionale iPhone-Tabs Suche und Neu unten, die Liste behält ihre Position, und es gibt einen größeren Neu-Dialog, Markdown-Vorschau und 7 Tage im Papierkorb."
+            },
+            "fr": {
+              "title": "Création de fichiers et corbeille",
+              "detail": "Sans onglets facultatifs sur iPhone, dès iOS 26, la recherche et Ajouter sont en bas et la liste garde sa position, avec un panneau agrandi, l’aperçu Markdown et 7 jours dans la corbeille."
+            },
+            "zh-Hans": {
+              "title": "文件新建与回收站",
+              "detail": "iPhone 无标签时，iOS 26+ 底部搜索与新建，返回原位，新建面板放大，Markdown 先预览，回收站留七天。"
+            },
+            "zh-Hant": {
+              "title": "檔案新增與垃圾桶",
+              "detail": "iPhone 無標籤時，iOS 26+ 底部搜尋與新增，返回原位，新增面板放大，Markdown 先預覽，垃圾桶留七天。"
+            },
+            "ja": {
+              "title": "ファイル作成とゴミ箱",
+              "detail": "iOS 26以降のiPhoneで任意タブをオフにすると下部に検索と作成が並び、戻ると一覧の位置を保ち、作成シートの拡大、Markdownプレビュー、ゴミ箱の7日間復元に対応します。"
+            },
+            "ko": {
+              "title": "파일 만들기 및 휴지통",
+              "detail": "선택 탭이 꺼진 iOS 26 이상 iPhone에서 하단 검색·만들기와 목록 위치 유지, 더 큰 만들기 패널, Markdown 미리보기, 휴지통 7일 복원을 지원합니다."
+            },
+            "ru": {
+              "title": "Создание файлов и корзина",
+              "detail": "С iOS 26 на iPhone без вкладок поиск и создание внизу, список сохраняет позицию, панель создания стала больше, Markdown открывается в предпросмотре, а корзина хранит файлы 7 дней."
+            }
+          }
+        },
+        {
+          "id": "v190MatplotlibAnimation",
+          "localizations": {
+            "en": {
+              "title": "Matplotlib plotting",
+              "detail": "Matplotlib plays animations inline with terminal output via plt.show() and uses the built-in Chinese font when the configured SimHei is unavailable."
+            },
+            "es": {
+              "title": "Gráficos de Matplotlib",
+              "detail": "Matplotlib reproduce animaciones dentro de la salida de la terminal con plt.show() y usa la fuente china integrada si falta la SimHei configurada."
+            },
+            "pt-BR": {
+              "title": "Gráficos do Matplotlib",
+              "detail": "O Matplotlib reproduz animações na própria saída do terminal com plt.show() e usa a fonte chinesa integrada quando a SimHei configurada não está disponível."
+            },
+            "de": {
+              "title": "Matplotlib-Diagramme",
+              "detail": "Matplotlib spielt Animationen mit plt.show() direkt in der Terminalausgabe ab und verwendet bei fehlender SimHei-Schrift die integrierte chinesische Schrift."
+            },
+            "fr": {
+              "title": "Graphiques Matplotlib",
+              "detail": "Matplotlib lit les animations directement dans la sortie du terminal avec plt.show() et utilise la police chinoise intégrée si la police SimHei configurée est absente."
+            },
+            "zh-Hans": {
+              "title": "Matplotlib 绘图",
+              "detail": "调用 plt.show() 后动画会在终端正文中自动播放，找不到配置里的 SimHei 时自动使用内置中文字体。"
+            },
+            "zh-Hant": {
+              "title": "Matplotlib 繪圖",
+              "detail": "呼叫 plt.show() 後動畫會直接在終端機輸出中自動播放，找不到設定中的 SimHei 時會使用內建中文字型。"
+            },
+            "ja": {
+              "title": "Matplotlib の描画",
+              "detail": "plt.show() でターミナルの出力内にアニメーションを再生し、設定の SimHei が見つからない場合は内蔵の中国語フォントを使います。"
+            },
+            "ko": {
+              "title": "Matplotlib 그래프",
+              "detail": "plt.show()로 터미널 출력 안에서 애니메이션을 재생하며, 설정된 SimHei를 찾을 수 없으면 내장 중국어 글꼴을 사용합니다."
+            },
+            "ru": {
+              "title": "Графики Matplotlib",
+              "detail": "Matplotlib воспроизводит анимацию прямо в выводе терминала через plt.show() и использует встроенный китайский шрифт, если указанный SimHei недоступен."
+            }
+          }
+        },
+        {
+          "id": "v190FTPBatch",
+          "localizations": {
+            "en": {
+              "title": "FTP uploads and Git status",
+              "detail": "Batch upload files and folders over FTP or FTPS, reopen Files with Git badges and changes restored, and follow actual Fetch and Pull progress."
+            },
+            "es": {
+              "title": "Cargas FTP y estado de Git",
+              "detail": "Sube archivos y carpetas en lote por FTP o FTPS, recupera los indicadores y cambios de Git al abrir Archivos y sigue el progreso de «Obtener» y «Traer cambios»."
+            },
+            "pt-BR": {
+              "title": "Envios por FTP e status do Git",
+              "detail": "Envie arquivos e pastas em lote por FTP ou FTPS, veja de novo os indicadores e as alterações do Git em Arquivos e acompanhe o progresso de buscar e puxar alterações."
+            },
+            "de": {
+              "title": "FTP-Uploads und Git-Status",
+              "detail": "Lade Dateien und Ordner per FTP oder FTPS im Paket hoch, sieh Git-Markierungen und Änderungen beim erneuten Öffnen und verfolge den Fortschritt beim Abrufen und Übernehmen."
+            },
+            "fr": {
+              "title": "Transferts FTP et état Git",
+              "detail": "Envoyez fichiers et dossiers par lots via FTP ou FTPS, retrouvez les indicateurs et modifications Git à la réouverture et suivez la progression de la récupération et de l’intégration."
+            },
+            "zh-Hans": {
+              "title": "FTP 上传与 Git 状态",
+              "detail": "可批量上传文件和文件夹到 FTP 或 FTPS，重开自动恢复 Git 标记和变更，获取与拉取显示实际进度。"
+            },
+            "zh-Hant": {
+              "title": "FTP 上傳與 Git 狀態",
+              "detail": "可批次上傳檔案和資料夾至 FTP 或 FTPS，重開後自動恢復 Git 標記與變更，獲取及拉取顯示實際進度。"
+            },
+            "ja": {
+              "title": "FTP 一括アップロードと Git 状態",
+              "detail": "FTP や FTPS へ一括アップロードでき、開き直すと Git のマークと変更一覧が復元され、フェッチやプルの進捗も表示されます。"
+            },
+            "ko": {
+              "title": "FTP 업로드와 Git 상태",
+              "detail": "FTP 또는 FTPS로 일괄 업로드하고, 다시 열면 Git 표시와 변경 목록을 복원하며, 가져오기와 풀의 실제 진행률을 표시합니다."
+            },
+            "ru": {
+              "title": "Отправка по FTP и статус Git",
+              "detail": "Загружайте файлы и папки пакетами по FTP или FTPS, возвращайтесь к меткам и списку изменений Git и следите за ходом получения и применения изменений."
+            }
+          },
+          "websiteDetails": {
+            "en": "Upload files and folders together to saved FTP or FTPS servers, long-press a server to edit it, and see new files sooner in open workspace folders. Files and the repository view restore the last recorded Git changes when opened. A missing or changed status is checked in the background, and Fetch and Pull show actual progress.",
+            "es": "Sube archivos y carpetas juntos a servidores FTP o FTPS guardados, mantén pulsado un servidor para editarlo y ve antes los archivos nuevos en la carpeta de trabajo. Archivos y la vista del repositorio recuperan los últimos cambios de Git. El estado se actualiza en segundo plano cuando hace falta y puedes seguir el progreso de «Obtener» y «Traer cambios».",
+            "pt-BR": "Envie arquivos e pastas de uma vez a servidores FTP ou FTPS salvos, pressione um servidor para editá-lo e veja antes os arquivos novos na pasta de trabalho. Arquivos e a tela do repositório retomam o último estado do Git. As alterações são verificadas em segundo plano quando necessário, com progresso ao buscar e puxar alterações.",
+            "de": "Lade Dateien und Ordner gemeinsam auf gespeicherte FTP- oder FTPS-Server hoch, halte einen Server zum Bearbeiten gedrückt und sieh neue Dateien schneller im Arbeitsordner. Dateien und die Repository-Ansicht zeigen die zuletzt erfassten Git-Änderungen. Bei Bedarf wird der Status im Hintergrund geprüft. Beim Abrufen und Übernehmen siehst du den tatsächlichen Fortschritt.",
+            "fr": "Envoyez ensemble fichiers et dossiers vers un serveur FTP ou FTPS enregistré, faites un appui long sur un serveur pour le modifier et retrouvez plus vite les nouveaux fichiers du dossier de travail. La liste de fichiers et la vue du dépôt retrouvent le dernier état Git. Il est vérifié en arrière-plan si nécessaire, avec suivi de la progression pour la récupération et l’intégration.",
+            "zh-Hans": "支持混选文件和文件夹批量上传 FTP 或 FTPS，长按服务器可编辑，工作区文件夹更快显示新文件。文件首页与仓库详情重开时自动恢复 Git 标记和变更，缺少状态或发现改动时后台更新，获取与拉取按实际计数显示进度。",
+            "zh-Hant": "支援混選檔案與資料夾批次上傳 FTP 或 FTPS，長按伺服器可編輯，工作區資料夾更快顯示新檔案。檔案首頁與儲存庫畫面重新開啟時會恢復 Git 標記及變更，有需要時會在背景更新，獲取與拉取依實際計數顯示進度。",
+            "ja": "ファイルとフォルダをまとめてFTPまたはFTPSにアップロードでき、サーバーは長押しで編集でき、作業フォルダに新しいファイルが早く反映されます。ファイル一覧やリポジトリを開き直すと、前回の Git のマークと変更が表示されます。必要なときはバックグラウンドで確認し、フェッチやプルの進捗も表示します。",
+            "ko": "파일과 폴더를 함께 FTP 또는 FTPS에 올릴 수 있고, 서버를 길게 눌러 편집할 수 있으며, 작업 폴더에 새 파일이 더 빠르게 표시됩니다. 파일 목록과 저장소를 다시 열면 이전 Git 표시와 변경 목록을 볼 수 있습니다. 필요한 경우 백그라운드에서 확인하며, 가져오기와 풀의 진행률도 표시합니다.",
+            "ru": "Загружайте файлы и папки вместе на сохранённые серверы FTP или FTPS, удерживайте сервер для редактирования и быстрее находите новые файлы в рабочей папке. Список файлов и репозиторий при открытии показывают последние метки и изменения Git. При необходимости статус проверяется в фоне, а при получении и применении изменений виден ход операции."
+          }
+        },
+        {
+          "id": "v190InteractionPerformance",
+          "localizations": {
+            "en": {
+              "title": "Faster everyday work",
+              "detail": "Files scans and restores its list and thumbnails more efficiently on launch, and tab switches, the New Item menu, the terminal and editor transitions feel lighter."
+            },
+            "es": {
+              "title": "Más agilidad en el trabajo diario",
+              "detail": "Al iniciar se agilizan el escaneo de Archivos y la restauración de la lista y las miniaturas, así como el cambio de pestaña, el menú de creación, el paso al terminal y las transiciones del editor."
+            },
+            "pt-BR": {
+              "title": "Mais agilidade no dia a dia",
+              "detail": "Na abertura, a lista e as miniaturas de Arquivos carregam mais rápido, e a troca de abas, o menu de criação, a ida ao terminal e as transições no editor ficam mais fluidos."
+            },
+            "de": {
+              "title": "Flüssiger im Alltag",
+              "detail": "Dateien lädt beim Start Liste und Vorschaubilder schneller, und Tabwechsel, das Menü für neue Elemente, der Wechsel zum Terminal und Übergänge im Editor laufen flüssiger."
+            },
+            "fr": {
+              "title": "Un usage quotidien plus fluide",
+              "detail": "Au démarrage, Fichiers restaure plus vite sa liste et ses vignettes, et les changements d’onglet, le menu de création, l’accès au terminal et les transitions de l’éditeur sont plus fluides."
+            },
+            "zh-Hans": {
+              "title": "日常操作更流畅",
+              "detail": "启动时更快扫描工作区并恢复文件列表和缩略图，切换底栏、打开新建面板、切到终端和编辑器转场也更流畅。"
+            },
+            "zh-Hant": {
+              "title": "日常操作更流暢",
+              "detail": "啟動時更快掃描工作區並還原檔案清單和縮圖，切換底部標籤、開啟新增面板、切到終端機及編輯器轉場也更流暢。"
+            },
+            "ja": {
+              "title": "よく使う操作がより快適に",
+              "detail": "起動時のワークスペースの確認とファイル一覧・サムネイルの復元を効率化し、タブ切り替え、新規作成メニュー、ターミナルへの切り替えやエディタの画面遷移をより軽快にしました。"
+            },
+            "ko": {
+              "title": "더 매끄러운 일상 작업",
+              "detail": "시작할 때 작업 공간을 더 빠르게 확인하고 파일 목록과 썸네일을 복원하며, 탭 전환, 새 항목 메뉴 열기, 터미널 전환과 편집기 화면 전환도 더 매끄러워졌습니다."
+            },
+            "ru": {
+              "title": "Быстрее в повседневной работе",
+              "detail": "При запуске быстрее проверяется рабочая папка и восстанавливаются список файлов и миниатюры, а переключение вкладок, открытие меню создания, переход в терминал и переходы в редакторе стали плавнее."
+            }
+          },
+          "websiteDetails": {
+            "en": "Open file tabs update with less work in large workspaces, and Widget Studio does fewer refreshes during editing and Agent replies. On iOS 26 and later, the Agent input can appear before conversation history on the first visit. File paths, large WebDAV directories, Git change counts and App Data reuse indexed results. Terminal and Agent updates reuse the displayed history. Settings, developer docs and PyPI searches also run with less repeated work. Files search shows matching workspace files and folders. Clear the query to bring back MiniApp collections, external folders and servers. Filename search starts as you type, the editor prepares its canvas before showing source, and HTML switches reuse the native preview settings. The Home terminal loads large plain-text output in batches. Switching between code and terminal keeps the last visible output until the transition settles. Notebook completion uses the visible notebook area so short cells can show full candidates. Repeated file searches reuse the same folder listing until the workspace changes. Long notebooks locate cells by their existing identity, plain AI replies skip unnecessary formatting work, and the Community work picker groups files in one pass. Terminal messages, Git conflict menus, Agent alerts, editor controls, and developer guides now follow your app language. Selecting many files, handling long terminal output, folding Notebook cells, browsing Git changes, and opening developer docs are faster. Folder navigation and local file opening are smoother, and expanded linked folders reuse their loaded contents when opened. Files restores its list and thumbnails more efficiently on launch, and switching tabs, opening New Item and switching to the terminal feel lighter. Startup skips recovery work for folders that were read successfully. The New Item button uses the current action, and editor transitions consolidate repeated overlay updates.",
+            "es": "Las pestañas de archivos abiertos se actualizan con menos trabajo en espacios grandes. Widget Studio se actualiza menos durante la edición y las respuestas de Agent. Desde iOS 26, el campo de entrada de Agent puede aparecer antes del historial al abrirlo por primera vez. Las rutas de archivo, los directorios WebDAV, el recuento de cambios de Git y los datos de la app reutilizan índices. El terminal y Agent reutilizan el historial visible. También se agilizan las búsquedas en Ajustes, documentación y PyPI. La búsqueda de Archivos muestra los archivos y carpetas del espacio de trabajo que coinciden. Borra la consulta para volver a ver las colecciones de MiniApp, las carpetas externas y los servidores. La búsqueda por nombre empieza al escribir, el editor prepara la vista antes de mostrar el código y el cambio de modo HTML reutiliza la configuración de vista previa. El terminal de inicio carga por lotes las salidas largas de texto. Al cambiar entre código y terminal, mantiene la salida visible hasta que termina la transición. Las sugerencias de Notebook caben en el área visible del cuaderno. Las búsquedas reutilizan la lista de carpetas hasta que cambia el espacio de trabajo. Los cuadernos largos localizan las celdas por su identidad, las respuestas de texto de Agent evitan pasos de formato y el selector de obras de la comunidad agrupa los archivos en una sola pasada. El terminal, los menús de conflictos de Git, los avisos del agente, los controles del editor y las guías usan el idioma de la app. Seleccionar muchos archivos, plegar celdas de Notebook, abrir documentación y trabajar con salidas largas de terminal o cambios de Git es más ágil. Navegar por carpetas y abrir archivos locales es más ágil, y las carpetas externas ya desplegadas muestran el contenido que se había cargado. Al iniciar se restauran con menos trabajo la lista y las miniaturas de Archivos, y cambiar de pestaña, crear un elemento y abrir el terminal es más ágil. Al iniciar, las carpetas que se leen correctamente no requieren tareas de recuperación. El botón de creación usa la acción actual y el editor agrupa las actualizaciones repetidas de las marcas al cambiar de vista.",
+            "pt-BR": "As abas de arquivos abertos exigem menos trabalho em espaços grandes, e o Widget Studio faz menos atualizações durante a edição e as respostas do Agent. A partir do iOS 26, o campo de entrada do Agent pode aparecer antes do histórico na primeira abertura. Caminhos de arquivos, pastas WebDAV, contagens de alterações do Git e dados do app reutilizam índices. O terminal e o Agent reaproveitam o histórico exibido. As buscas nos Ajustes, na documentação e no PyPI também estão mais rápidas. A busca em Arquivos mostra os arquivos e pastas do espaço de trabalho que correspondem à consulta. Limpe a busca para voltar a ver as coleções de MiniApp, as pastas externas e os servidores. A busca pelo nome do arquivo começa enquanto você digita, o editor prepara a área de edição antes de exibir o código e a alternância no HTML reutiliza os ajustes da prévia. O terminal da tela inicial carrega saídas longas de texto em lotes. Ao alternar entre código e terminal, a saída permanece visível até o fim da transição. As sugestões do Notebook usam a área visível do caderno. A busca reutiliza a lista de pastas até que o espaço de trabalho mude. Notebooks longos localizam as células pela identidade, respostas de texto do Agent evitam etapas de formatação e o seletor de obras da comunidade agrupa os arquivos em uma única passagem. Mensagens do terminal, menus de conflitos do Git, avisos do agente, controles do editor e guias usam o idioma do app. Seleções de muitos arquivos, saídas longas do terminal, células recolhidas do Notebook, alterações do Git e a abertura da documentação ficaram mais rápidas. A navegação por pastas e a abertura de arquivos locais ficaram mais ágeis, e pastas externas já expandidas reaproveitam o conteúdo carregado. A lista e as miniaturas de Arquivos são restauradas com mais agilidade na abertura, assim como a troca de abas, o menu de criação e a ida ao terminal. Na abertura, as pastas lidas com sucesso dispensam o processamento de recuperação. O botão de criação usa a ação atual, e o editor agrupa as atualizações repetidas das marcações durante as transições.",
+            "de": "Geöffnete Dateitabs werden in großen Arbeitsbereichen mit weniger Aufwand aktualisiert. Widget Studio wird beim Bearbeiten und bei Agent-Antworten seltener neu aufgebaut. Ab iOS 26 kann das Eingabefeld von Agent beim ersten Öffnen vor dem Verlauf erscheinen. Dateipfade, WebDAV-Ordner, die Anzahl der Git-Änderungen und App-Daten nutzen vorbereitete Daten. Terminal und Agent verwenden den angezeigten Verlauf weiter. Auch die Suche in Einstellungen, Dokumentation und PyPI arbeitet effizienter. Die Dateisuche zeigt passende Dateien und Ordner des Arbeitsbereichs. Leere das Suchfeld, um wieder MiniApp-Sammlungen, externe Ordner und Server anzuzeigen. Die Dateinamensuche beginnt beim Tippen, der Editor richtet die Anzeige vor dem Laden des Textes ein und HTML-Ansichtswechsel verwenden die Einstellungen der Vorschau weiter. Das Terminal der Startseite lädt lange Textausgaben in Abschnitten. Beim Wechsel zwischen Code und Terminal bleibt die Ausgabe bis zum Ende des Übergangs sichtbar. Notebook nutzt den sichtbaren Bereich für vollständige Vorschläge. Wiederholte Suchen verwenden dieselbe Ordnerliste bis zur nächsten Änderung im Arbeitsbereich. Lange Notebooks finden Zellen anhand ihrer Identität, Agent überspringt unnötige Formatierung bei Klartext und die Community-Auswahl gruppiert die Dateien in einem Durchlauf. Terminalmeldungen, Git-Konfliktmenüs, Agent-Hinweise, Editor-Bedienelemente und Entwicklerdokumentation verwenden die Sprache der App. Mehrfachauswahl vieler Dateien, lange Terminalausgaben, eingeklappte Notebook-Zellen, Git-Änderungen und das Öffnen der Entwicklerdokumentation reagieren schneller. Das Navigieren in Ordnern und das Öffnen lokaler Dateien läuft flüssiger, und bereits aufgeklappte verknüpfte Ordner zeigen beim Öffnen ihre geladenen Inhalte. Dateien stellt beim Start Liste und Vorschaubilder effizienter wieder her, und Tabs, das Menü für neue Elemente und das Terminal reagieren flüssiger. Beim Start entfällt die Wiederherstellung für erfolgreich gelesene Ordner. Die Schaltfläche für neue Elemente führt die aktuelle Aktion aus, und der Editor bündelt wiederholte Aktualisierungen der Markierungen bei Übergängen.",
+            "fr": "L’actualisation des onglets ouverts demande moins de travail dans les grands espaces, et Widget Studio s’actualise moins pendant l’édition et les réponses d’Agent. À partir d’iOS 26, la zone de saisie d’Agent peut apparaître avant l’historique à la première ouverture. Les chemins de fichiers, les dossiers WebDAV, le nombre de modifications Git et les données de l’app réutilisent des résultats préparés. Le terminal et Agent réutilisent l’historique affiché. Les recherches dans les réglages, la documentation et PyPI sont aussi plus rapides. La recherche dans Fichiers affiche les fichiers et dossiers correspondants de l’espace de travail. Effacez la recherche pour retrouver les collections MiniApp, les dossiers externes et les serveurs. La recherche par nom démarre dès la saisie, l’éditeur prépare la zone de code avant de l’afficher et les changements de vue HTML réutilisent les réglages de l’aperçu. Le terminal de la page d’accueil charge les longues sorties de texte par lots. La sortie reste affichée pendant le passage du code au terminal. Les suggestions de Notebook utilisent l’espace visible du cahier. Les recherches réutilisent la liste des dossiers tant que l’espace de travail reste identique. Les longs notebooks retrouvent leurs cellules par leur identité, Agent évite le formatage superflu des réponses en texte brut et le sélecteur d’œuvres de la communauté regroupe les fichiers en un seul passage. Le terminal, les menus de conflits Git, les alertes de l’agent, les commandes de l’éditeur et les guides suivent la langue de l’app. La sélection de nombreux fichiers, les longues sorties du terminal, le repli des cellules Notebook, les changements Git et l’ouverture des documents sont plus rapides. La navigation dans les dossiers et l’ouverture des fichiers locaux sont plus fluides, et les dossiers externes déjà dépliés réutilisent le contenu chargé. Au démarrage, Fichiers restaure plus efficacement sa liste et ses vignettes, et le passage entre les onglets, le menu de création et le terminal est plus fluide. Au démarrage, les dossiers lus correctement n’ont pas besoin d’être restaurés. Le bouton de création utilise l’action actuelle et l’éditeur regroupe les mises à jour répétées des repères pendant les transitions.",
+            "zh-Hans": "大型工作区刷新时只整理已打开的文件标签。编辑和 Agent 回复期间，小组件页面减少重复刷新。iOS 26 及以上首次打开 Agent 时，输入框可先于历史记录出现。 按路径打开文件、大目录 WebDAV 列表、Git 变更计数与应用数据复用已经准备的结果。终端与 Agent 的连续更新复用已显示的历史。设置、开发者文档和 PyPI 搜索也减少了重复计算。 文件首页搜索只显示匹配的工作区文件和文件夹。清空查询后恢复 MiniApp 合集、外部文件夹和服务器入口。 文件名搜索随输入调度，编辑器先准备原生画布，HTML 代码与预览切换时复用现有的滚动和缩放设置。 首页终端分批显示大量纯文本，切换代码和终端时保留当前输出，转场结束后显示最新内容。Notebook 补全卡片会使用笔记的可见区域。 连续搜索复用当前目录清单，工作区变化后重新读取。长 Notebook 按原有标识定位单元格，AI 的纯文字回复跳过多余的格式处理，社区作品选择面板一次完成文件分组。 终端提示、Git 冲突菜单、Agent 通知、编辑器控件和开发者文档均跟随 App 语言。 大批文件多选、终端长输出、Notebook 折叠、Git 变更列表和开发者文档打开更快。 进入文件夹、返回和打开本机文件更流畅，打开已展开的外部子文件夹时可直接看到已读取的内容。 启动时更快恢复文件列表和缩略图，底栏切换、打开新建面板和切到终端也更流畅。 启动时，成功读取的目录跳过用于恢复旧记录的处理。加号执行当前动作，编辑器转场合并重复的标记刷新。",
+            "zh-Hant": "大型工作區更新時只整理已開啟的檔案標籤。編輯和 Agent 回覆期間，小工具頁面減少重複更新。iOS 26 及以上首次開啟 Agent 時，輸入框可先於歷史記錄出現。 依路徑開啟檔案、大目錄 WebDAV 列表、Git 變更計數與應用程式資料重用已準備的結果。終端與 Agent 的連續更新重用已顯示的記錄。設定、開發者文件和 PyPI 搜尋也減少重複運算。 檔案首頁的搜尋會顯示相符的工作區檔案和資料夾。清除查詢後即可繼續瀏覽 MiniApp 合集、外部資料夾和伺服器。 輸入檔名即可開始搜尋，編輯器先準備原生編輯區，HTML 程式碼與預覽切換時會保留捲動與縮放設定。 首頁終端會分批顯示大量純文字。程式碼與終端切換時保留現有輸出，轉場後接續顯示最新內容。Notebook 補全選單會使用筆記的可見範圍。 連續搜尋會重用目前的目錄清單，工作區變更後重新讀取。長 Notebook 依原有識別碼定位儲存格，AI 的純文字回覆跳過多餘的格式處理，社群作品選擇面板一次完成檔案分組。 終端機提示、Git 衝突選單、Agent 通知、編輯器控制項與開發者文件均跟隨 App 語言。 大量檔案多選、終端機長輸出、Notebook 摺疊、Git 變更清單和開啟開發者文件更快。 進入資料夾、返回與開啟本機檔案更流暢，開啟已展開的外部子資料夾時可直接看到已讀取的內容。 啟動時更快還原檔案清單和縮圖，切換底部標籤、開啟新增面板和切到終端機也更流暢。 啟動時，成功讀取的資料夾會略過用於還原舊記錄的處理。加號執行當前動作，編輯器轉場會合併重複的標記更新。",
+            "ja": "大きなワークスペースの更新時は、開いているファイルのタブだけを整理します。編集中や Agent の回答中にウィジェット画面が更新される回数を減らしました。iOS 26 以降では、Agent の初回表示で履歴より先に入力欄が表示される場合があります。 パスで開くファイル、大きな WebDAV フォルダ、Git の変更件数、アプリデータは準備済みの結果を再利用します。ターミナルと Agent は表示済みの履歴を再利用します。設定、開発者向け文書、PyPI の検索も高速化しました。 ファイル検索では、ワークスペース内の一致するファイルとフォルダが表示されます。検索語を消すと、MiniAppコレクション、外部フォルダ、サーバーが再表示されます。 入力に合わせてファイル名を検索し、コードを表示する前にエディタを整え、HTMLの表示切り替え時にはプレビューの設定を再利用します。 ファイル画面から開くターミナルは大量のテキストを分割して表示します。コードとの切り替え中は現在の出力を保ちます。ノートブックの補完候補は表示領域に収まる位置に出ます。 ワークスペースが変わるまで、連続検索でフォルダ一覧を再利用します。長いノートブックは既存のIDでセルを特定し、Agentのプレーンテキストは不要な書式処理を省き、コミュニティの作品選択ではファイルを一度に分類します。 ターミナル、Git の競合メニュー、エージェントの通知、エディタ、開発者向けガイドがアプリの言語に対応します。 大量のファイル選択、長いターミナル出力、Notebook セルの折りたたみ、Git の変更一覧、開発者向けドキュメントの表示が軽快になりました。 フォルダの移動やローカルファイルの表示が軽快になり、展開済みの外部フォルダを開くと読み込み済みの内容が表示されます。 起動時にファイル一覧とサムネイルを効率よく復元し、タブ切り替え、新規作成の表示、ターミナルへの切り替えがより軽快になります。 起動時に正常に読み取れたフォルダは復元用の処理を省きます。新規作成ボタンは現在の操作を実行し、画面遷移中の重複したエディタのマーカー更新をまとめます。",
+            "ko": "큰 작업 공간을 새로 고칠 때 열린 파일 탭만 정리합니다. 편집 중이나 Agent 응답 중에 위젯 화면을 새로 그리는 횟수도 줄었습니다. iOS 26 이상에서 Agent를 처음 열면 대화 기록보다 입력창이 먼저 나타날 수 있습니다. 경로로 파일 열기, 큰 WebDAV 폴더, Git 변경 수와 앱 데이터는 준비된 결과를 재사용합니다. 터미널과 Agent는 이미 표시된 기록을 재사용합니다. 설정, 개발자 문서와 PyPI 검색도 개선했습니다. 파일 검색에서는 작업 공간에서 검색어와 일치하는 파일과 폴더를 표시합니다. 검색어를 지우면 MiniApp 모음, 외부 폴더, 서버가 다시 표시됩니다. 입력하면 파일 이름 검색이 바로 시작되고, 편집기는 소스 표시 전에 편집 영역을 준비하며 HTML 보기 전환 시 미리보기 설정을 재사용합니다. 홈 화면에서 여는 터미널은 긴 텍스트 출력을 나누어 표시합니다. 코드와 터미널 사이를 전환할 때 현재 출력을 유지합니다. 노트북 자동 완성은 화면에서 보이는 영역에 표시됩니다. 작업 공간이 바뀔 때까지 반복 검색에 폴더 목록을 재사용합니다. 긴 노트북은 기존 ID로 셀을 찾고, Agent의 일반 텍스트는 불필요한 서식 처리를 건너뛰며, 커뮤니티 작품 선택기는 파일을 한 번에 분류합니다. 터미널 메시지, Git 충돌 메뉴, 에이전트 알림, 편집기 컨트롤, 개발자 가이드가 앱 언어를 따릅니다. 많은 파일을 선택하거나 긴 터미널 출력을 볼 때, Notebook 셀 접기, Git 변경 사항 표시와 개발자 문서 열기가 더 빨라졌습니다. 폴더를 오가거나 로컬 파일을 더 매끄럽게 열 수 있고, 펼쳐 둔 외부 폴더를 열면 이미 불러온 내용이 표시됩니다. 시작할 때 파일 목록과 썸네일을 더 효율적으로 복원하고, 탭 전환, 새 항목 메뉴 열기, 터미널 전환이 더 매끄러워졌습니다. 시작할 때 정상적으로 읽은 폴더는 복구 처리를 건너뜁니다. 새 항목 버튼은 현재 동작을 실행하고, 편집기는 화면 전환 중에 반복되는 표시 업데이트를 한데 모읍니다.",
+            "ru": "При обновлении большого рабочего пространства теперь обрабатываются только открытые вкладки. Экран виджетов реже обновляется при редактировании и ответах Agent. Начиная с iOS 26, при первом открытии Agent поле ввода может появляться раньше истории. Для путей к файлам, каталогов WebDAV, счётчиков изменений Git и данных приложения используются подготовленные результаты. Терминал и Agent повторно используют отображённую историю. Поиск в настройках, документации и PyPI также ускорен. Поиск в разделе «Файлы» показывает совпадения среди файлов и папок рабочего пространства. Очистите запрос, чтобы снова увидеть коллекции MiniApp, внешние папки и серверы. Поиск по имени файла начинается при вводе, редактор настраивает область редактирования до показа кода, а при переключении режима HTML сохраняются параметры предпросмотра. Терминал на экране файлов порциями отображает длинный текст. При переключении между кодом и терминалом вывод остаётся на экране до конца перехода. Блокнот размещает подсказки автодополнения в видимой области. Повторный поиск использует тот же список папок до изменения рабочего пространства. В длинных блокнотах ячейки находятся по их идентификаторам, текстовые ответы Agent пропускают лишнее форматирование, а окно выбора работ сообщества группирует файлы за один проход. Сообщения терминала, меню конфликтов Git, уведомления агента, элементы редактора и руководства используют язык приложения. Выбор множества файлов, работа с длинным выводом терминала, сворачивание ячеек Notebook, просмотр изменений Git и открытие документации ускорены. Переходы между папками и открытие локальных файлов стали плавнее, а при входе в уже раскрытую внешнюю папку отображается загруженное содержимое. Список файлов и миниатюры восстанавливаются при запуске быстрее, а переключение вкладок, открытие меню создания и переход в терминал стали плавнее. При запуске для успешно прочитанных папок обработка восстановления пропускается. Кнопка создания выполняет текущее действие, а повторные обновления меток редактора во время переходов объединяются."
+          }
+        },
+        {
+          "id": "v190DonationHonor",
+          "localizations": {
+            "en": {
+              "title": "Automatic supporter updates",
+              "detail": "Community profiles refresh the donation count and supporter level when a donation is confirmed."
+            },
+            "es": {
+              "title": "Actualización del nivel de apoyo",
+              "detail": "El perfil de la comunidad actualiza el número de donaciones y el nivel de apoyo al confirmarse una donación."
+            },
+            "pt-BR": {
+              "title": "Nível de apoio atualizado",
+              "detail": "O perfil da comunidade atualiza o total de doações e o nível de apoio assim que uma doação é confirmada."
+            },
+            "de": {
+              "title": "Automatische Unterstützerstufe",
+              "detail": "Das Community-Profil aktualisiert die Anzahl der Spenden und die Unterstützerstufe, sobald eine Spende bestätigt wird."
+            },
+            "fr": {
+              "title": "Mise à jour du niveau de soutien",
+              "detail": "Le profil communautaire actualise le nombre de dons et le niveau de soutien dès qu’un don est confirmé."
+            },
+            "zh-Hans": {
+              "title": "支持等级自动更新",
+              "detail": "捐助确认到账后，社区资料会自动更新支持次数和等级。"
+            },
+            "zh-Hant": {
+              "title": "支持等級自動更新",
+              "detail": "贊助確認入帳後，社群個人資料會自動更新支持次數和等級。"
+            },
+            "ja": {
+              "title": "サポーターレベルの自動更新",
+              "detail": "寄付が確認されると、コミュニティプロフィールの寄付回数とサポーターレベルが更新されます。"
+            },
+            "ko": {
+              "title": "후원 등급 자동 업데이트",
+              "detail": "후원이 확인되면 커뮤니티 프로필의 후원 횟수와 등급이 자동으로 업데이트됩니다."
+            },
+            "ru": {
+              "title": "Автообновление уровня поддержки",
+              "detail": "После подтверждения пожертвования в профиле сообщества обновляются число пожертвований и уровень поддержки."
+            }
+          }
+        }
+      ]
+    },
+    {
       "version": "1.8.9",
       "highlights": [
         {
