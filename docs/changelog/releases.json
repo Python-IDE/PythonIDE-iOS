@@ -2,6 +2,296 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "1.9.1",
+      "highlights": [
+        {
+          "id": "v191EditorNotebook",
+          "localizations": {
+            "en": {
+              "title": "Faster editing",
+              "detail": "Open files and notebooks faster, with scrollbar jumps over 10 times as fast in a test using an 18 MB single-line file."
+            },
+            "es": {
+              "title": "Edición más rápida",
+              "detail": "Abre antes archivos y cuadernos, y en una prueba con un archivo de 18 MB de una sola línea, saltar con la barra de desplazamiento fue más de 10 veces más rápido."
+            },
+            "pt-BR": {
+              "title": "Edição mais rápida",
+              "detail": "Arquivos e notebooks abrem mais rápido, e, em um teste com um arquivo de uma linha de 18 MB, saltar pela barra de rolagem ficou mais de 10 vezes mais rápido."
+            },
+            "de": {
+              "title": "Schneller bearbeiten",
+              "detail": "Dateien und Notebooks öffnen sich schneller, und im Test mit einer einzeiligen 18-MB-Datei war das Springen mit der Bildlaufleiste mehr als zehnmal so schnell."
+            },
+            "fr": {
+              "title": "Édition plus rapide",
+              "detail": "Les fichiers et notebooks s’ouvrent plus vite, et un test sur un fichier de 18 Mo en une seule ligne a montré des sauts plus de 10 fois plus rapides avec la barre de défilement."
+            },
+            "zh-Hans": {
+              "title": "性能提升",
+              "detail": "文件和 Notebook 打开更快，约 18 MB 的单行测试文件中，拖动滚动条跳转提速超 10 倍。"
+            },
+            "zh-Hant": {
+              "title": "效能提升",
+              "detail": "檔案和 Notebook 開啟更快，在約 18 MB 的單行測試檔案中，拖曳捲軸跳轉快了 10 倍以上。"
+            },
+            "ja": {
+              "title": "エディタの高速化",
+              "detail": "ファイルやNotebookの起動が速くなり、約18 MBの1行ファイルを使ったテストでは、スクロールバーでの移動が10倍以上速くなりました。"
+            },
+            "ko": {
+              "title": "편집 속도 개선",
+              "detail": "파일과 Notebook이 더 빨리 열리며, 약 18MB의 한 줄짜리 파일 테스트에서 스크롤 막대로 이동하는 속도가 10배 이상 빨라졌습니다."
+            },
+            "ru": {
+              "title": "Быстрее в редакторе",
+              "detail": "Файлы и Notebook открываются быстрее, а в тесте на файле объёмом 18 МБ с одной строкой переход с полосой прокрутки ускорился более чем в 10 раз."
+            }
+          },
+          "websiteDetails": {
+            "en": "In an iPhone simulator editor test, dragging the scrollbar to the middle of an 18.2 MB single-line file took 0.25 seconds, down from 3.31 seconds. HTML opens faster, and Share, Docs and Settings sit below the file name.",
+            "es": "En el simulador de iPhone, saltar al centro de un archivo de 18,2 MB de una sola línea con la barra pasó de 3,31 a 0,25 segundos. HTML se abre antes y Compartir, Documentos y Ajustes aparecen bajo el nombre del archivo.",
+            "pt-BR": "No simulador de iPhone, arrastar a barra de rolagem até o meio de um arquivo de uma linha de 18,2 MB passou de 3,31 para 0,25 segundo. HTML abre mais rápido e Compartilhar, Documentação e Ajustes ficam abaixo do nome do arquivo.",
+            "de": "Im iPhone-Simulator dauerte der Sprung zur Mitte einer einzeiligen 18,2-MB-Datei per Bildlaufleiste 0,25 statt 3,31 Sekunden. HTML öffnet sich schneller, und Teilen, Dokumentation und Einstellungen stehen unter dem Dateinamen.",
+            "fr": "Dans le simulateur iPhone, atteindre le milieu d’un fichier de 18,2 Mo en une seule ligne avec la barre de défilement prend 0,25 seconde au lieu de 3,31. Le HTML s’ouvre plus vite et les actions Partager, Documentation et Réglages figurent sous le nom du fichier.",
+            "zh-Hans": "在 iPhone 模拟器的编辑器测试中，拖动滚动条跳到约 18.2 MB 的单行文件中段，耗时从约 3.31 秒降至 0.25 秒。HTML 打开更快，分享、文档和设置移到了编辑器文件名下方。",
+            "zh-Hant": "在 iPhone 模擬器的編輯器測試中，拖曳捲軸跳到約 18.2 MB 單行檔案的中段，耗時從約 3.31 秒降至 0.25 秒。HTML 開啟更快，分享、文件和設定移到了編輯器檔名下方。",
+            "ja": "iPhoneシミュレータのエディタで約18.2 MBの1行ファイルをテストしたところ、スクロールバーで中央へ移動する時間が約3.31秒から0.25秒になりました。HTMLもすばやく開き、共有、ドキュメント、設定はファイル名の下に並びます。",
+            "ko": "iPhone 시뮬레이터의 편집기에서 약 18.2MB의 한 줄짜리 파일을 테스트했을 때 스크롤 막대로 중간까지 이동하는 시간이 약 3.31초에서 0.25초로 줄었습니다. HTML이 더 빨리 열리고 공유, 문서, 설정을 파일 이름 아래에서 찾을 수 있습니다.",
+            "ru": "В редакторе на симуляторе iPhone переход к середине файла объёмом 18,2 МБ с одной строкой занял 0,25 секунды вместо 3,31. HTML открывается быстрее, а команды «Поделиться», «Документы» и «Настройки» находятся под именем файла."
+          }
+        },
+        {
+          "id": "v191InstantonHTTP",
+          "localizations": {
+            "en": {
+              "title": "Share with Instanton",
+              "detail": "Install instanton to share a web service running in PythonIDE through a public link, with a server picked automatically."
+            },
+            "es": {
+              "title": "Comparte con Instanton",
+              "detail": "Instala instanton para compartir con un enlace público un servicio web de PythonIDE, con un servidor seleccionado automáticamente."
+            },
+            "pt-BR": {
+              "title": "Compartilhe com Instanton",
+              "detail": "Instale instanton para compartilhar um serviço web do PythonIDE por um link público, com o servidor escolhido automaticamente."
+            },
+            "de": {
+              "title": "Mit Instanton teilen",
+              "detail": "Installiere instanton, um einen Webdienst aus PythonIDE per öffentlichem Link zu teilen, und die App wählt den Server automatisch."
+            },
+            "fr": {
+              "title": "Partager avec Instanton",
+              "detail": "Installez instanton pour partager un service web de PythonIDE par un lien public, avec un serveur choisi automatiquement."
+            },
+            "zh-Hans": {
+              "title": "Instanton 公网分享",
+              "detail": "安装 instanton 后，可用公网链接分享 App 里运行的网页服务，服务器地址会自动选好。"
+            },
+            "zh-Hant": {
+              "title": "Instanton 公開分享",
+              "detail": "安裝 instanton 後，可用公開連結分享 App 裡執行的網頁服務，伺服器位址會自動選好。"
+            },
+            "ja": {
+              "title": "Instantonで共有",
+              "detail": "instantonを入れると、PythonIDEで動かすウェブサービスを公開リンクで共有でき、接続先は自動で選ばれます。"
+            },
+            "ko": {
+              "title": "Instanton으로 공유",
+              "detail": "instanton을 설치하면 PythonIDE에서 실행 중인 웹 서비스를 공개 링크로 공유할 수 있고 서버 주소는 자동으로 선택됩니다."
+            },
+            "ru": {
+              "title": "Публичные ссылки с Instanton",
+              "detail": "Установите instanton, чтобы поделиться веб-сервисом из PythonIDE по публичной ссылке, а адрес сервера выберется автоматически."
+            }
+          },
+          "websiteDetails": {
+            "en": "Install instanton from the library manager or Terminal and use its forwarding command to share the web service you are running in PythonIDE.",
+            "es": "Instala instanton desde el gestor de bibliotecas o Terminal y usa su comando de reenvío para compartir el servicio web de PythonIDE.",
+            "pt-BR": "Instale instanton pelo gerenciador de bibliotecas ou Terminal e use o comando de encaminhamento para compartilhar seu serviço web.",
+            "de": "Installiere instanton in der Bibliotheksverwaltung oder im Terminal und teile deinen laufenden Webdienst mit dem Weiterleitungsbefehl.",
+            "fr": "Installez instanton depuis le gestionnaire de bibliothèques ou le terminal, puis utilisez sa commande de redirection pour partager le service web.",
+            "zh-Hans": "从库管理或终端安装 instanton，运行转发命令后就能用公网链接访问你在 App 里运行的 HTTP 服务。",
+            "zh-Hant": "從套件管理或終端機安裝 instanton，執行轉送指令後，就能用公開連結存取你在 App 裡執行的 HTTP 服務。",
+            "ja": "ライブラリ管理またはターミナルからinstantonを入れ、転送コマンドで実行中のウェブサービスを共有できます。",
+            "ko": "라이브러리 관리자나 터미널에서 instanton을 설치한 뒤 전달 명령으로 실행 중인 웹 서비스를 공유하세요.",
+            "ru": "Установите instanton через менеджер библиотек или терминал и запустите команду перенаправления, чтобы поделиться своим веб-сервисом."
+          }
+        },
+        {
+          "id": "v191AgentCommunity",
+          "localizations": {
+            "en": {
+              "title": "Community and Agent",
+              "detail": "Python code is highlighted in posts, work cards line up, profile drafts stay when you change avatars, and the Agent sidebar moves with the tab bar."
+            },
+            "es": {
+              "title": "Comunidad y Agent",
+              "detail": "El código Python se resalta en las publicaciones, las tarjetas se alinean, el borrador se conserva al cambiar el avatar y el panel de Agent sigue las pestañas."
+            },
+            "pt-BR": {
+              "title": "Comunidade e Agent",
+              "detail": "O código Python ganha cores nas publicações, os cartões ficam alinhados, o rascunho é mantido ao trocar o avatar e a lateral do Agent acompanha as abas."
+            },
+            "de": {
+              "title": "Community und Agent",
+              "detail": "Python-Code in Beiträgen wird hervorgehoben, Werkkarten sind bündig, Profilentwürfe bleiben beim Avatarwechsel erhalten und die Agent-Seitenleiste folgt den Tabs."
+            },
+            "fr": {
+              "title": "Communauté et Agent",
+              "detail": "Le code Python est coloré dans les publications, les cartes s’alignent, le brouillon est conservé quand vous changez d’avatar et le volet Agent suit les onglets."
+            },
+            "zh-Hans": {
+              "title": "社区与 Agent",
+              "detail": "帖子里的 Python 代码有高亮，最新作品卡片对齐，换头像时保留草稿，Agent 侧栏和底栏一起移动。"
+            },
+            "zh-Hant": {
+              "title": "社群與 Agent",
+              "detail": "貼文裡的 Python 程式碼會上色，最新作品卡片對齊，更換頭像時保留草稿，Agent 側欄和底欄一起移動。"
+            },
+            "ja": {
+              "title": "コミュニティとAgent",
+              "detail": "投稿のPythonコードを色分けし、作品カードをそろえ、アバター変更時も下書きを保ち、Agentのサイドバーがタブバーと一緒に動きます。"
+            },
+            "ko": {
+              "title": "커뮤니티와 Agent",
+              "detail": "게시물의 Python 코드에 색을 입히고 작품 카드를 정렬하며, 아바타를 바꿀 때 초안을 보존하고 Agent 사이드바가 탭 막대와 함께 움직입니다."
+            },
+            "ru": {
+              "title": "Сообщество и Agent",
+              "detail": "Код Python в постах подсвечивается, карточки выровнены, черновик сохраняется при смене аватара, а панель Agent движется вместе с вкладками."
+            }
+          },
+          "websiteDetails": {
+            "en": "Python highlighting also works in older posts, and Latest Works cards line up at any text size. The avatar picker opens at half height on iPhone and keeps your draft during a refresh.",
+            "es": "Las publicaciones antiguas también resaltan Python y las tarjetas recientes se alinean con cualquier tamaño de texto. En el iPhone, el selector de avatar se abre a media altura y conserva el borrador al actualizar.",
+            "pt-BR": "As publicações antigas também realçam código Python e os cartões de trabalhos recentes se alinham em qualquer tamanho de texto. No iPhone, o seletor de avatar abre na metade da tela e mantém o rascunho ao atualizar.",
+            "de": "Auch ältere Beiträge zeigen Python-Code farbig an, und Karten der neuesten Werke bleiben bei jeder Schriftgröße bündig. Die Avatarauswahl öffnet sich auf dem iPhone auf halber Höhe und behält Entwürfe beim Aktualisieren.",
+            "fr": "La coloration Python s’applique aussi aux anciennes publications et les cartes s’alignent quelle que soit la taille du texte. Sur iPhone, le sélecteur d’avatar s’ouvre à mi-hauteur et conserve le brouillon lors d’une actualisation.",
+            "zh-Hans": "旧帖里的 Python 代码也会高亮，最新作品的卡片高度和底部按钮会对齐。iPhone 上头像面板从半屏打开，刷新资料时保留面板和草稿。",
+            "zh-Hant": "舊貼文裡的 Python 程式碼也會上色，最新作品的卡片高度和底部按鈕會對齊。iPhone 上的頭像面板以半屏開啟，重新整理個人資料時保留面板和草稿。",
+            "ja": "過去の投稿でもPythonコードが色分けされ、文字サイズを変えても最新作品のカードがそろいます。iPhoneではアバターの選択画面が半分の高さで開き、更新しても下書きが残ります。",
+            "ko": "이전 게시물의 Python 코드도 강조되며 글자 크기가 달라도 최신 작품 카드가 가지런합니다. iPhone의 아바타 선택 화면은 절반 높이로 열리고 새로고침해도 초안이 유지됩니다.",
+            "ru": "Python подсвечивается и в старых постах, а карточки последних работ выровнены при любом размере текста. На iPhone окно выбора аватара открывается на половину экрана и сохраняет черновик при обновлении."
+          }
+        },
+        {
+          "id": "v191LocalTerminal",
+          "localizations": {
+            "en": {
+              "title": "Files, Terminal and MiniApps",
+              "detail": "Preview files faster, use pipes and path completion in Terminal, and get the latest MiniApp search input and the restored player bar on iOS 26 and later."
+            },
+            "es": {
+              "title": "Archivos, Terminal y MiniApps",
+              "detail": "Previsualiza archivos antes, usa tuberías y completa rutas en Terminal, y busca con el texto más reciente en las MiniApps, con la barra de reproducción de vuelta desde iOS 26."
+            },
+            "pt-BR": {
+              "title": "Arquivos, Terminal e MiniApps",
+              "detail": "Veja prévias de arquivos mais rápido, use pipes e complete caminhos no Terminal e pesquise com o texto atual nos MiniApps, com a barra de reprodução de volta no iOS 26 ou posterior."
+            },
+            "de": {
+              "title": "Dateien, Terminal und MiniApps",
+              "detail": "Dateivorschauen öffnen sich schneller, das Terminal unterstützt Pipes und Pfadvervollständigung, und MiniApps nutzen die aktuelle Sucheingabe und zeigen ab iOS 26 wieder die Wiedergabeleiste."
+            },
+            "fr": {
+              "title": "Fichiers, terminal et MiniApps",
+              "detail": "Les aperçus s’ouvrent plus vite, le terminal gère les tubes et la complétion, et les MiniApps utilisent la saisie actuelle et retrouvent la barre de lecture dès iOS 26."
+            },
+            "zh-Hans": {
+              "title": "文件、终端与 MiniApp",
+              "detail": "预览文件更快，终端支持管道和路径补全，MiniApp 搜索会使用最新输入，iOS 26 起恢复播放条。"
+            },
+            "zh-Hant": {
+              "title": "檔案、終端機與 MiniApp",
+              "detail": "預覽檔案更快，終端機支援管線和路徑補齊，MiniApp 搜尋會使用最新輸入，iOS 26 起恢復播放列。"
+            },
+            "ja": {
+              "title": "ファイル、ターミナル、MiniApp",
+              "detail": "プレビューが速くなり、ターミナルでパイプとパス補完が使え、MiniApp検索は最新の入力を使い、iOS 26以降で再生バーが復活します。"
+            },
+            "ko": {
+              "title": "파일, 터미널과 MiniApp",
+              "detail": "파일 미리보기가 빨라지고 터미널은 파이프와 경로 자동 완성을 지원하며, MiniApp은 최신 검색어를 사용하고 iOS 26부터 재생 막대를 다시 표시합니다."
+            },
+            "ru": {
+              "title": "Файлы, терминал и MiniApp",
+              "detail": "Предпросмотр быстрее, терминал поддерживает конвейеры и дополняет пути, а в MiniApp поиск использует свежий ввод и с iOS 26 вернулась панель плеера."
+            }
+          },
+          "websiteDetails": {
+            "en": "On iPad, file previews hide the tab bar, and reopening tables and archives is faster. Terminal completes paths with spaces, and on iOS 26 and later MiniApps show the player bar again.",
+            "es": "Las vistas previas de archivos ocultan las pestañas en el iPad y volver a abrir tablas y archivos comprimidos es más rápido. Terminal completa rutas con espacios y las MiniApps recuperan su barra de reproducción desde iOS 26.",
+            "pt-BR": "No iPad, as prévias ocultam a barra de abas e reabrir tabelas e arquivos compactados ficou mais rápido. O Terminal completa caminhos com espaços e a barra de reprodução dos MiniApps voltou a partir do iOS 26.",
+            "de": "Auf dem iPad blenden Dateivorschauen die Tabs aus, und Tabellen sowie Archive öffnen sich beim nächsten Mal schneller. Das Terminal ergänzt Pfade mit Leerzeichen, und ab iOS 26 ist die MiniApp-Wiedergabeleiste wieder da.",
+            "fr": "Sur iPad, les aperçus de fichiers masquent les onglets et la réouverture de tableaux et d’archives est plus rapide. Le terminal complète les chemins avec des espaces, et la barre de lecture des MiniApps revient dès iOS 26.",
+            "zh-Hans": "iPad 预览文件时会收起底栏，重复打开表格和压缩包更快。终端能补全带空格的路径，iOS 26 及以上的 MiniApp 恢复底部播放条。",
+            "zh-Hant": "iPad 預覽檔案時會收起底欄，重新開啟表格和壓縮檔更快。終端機能補齊含空格的路徑，iOS 26 及以上的 MiniApp 恢復底部播放列。",
+            "ja": "iPadのファイルプレビューではタブバーが隠れ、表や圧縮ファイルを開き直すのが速くなりました。ターミナルは空白を含むパスを補完し、iOS 26以降ではMiniAppの再生バーが復活します。",
+            "ko": "iPad의 파일 미리보기에서 탭 막대가 숨겨지고 표와 압축 파일을 다시 열 때 더 빨라졌습니다. 터미널은 공백이 있는 경로를 자동 완성하며 iOS 26부터 MiniApp 재생 막대가 다시 표시됩니다.",
+            "ru": "На iPad предпросмотр скрывает панель вкладок, а таблицы и архивы повторно открываются быстрее. Терминал дополняет пути с пробелами, и с iOS 26 в MiniApp снова доступна нижняя панель плеера."
+          }
+        },
+        {
+          "id": "v191GitViews",
+          "localizations": {
+            "en": {
+              "title": "Git, FTP and languages",
+              "detail": "See Git pull results, search FTP destination folders and handle name conflicts, with Siri and documentation examples in the app language."
+            },
+            "es": {
+              "title": "Git, FTP e idiomas",
+              "detail": "Consulta el resultado de Git, busca carpetas de destino en FTP y resuelve nombres repetidos, con Siri y ejemplos de documentación en el idioma de la app."
+            },
+            "pt-BR": {
+              "title": "Git, FTP e idiomas",
+              "detail": "Veja o resultado do pull do Git, busque pastas no FTP e resolva nomes repetidos, com frases da Siri e exemplos de documentação no idioma do app."
+            },
+            "de": {
+              "title": "Git, FTP und Sprachen",
+              "detail": "Sieh das Ergebnis von Git-Pulls, suche FTP-Zielordner und löse Namenskonflikte, während Siri und die Beispiele in der App-Sprache angezeigt werden."
+            },
+            "fr": {
+              "title": "Git, FTP et langues",
+              "detail": "Voyez le résultat des mises à jour Git, recherchez les dossiers FTP et gérez les doublons, avec Siri et les exemples de documentation dans la langue de l’app."
+            },
+            "zh-Hans": {
+              "title": "Git、FTP 与多语言",
+              "detail": "Git 会显示拉取结果，FTP 上传可搜索目标文件夹并处理同名文件，Siri 和文档示例跟随 App 语言。"
+            },
+            "zh-Hant": {
+              "title": "Git、FTP 與多語言",
+              "detail": "Git 會顯示拉取結果，FTP 上傳可搜尋目標資料夾並處理同名檔案，Siri 和文件範例跟隨 App 語言。"
+            },
+            "ja": {
+              "title": "Git、FTPと言語",
+              "detail": "Gitの取り込み結果を確認でき、FTPの保存先検索や同名ファイルの処理に対応し、Siriのフレーズとドキュメントの例がアプリの言語に合います。"
+            },
+            "ko": {
+              "title": "Git, FTP 및 언어",
+              "detail": "Git 가져오기 결과를 확인하고 FTP 대상 폴더 검색과 같은 이름 충돌 처리를 할 수 있으며, Siri 구문과 문서 예시가 앱 언어에 맞춰집니다."
+            },
+            "ru": {
+              "title": "Git, FTP и языки",
+              "detail": "Смотрите результаты обновления Git, ищите папки FTP и решайте конфликты имён, а фразы Siri и примеры в документации следуют языку приложения."
+            }
+          },
+          "websiteDetails": {
+            "en": "Git shows the number of commits and files updated after a pull. FTP lets you keep both, skip or replace files with the same name. Siri phrases, chart messages and documentation examples use the app language.",
+            "es": "Git indica cuántas confirmaciones y archivos se actualizaron después de descargar cambios. En FTP puedes conservar ambos archivos, omitir o reemplazar. Las frases de Siri, los avisos de gráficos y los ejemplos usan el idioma de la app.",
+            "pt-BR": "O Git mostra quantos commits e arquivos foram atualizados após um pull. No FTP, você pode manter os dois arquivos, pular ou substituir. As frases da Siri, mensagens de gráficos e exemplos seguem o idioma do app.",
+            "de": "Git zeigt nach einem Pull, wie viele Commits und Dateien aktualisiert wurden. Bei gleichen FTP-Dateinamen kannst du beide behalten, überspringen oder ersetzen. Siri-Phrasen, Diagrammhinweise und Beispiele folgen der App-Sprache.",
+            "fr": "Après une mise à jour Git, voyez combien de commits et de fichiers ont changé. En FTP, conservez les deux fichiers, ignorez ou remplacez le doublon. Les phrases Siri, les messages des graphiques et les exemples suivent la langue de l’app.",
+            "zh-Hans": "Git 拉取后能看到更新了多少提交和文件。FTP 上传遇到同名文件时可保留两份、跳过或覆盖。Siri 短语、图表提示和文档示例使用 App 所选语言。",
+            "zh-Hant": "Git 拉取後能看到更新了多少提交和檔案。FTP 上傳遇到同名檔案時可保留兩份、略過或覆寫。Siri 詞句、圖表提示和文件範例使用 App 所選語言。",
+            "ja": "Gitで取り込んだコミットとファイルの数が分かります。FTPでは同じ名前のファイルを両方残す、スキップする、置き換える、のいずれかを選べます。Siriのフレーズ、グラフのメッセージ、例はアプリの言語で表示します。",
+            "ko": "Git 가져오기 후 갱신된 커밋과 파일 수를 표시합니다. FTP에서 같은 이름을 만나면 둘 다 보관하거나 건너뛰거나 바꿀 수 있습니다. Siri 구문, 차트 메시지 및 문서 예시는 앱 언어를 따릅니다.",
+            "ru": "Git показывает число обновлённых коммитов и файлов. При совпадении имён в FTP можно сохранить оба файла, пропустить или заменить. Фразы Siri, сообщения диаграмм и примеры используют язык приложения."
+          }
+        }
+      ]
+    },
+    {
       "version": "1.9.0",
       "highlights": [
         {
