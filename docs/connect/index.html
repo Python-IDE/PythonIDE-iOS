@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="zh-CN" data-os="mac">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="使用 PythonIDE Connect 从 iPhone 或 iPad 访问电脑中的项目、编辑文件、运行 Python。查看 macOS、Windows 和 Linux 的安装要求与扫码配对步骤。" data-zh="使用 PythonIDE Connect 从 iPhone 或 iPad 访问电脑中的项目、编辑文件、运行 Python。查看 macOS、Windows 和 Linux 的安装要求与扫码配对步骤。" data-en="Work on your computer’s projects from iPhone or iPad. Check system requirements and pair PythonIDE Connect on macOS, Windows or Linux.">
+<link rel="canonical" href="https://pythonide.xin/connect/">
+<link rel="alternate" hreflang="zh-CN" href="https://pythonide.xin/connect/">
+<link rel="alternate" hreflang="en" href="https://pythonide.xin/connect/?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://pythonide.xin/connect/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PythonIDE">
+<meta property="og:title" content="PythonIDE Connect · 连接电脑">
+<meta property="og:description" content="使用 PythonIDE Connect 从 iPhone 或 iPad 访问电脑中的项目、编辑文件、运行 Python。查看 macOS、Windows 和 Linux 的安装要求与扫码配对步骤。">
+<meta property="og:url" content="https://pythonide.xin/connect/">
+<meta property="og:image" content="https://pythonide.xin/assets/pythonide-social-card.png?v=4">
+<meta name="twitter:card" content="summary_large_image">
+<title>PythonIDE Connect · 连接电脑</title>
+<link rel="icon" href="/assets/brand-mark.svg?v=e15a28ac8e15">
+<script>
+(function(){
+ const ua=navigator.userAgent, os=navigator.userAgentData?.platform||navigator.platform||'';
+ const h=document.documentElement, q=new URLSearchParams(location.search);
+ const mobile=/iPhone|iPad|iPod|Android|Mobile/i.test(ua)||(/Mac/.test(os)&&navigator.maxTouchPoints>1);
+ h.dataset.os=mobile?'mac':/Win/i.test(os)?'win':/Linux/i.test(os)&&!/CrOS/i.test(ua)?'linux':'mac';
+ h.dataset.mobile=String(mobile);
+ function saved(key){try{return localStorage.getItem('pythonide_site_'+key)}catch{return null}}
+ const theme=saved('theme');
+ h.dataset.theme=['light','dark'].includes(theme)?theme:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+ const lang=[q.get('lang'),saved('lang')].find(v=>v==='zh'||v==='en')||(/^en\b/i.test(navigator.language)?'en':'zh');
+ h.lang=lang==='en'?'en':'zh-CN';
+})();
+</script>
+<link rel="stylesheet" href="/connect/connect.css?v=347e1c972b6c">
+</head>
+<body>
+<noscript>
+<style>.deskIntro .act,.mobileIntro,.actions,.stageview,.steps,.note button,.osline,.navlinks,.devices{display:none!important}.fallback{padding:18px;text-align:center;line-height:1.7}</style>
+<p class="fallback">PythonIDE Connect 电脑端尚未开放下载。连接电脑需 PythonIDE 2.0.0 及 Pro。请启用 JavaScript 查看各平台安装指南。<br>
+Downloads are not yet available. Pairing requires PythonIDE 2.0.0 and Pro. Enable JavaScript to view the setup guide.</p>
+</noscript>
+
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+<!-- Linux mark adapted for currentColor from the PythonIDE MingCute asset.
+MingCute linux-line by MingCute Design
+https://github.com/mingcute-design/mingcute-icons
+https://api.iconify.design/mingcute/linux-line.svg
+The template asset uses a black fill and the original viewBox and geometry.
+
+                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+   APPENDIX: How to apply the Apache License to your work.
+
+      To apply the Apache License to your work, attach the following
+      boilerplate notice, with the fields enclosed by brackets "[]"
+      replaced with your own identifying information. (Don't include
+      the brackets!)  The text should be enclosed in the appropriate
+      comment syntax for the file format. We also recommend that a
+      file or class name and description of purpose be included on the
+      same "printed page" as the copyright notice for easier
+      identification within third-party archives.
+
+   Copyright [yyyy] [name of copyright owner]
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+
+-->
+<symbol id="linux" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path fill="currentColor" d="M11.447 11.894c-.482.17-.75.126-1.154-.187L11 11Zm7.441 5.02l.087.323l.94.543c.293.19.489.48.5.836l-.015.205c-.05.279-.21.495-.434.66l-3.315 2.188c-1.041.62-2.108.253-2.655-.789a10 10 0 0 1-2.951.002c-.405.772-1.036 1.169-1.923 1.074l-3.93-.583c-.607-.122-1.018-.724-.791-1.337l.119-.226l.623-.889c-.208-1.18-.48-1.947.911-2.192c-.487-1.777-.066-3.403.821-4.971c.357-.633.801-1.244 1.007-1.949c.091-.31.106-.486.118-.809c.024-.664 0-1.336 0-2c0-.969-.029-1.87.407-2.759c1.12-2.287 4.106-2.958 6.095-1.363c.96.771 1.463 1.904 1.498 3.121c.02.686-.036 1.335.115 2.007c.408 1.811 1.766 3.171 2.521 4.823c.332.728.511 1.525.527 2.326a4.9 4.9 0 0 1-.275 1.759M7.07 19.629l1.967.292l-.945-1.745c-.318.308-.543.32-.98.397c.069.39.14.693-.042 1.056m10.454-.933c-.334-.29-.366-.513-.481-.941c-.383.102-.678.199-1.056.05l-.119 1.985ZM7.841 15.36c.52-.151.954-.026 1.245.452l1.578 2.913c1.02.364 2.21.367 3.257.122l.166-2.761c.068-.615.632-1.077 1.262-.904l.236.098l.94.543l.613-.164c.034-.48.014-.948-.108-1.417c-.206-.787-.708-1.482-1.14-2.159c-.486-.762-.961-1.532-1.309-2.368c-.91.89-2.006 1.595-3.134 2.179L11 11l-.707.707l-.685-.793c-.702 1.561-1.766 2.628-1.767 4.446m2.547-6.936c.239.466.516.893.835 1.308c.603-.361 1.18-.757 1.712-1.217l-1.46-.365c-.427-.081-.71.086-1.087.274M14 6.719c0-.827.039-1.509-.586-2.133c-.941-.942-2.579-.687-3.191.495c-.217.42-.223.849-.223 1.31c.297-.123.348-.16.696-.223a3.2 3.2 0 0 1 1.264.041Z"/></symbol><symbol id="sidebar" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+<path d="M2.75 7.75C2.75 6.09315 4.09315 4.75 5.75 4.75H18.25C19.9069 4.75 21.25 6.09315 21.25 7.75V16.25C21.25 17.9069 19.9069 19.25 18.25 19.25H5.75C4.09315 19.25 2.75 17.9069 2.75 16.25V7.75Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M8.25 5V12V19" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+</symbol><symbol id="folderfill" viewBox="0 0 24 24" fill="currentColor" stroke="none">
+<path d="M2.75 6.75V16.25C2.75 17.9069 4.09315 19.25 5.75 19.25H18.25C19.9069 19.25 21.25 17.9069 21.25 16.25V9.75C21.25 8.09315 19.9069 6.75 18.25 6.75H13.0704C12.4017 6.75 11.7772 6.4158 11.4063 5.8594L10.8906 5.0859C10.3342 4.2513 9.39751 3.75 8.39445 3.75H5.75C4.09315 3.75 2.75 5.09315 2.75 6.75Z"/>
+</symbol><symbol id="folder" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+<path d="M2.75 6.75V16.25C2.75 17.9069 4.09315 19.25 5.75 19.25H18.25C19.9069 19.25 21.25 17.9069 21.25 16.25V9.75C21.25 8.09315 19.9069 6.75 18.25 6.75H13.0704C12.4017 6.75 11.7772 6.4158 11.4063 5.8594L10.8906 5.0859C10.3342 4.2513 9.39751 3.75 8.39445 3.75H5.75C4.09315 3.75 2.75 5.09315 2.75 6.75Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</symbol><symbol id="pairmark" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+<path d="M14.25 11.75C14.25 10.0931 15.5931 8.75 17.25 8.75H19.25C20.9069 8.75 22.25 10.0931 22.25 11.75V18.25C22.25 19.9069 20.9069 21.25 19.25 21.25H17.25C15.5931 21.25 14.25 19.9069 14.25 18.25V11.75Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M17.25 18.25H19.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M20.25 8.75V6.75C20.25 5.09315 18.9069 3.75 17.25 3.75H6.75C5.09315 3.75 3.75 5.09315 3.75 6.75V14.75C3.75 15.8546 2.85457 16.75 1.75 16.75V17.25C1.75 18.9069 3.09315 20.25 4.75 20.25H14.75" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M3.75 16.75H14.25" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</symbol>
+<symbol id="mac" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M17.4 1.1c.15 1.21-.47 2.63-1.25 3.53-.93 1.1-2.19 1.77-3.43 1.68-.16-1.16.51-2.61 1.25-3.45.84-.97 2.29-1.72 3.43-1.76Zm3.82 16.7c-.45 1.04-.68 1.53-1.26 2.45-.86 1.32-2.05 2.97-3.53 2.99-1.31.02-1.7-.87-3.51-.85-1.8 0-2.22.87-3.56.85-1.47-.02-2.57-1.5-3.42-2.76C3.52 16.9 2.86 12.69 4.35 9.89 5.42 7.9 7.13 6.75 9.05 6.75c1.54 0 2.46.89 3.71.89 1.22 0 2.01-.89 3.79-.89 1.73 0 3.24.92 4.2 2.21-3.65 2.12-3.1 7.15.47 8.84Z"/></symbol>
+<symbol id="win" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M2 2h9.25v9.25H2zm10.75 0H22v9.25h-9.25zM2 12.75h9.25V22H2zm10.75 0H22V22h-9.25z"/></symbol>
+<symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.3"/><ellipse cx="12" cy="12" rx="4" ry="9.3"/><path d="M3 12h18"/></symbol>
+<symbol id="moon" viewBox="0 0 24 24"><path d="M21 14.35A9.4 9.4 0 0 1 9.65 3 9.2 9.2 0 1 0 21 14.35Z"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 1v2M12 21v2M1 12h2M21 12h2M4 4l1.5 1.5M18.5 18.5 20 20M4 20l1.5-1.5M18.5 5.5 20 4"/></symbol>
+<symbol id="burger" viewBox="0 0 24 24"><path d="M3.5 8.25h17m-17 7.5h17"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+<symbol id="prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+<symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+<symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M7 5h12v12"/></symbol>
+
+<symbol id="ok" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15.8 5V4.6A2.4 2.4 0 0 0 13.4 2H5a3 3 0 0 0-3 3v8a2.7 2.7 0 0 0 2.7 2.7h.6"/></symbol>
+<symbol id="share" viewBox="0 0 24 24"><path d="M12 2v12m-4.5-7.5L12 2l4.5 4.5M7.4 9.5h-1A2.4 2.4 0 0 0 4 12v7a2.4 2.4 0 0 0 2.4 2.5h11.2A2.4 2.4 0 0 0 20 19v-7a2.4 2.4 0 0 0-2.4-2.5h-1"/></symbol>
+<symbol id="cube" viewBox="0 0 24 24"><path d="m10.5 2.6-7 4A2.25 2.25 0 0 0 2.5 8.5v7A2.2 2.2 0 0 0 3.6 17.5l7.2 4a2.5 2.5 0 0 0 2.4 0l7.2-4a2.2 2.2 0 0 0 1.1-2v-7a2.25 2.25 0 0 0-1.1-2l-6.9-3.9a3 3 0 0 0-3 0ZM3 7.4l9 5.1 9-5.1m-9 5.1v9M7.5 4.4l9.1 5.2"/></symbol>
+<symbol id="terminal" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="16" rx="4"/><path d="m7 9 3 3-3 3m6 0h4"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M5.5 5c0-1.7 1.65-2.4 3.13-1.56l11.03 6.67a2.12 2.12 0 0 1 0 3.78L8.63 20.56C7.15 21.4 5.5 20.7 5.5 19Z"/></symbol>
+<symbol id="git" viewBox="0 0 24 24"><circle cx="6.75" cy="18" r="2.75"/><circle cx="6.75" cy="6" r="2.75"/><circle cx="17.5" cy="6" r="2.75"/><path d="M6.75 9v6.25M17.5 9c0 5.1-8.25 2.2-8.25 8"/></symbol>
+<symbol id="transfer" viewBox="0 0 24 24"><path d="M7.5 20V4m-5 5 5-5 5 5m4-5v16m-5-5 5 5 5-5"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7.1"/><path d="m15.2 15.2 5.9 5.9"/></symbol>
+<symbol id="dots" viewBox="0 0 24 24"><path stroke-width="3" d="M5 12h.1m6.9 0h.1m6.9 0h.1"/></symbol>
+<symbol id="signal" viewBox="0 0 24 24"><path stroke-width="4" d="M3 17v-2m6 2v-5m6 5V9m6 8V5"/></symbol>
+<symbol id="wifi" viewBox="0 0 24 24"><path stroke-width="2.7" d="M2 8q10-8 20 0M6 12q6-4.8 12 0m-8.3 4q2.3-1.8 4.6 0M12 19h.08"/></symbol>
+<symbol id="battery" viewBox="0 0 32 20"><rect x="1" y="3" width="26" height="14" rx="4"/><rect x="3" y="5" width="21" height="10" rx="2" stroke="none" fill="currentColor"/><path d="M30 8v4"/></symbol>
+<symbol id="braces" viewBox="0 0 24 24"><path d="M9 3C3 3 10 12 3 12c7 0 0 9 6 9M15 3c6 0-1 9 6 9-7 0 0 9-6 9"/></symbol>
+<symbol id="csv" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><path d="M4 9h16M4 15h16M10 9v11"/></symbol>
+<symbol id="md" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Zm0 0v6h6M8 13h8m-8 4h5"/></symbol>
+<symbol id="compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.5"/><path fill="white" stroke="none" d="m19 5-5 9-9 5 5-9Z"/><path fill="#fa4942" stroke="none" d="m19 5-5 9-4-4Z"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><rect width="22" height="16" x="1" y="4" rx="2.5" fill="#fff" stroke="none"/><path d="M1 6l11 8L23 6" stroke="#3291fd"/></symbol>
+<symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10h.05"/></symbol>
+</defs></svg>
+<header class="top"><div class="shell nav">
+<a class="brand" href="https://pythonide.xin/" data-label="PythonIDE 官网|PythonIDE website"><img src="/assets/brand-mark.svg?v=e15a28ac8e15" alt="">PythonIDE</a>
+<nav class="navlinks" id="links" data-label="主导航|Main navigation">
+<a href="#overview" aria-current="location"><span class="zh">概览</span><span class="en">Overview</span></a><a href="#features"><span class="zh">功能</span><span class="en">Features</span></a><a href="#guide"><span class="zh">连接指南</span><span class="en">Setup</span></a><a href="#faq"><span class="zh">常见问题</span><span class="en">FAQ</span></a>
+</nav>
+<div class="actions">
+<div class="menuwrap"><button class="lang" aria-expanded="false" aria-controls="languages" data-label="切换语言|Select language"><svg class="ico " aria-hidden="true"><use href="#globe"/></svg><span class="zh">简体中文</span><span class="en">English</span><svg class="ico " aria-hidden="true"><use href="#down"/></svg></button><div class="menu" id="languages" hidden><button lang="zh-CN" data-lang="zh-CN">简体中文<svg class="ico check" aria-hidden="true"><use href="#ok"/></svg></button><button lang="en" data-lang="en">English<svg class="ico check" aria-hidden="true"><use href="#ok"/></svg></button></div></div>
+<span class="divider"></span><button class="round" id="appearance" data-label="切换深浅外观|Switch theme"><svg class="ico day" aria-hidden="true"><use href="#moon"/></svg><svg class="ico night" aria-hidden="true"><use href="#sun"/></svg></button><button class="round menutoggle" aria-controls="links" aria-expanded="false" data-label="打开或收起导航|Toggle navigation"><svg class="ico " aria-hidden="true"><use href="#burger"/></svg></button>
+</div>
+</div></header>
+<main>
+<section class="hero" id="overview">
+<div class="shell heroInfo">
+<h1>PythonIDE <span>Connect</span></h1>
+<div class="deskIntro">
+<p class="lede"><span class="zh">在 iPhone 和 iPad 上，继续写电脑里的代码。</span><span class="en">Work on your computer’s projects from your iPhone or iPad.</span></p>
+<div class="act"><button class="pill" id="download" aria-haspopup="dialog"></button>
+<div class="choosewrap"><button class="link" aria-expanded="false" aria-controls="versions"><span class="zh">其他平台</span><span class="en">Other platforms</span><svg class="ico " aria-hidden="true"><use href="#down"/></svg></button><div class="menu choices" id="versions" hidden>
+<button data-pick="mac"><svg class="ico " aria-hidden="true"><use href="#mac"/></svg>macOS<small>Apple silicon</small></button>
+<button data-pick="win"><svg class="ico " aria-hidden="true"><use href="#win"/></svg>Windows<small>x64</small></button>
+<button data-pick="linux"><svg class="ico " aria-hidden="true"><use href="#linux"/></svg>Linux<small>x64 / ARM64</small></button>
+</div></div></div></div>
+<div class="mobileIntro">
+<p class="mTitle"><span class="zh">在电脑浏览器中打开以下网址，<br>查看系统要求和扫码连接步骤。</span><span class="en">Open this address on your computer.<br>Check requirements and learn how to pair.</span></p>
+<div class="handoff"><span dir="ltr">pythonide.xin/connect</span><div class="phoneBtns"><button class="round" id="copyurl" data-label="复制电脑端网址|Copy web address"><svg class="ico " aria-hidden="true"><use href="#copy"/></svg></button><button class="round" id="shareurl" data-label="分享电脑端网址|Share web address"><svg class="ico " aria-hidden="true"><use href="#share"/></svg></button></div></div>
+<div class="mActions"><a href="#guide" class="textbutton"><span class="zh">查看连接指南</span><span class="en">Setup guide</span><svg class="ico " aria-hidden="true"><use href="#down"/></svg></a><span class="divider"></span><button class="textbutton" data-dl><span class="zh">电脑端版本</span><span class="en">Desktop apps</span><svg class="ico " aria-hidden="true"><use href="#next"/></svg></button></div>
+</div></div>
+<svg class="ripples" viewBox="0 0 1440 490" preserveAspectRatio="none" fill="none" stroke="currentColor" stroke-width=".85" aria-hidden="true"><path d="M-8 160 C 269 80 358 538 708 316 S 1128 115 1450 39" opacity="0.280"/><path d="M-8 166 C 269 75 358 530 708 316 S 1128 126 1450 46" opacity="0.275"/><path d="M-8 172 C 269 70 358 522 708 316 S 1128 137 1450 53" opacity="0.270"/><path d="M-8 178 C 269 65 358 514 708 316 S 1128 148 1450 60" opacity="0.265"/><path d="M-8 184 C 269 60 358 506 708 316 S 1128 159 1450 67" opacity="0.260"/><path d="M-8 190 C 269 55 358 498 708 316 S 1128 170 1450 74" opacity="0.255"/><path d="M-8 196 C 269 50 358 490 708 316 S 1128 181 1450 81" opacity="0.250"/><path d="M-8 202 C 269 45 358 482 708 316 S 1128 192 1450 88" opacity="0.245"/><path d="M-8 208 C 269 40 358 474 708 316 S 1128 203 1450 95" opacity="0.240"/><path d="M-8 214 C 269 35 358 466 708 316 S 1128 214 1450 102" opacity="0.235"/><path d="M-8 220 C 269 30 358 458 708 316 S 1128 225 1450 109" opacity="0.230"/><path d="M-8 226 C 269 25 358 450 708 316 S 1128 236 1450 116" opacity="0.225"/><path d="M-8 232 C 269 20 358 442 708 316 S 1128 247 1450 123" opacity="0.220"/><path d="M-8 238 C 269 15 358 434 708 316 S 1128 258 1450 130" opacity="0.215"/><path d="M-8 244 C 269 10 358 426 708 316 S 1128 269 1450 137" opacity="0.210"/><path d="M-8 250 C 269 5 358 418 708 316 S 1128 280 1450 144" opacity="0.205"/><path d="M-8 256 C 269 0 358 410 708 316 S 1128 291 1450 151" opacity="0.200"/><path d="M-8 262 C 269 -5 358 402 708 316 S 1128 302 1450 158" opacity="0.195"/><path d="M-8 268 C 269 -10 358 394 708 316 S 1128 313 1450 165" opacity="0.190"/><path d="M-8 274 C 269 -15 358 386 708 316 S 1128 324 1450 172" opacity="0.185"/><path d="M-8 280 C 269 -20 358 378 708 316 S 1128 335 1450 179" opacity="0.180"/><path d="M-8 286 C 269 -25 358 370 708 316 S 1128 346 1450 186" opacity="0.175"/><path d="M-8 292 C 269 -30 358 362 708 316 S 1128 357 1450 193" opacity="0.170"/><path d="M-8 298 C 269 -35 358 354 708 316 S 1128 368 1450 200" opacity="0.165"/><path d="M-8 304 C 269 -40 358 346 708 316 S 1128 379 1450 207" opacity="0.160"/><path d="M-8 310 C 269 -45 358 338 708 316 S 1128 390 1450 214" opacity="0.155"/><path d="M-8 316 C 269 -50 358 330 708 316 S 1128 401 1450 221" opacity="0.150"/><path d="M-8 322 C 269 -55 358 322 708 316 S 1128 412 1450 228" opacity="0.145"/><path d="M-8 328 C 269 -60 358 314 708 316 S 1128 423 1450 235" opacity="0.140"/><path d="M-8 334 C 269 -65 358 306 708 316 S 1128 434 1450 242" opacity="0.135"/><path d="M-8 340 C 269 -70 358 298 708 316 S 1128 445 1450 249" opacity="0.130"/><path d="M-8 346 C 269 -75 358 290 708 316 S 1128 456 1450 256" opacity="0.125"/><path d="M-8 352 C 269 -80 358 282 708 316 S 1128 467 1450 263" opacity="0.120"/><path d="M-8 358 C 269 -85 358 274 708 316 S 1128 478 1450 270" opacity="0.115"/></svg>
+<figure class="preview" role="img" data-label="Mac 上的 PythonIDE Connect 主窗口，以及 iPhone 上打开共享项目的文件列表示意|PythonIDE Connect on Mac beside a depiction of the shared project on iPhone">
+<div class="laptop" aria-hidden="true"><div class="shadow"></div><div class="lid"><div class="bezel"><div class="display"><svg class="landscape" viewBox="0 0 1280 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs>
+<linearGradient id="sky" x2="0.32" y2="1"><stop stop-color="#397dff"/><stop offset=".34" stop-color="#84d0ff"/><stop offset=".51" stop-color="#def4ff"/><stop offset=".73" stop-color="#b6bdff"/><stop offset="1" stop-color="#6a67ff"/></linearGradient>
+<radialGradient id="shine" cx=".83" cy=".3" r=".64"><stop stop-color="#fff4da"/><stop offset=".49" stop-color="#c1daff" stop-opacity=".43"/><stop offset="1" stop-color="#dfe5fa" stop-opacity="0"/></radialGradient>
+<linearGradient id="a" x1=".65" y1=".02" x2=".43" y2=".85"><stop stop-color="#d2f9ff"/><stop offset=".17" stop-color="#78dbff"/><stop offset=".49" stop-color="#3375fa"/><stop offset=".76" stop-color="#1140db"/><stop offset="1" stop-color="#061356"/></linearGradient>
+<linearGradient id="b" x1=".85" y1=".25" x2=".04" y2=".75"><stop stop-color="#6372ff"/><stop offset=".28" stop-color="#4967ff"/><stop offset=".57" stop-color="#243ae8"/><stop offset=".82" stop-color="#3e90ff"/><stop offset="1" stop-color="#28caff"/></linearGradient>
+<linearGradient id="c" x1=".4" y1=".06" x2=".55" y2="1"><stop stop-color="#8ceaff"/><stop offset=".28" stop-color="#307bff"/><stop offset=".6" stop-color="#0943de"/><stop offset="1" stop-color="#040973"/></linearGradient>
+<linearGradient id="d" x1="0" y1="0" x2=".92" y2=".8"><stop stop-color="#d8fbff"/><stop offset=".23" stop-color="#39d0fa"/><stop offset=".52" stop-color="#0a6bfa"/><stop offset=".87" stop-color="#202cbe"/><stop offset="1" stop-color="#101873"/></linearGradient>
+<linearGradient id="e" x1=".2" y1=".15" x2=".78" y2="1"><stop stop-color="#78caff"/><stop offset=".22" stop-color="#2797ff"/><stop offset=".6" stop-color="#042add"/><stop offset=".88" stop-color="#090f67"/><stop offset="1" stop-color="#070946"/></linearGradient>
+<linearGradient id="f" x1=".22" y1=".89" x2=".99" y2=".35"><stop stop-color="#080e75"/><stop offset=".56" stop-color="#312eda"/><stop offset=".78" stop-color="#514bee"/><stop offset="1" stop-color="#99aaff"/></linearGradient>
+<linearGradient id="g" x1="0" y1=".57" x2=".89" y2=".28"><stop stop-color="#041464"/><stop offset=".5" stop-color="#1643ef"/><stop offset=".9" stop-color="#267fff"/><stop offset="1" stop-color="#81eaff"/></linearGradient>
+<linearGradient id="h" x1=".38" y1=".7" x2=".9" y2=".08"><stop stop-color="#0b0a62"/><stop offset=".56" stop-color="#202cf9"/><stop offset="1" stop-color="#8fffff"/></linearGradient>
+<linearGradient id="i" x1=".49" y1=".15" x2=".66" y2=".88"><stop stop-color="#9ef4ff"/><stop offset=".5" stop-color="#2664ff"/><stop offset="1" stop-color="#161784"/></linearGradient>
+</defs>
+<g id="silk">
+<path fill="url(#sky)" d="M0 0h1280v800H0z"/>
+<path fill="url(#shine)" d="M0 0h1280v800H0z"/>
+<path fill="url(#a)" d="M0 284C398 206 564 568 883 326 1060 192 1134 72 1280 43V800H0Z"/>
+<path fill="url(#b)" d="M0 339C470 212 575 666 952 307 1046 218 1152 105 1280 75V800H0Z"/>
+<path fill="url(#c)" d="M0 90C256 105 348 538 666 515 959 494 1117 206 1280 212V800H0Z"/>
+<path fill="url(#d)" d="M0 179C242 184 354 614 751 503 484 733 289 716 0 456Z"/>
+<path fill="url(#e)" d="M0 225C291 260 238 662 783 511 1003 450 1083 240 1280 212V800H0Z"/>
+<path fill="url(#f)" d="M1280 229C1012 313 953 657 480 629 800 754 1040 597 1280 391Z"/>
+<path fill="url(#g)" d="M1280 314C1098 343 997 663 605 689 267 711 208 413 0 426V800H1280Z"/>
+<path fill="url(#h)" d="M0 382C219 383 212 681 604 692 953 704 1033 545 1280 491V800H0Z"/>
+<path fill="url(#i)" d="M0 481C201 472 272 782 651 775 1049 766 1002 572 1280 549V800H0Z"/>
+</g></svg>
+<div class="menuline"><svg class="ico " aria-hidden="true"><use href="#mac"/></svg><b>PythonIDE Connect</b><span class="zh">文件</span><span class="en">File</span><span class="zh">编辑</span><span class="en">Edit</span><span class="zh">窗口</span><span class="en">Window</span><span class="wide"></span><svg class="ico " aria-hidden="true"><use href="#battery"/></svg><svg class="ico " aria-hidden="true"><use href="#wifi"/></svg><svg class="ico " aria-hidden="true"><use href="#search"/></svg><span><span class="zh">12月15日 周二</span><span class="en">Tue Dec 15</span>　9:41</span></div><div class="notch"></div>
+<div class="win"><img class="day" draggable="false" data-asset="main" fetchpriority="high" alt=""><img class="night" draggable="false" data-asset="night" alt=""><i></i><i></i><i></i></div>
+<div class="dock"><span class="" style="background:linear-gradient(90deg,#31b6ff 50%,#e4f4ff 50%)"><svg viewBox="0 0 24 24" style="width:91%;height:91%;fill:none;stroke:#0a4385;stroke-linecap:round;stroke-width:1.4"><path d="M6 6v2m12-2v2M4 15q8 7 16 0m-6-14-4 12h4l1 10"/></svg></span><span class="" style="background:#f9f9ff"><span style="box-shadow:none;width:80%;height:80%;border-radius:50%;background:radial-gradient(#56d9ff,#065cfa);display:grid;place-items:center"><svg class="ico " aria-hidden="true"><use href="#compass"/></svg></span></span><span class="" style="background:linear-gradient(#78ff86,#0ebf31)"><svg viewBox="0 0 20 20" style="width:85%;height:85%" fill="white"><path d="M4 16 5 15a8.7 7.25 0 1 1 3 1Z"/></svg></span><span class="" style="background:linear-gradient(#3bb0ff,#005aed)"><svg class="ico " aria-hidden="true"><use href="#mail"/></svg></span><span class="" style="background:linear-gradient(#ff5b53 28%,#fff 28%)"><b style="font:500 1.24cqw/1 Arial;color:#121216;padding-top:.5cqw">15</b></span><span class="" style="background:linear-gradient(#ffd744 31%,#fff 31%)"><div style="margin-top:.45cqw;width:79%;height:.08cqw;background:#dbdde1;box-shadow:0 .4cqw #dbdde1"></div></span><span class="" style="background:#fff"><div style="background:conic-gradient(#ff9e24,#ffdf4b,#19cd71,#16b7f7,#684bf0,#ff4692,#ff9e24);width:78%;height:78%;border-radius:50%"></div></span><span class="live" style="background:#fff"><img src="/assets/brand-mark.svg?v=e15a28ac8e15" alt=""></span><span class="" style="background:#161920"><svg class="ico " aria-hidden="true"><use href="#terminal"/></svg></span><span class="" style="background:linear-gradient(#bbbfd1,#5d6375)"><div style="width:76%;height:76%;border:.29cqw dotted #414656;border-radius:50%;background:radial-gradient(#858997,#292d35)"></div></span><s></s><span class="" style="background:linear-gradient(#fbfaff,#a7aeb7)"><div style="width:60%;height:65%;border-radius:.18cqw;background:repeating-linear-gradient(90deg,#979dae 0 .1cqw,#e2e7fa .1cqw .2cqw)"></div></span></div></div></div></div><div class="base"></div></div>
+<div class="phone" aria-hidden="true"><i class="volume"></i><i class="volume"></i><i class="volume"></i><i class="volume"></i><div class="phoneBody"><div class="phoneGlass"><div class="phoneView">
+<div class="statusbar"><span>9:41</span><div class="island"></div><div class="tel"><svg class="ico " aria-hidden="true"><use href="#signal"/></svg><svg class="ico " aria-hidden="true"><use href="#wifi"/></svg><svg class="ico bat" aria-hidden="true"><use href="#battery"/></svg></div></div>
+<div class="iosbar"><div class="bubble"><svg class="ico " aria-hidden="true"><use href="#cube"/></svg></div><div class="title">MacBook Pro <svg class="ico " aria-hidden="true"><use href="#down"/></svg></div><div class="bubble"><svg class="ico " aria-hidden="true"><use href="#dots"/></svg></div></div>
+<div class="iosbody"><div class="ioscap"><span class="zh">共享文件夹</span><span class="en">Shared folders</span></div>
+<div class="group"><div class="mobrow"><svg class="ico " aria-hidden="true"><use href="#folderfill"/></svg><svg class="ico cr" aria-hidden="true"><use href="#down"/></svg>Python Projects<small>5</small></div><div class="mobrow subrow"><img alt="" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48bGluZWFyR3JhZGllbnQgaWQ9InB5dGhvbi1vcmlnaW5hbC1hIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgeDE9IjcwLjI1MiIgeTE9IjEyMzcuNDc2IiB4Mj0iMTcwLjY1OSIgeTI9IjExNTEuMDg5IiBncmFkaWVudFRyYW5zZm9ybT0ibWF0cml4KC41NjMgMCAwIC0uNTY4IC0yOS4yMTUgNzA3LjgxNykiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzVBOUZENCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzMwNjk5OCIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJweXRob24tb3JpZ2luYWwtYiIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiIHgxPSIyMDkuNDc0IiB5MT0iMTA5OC44MTEiIHgyPSIxNzMuNjIiIHkyPSIxMTQ5LjUzNyIgZ3JhZGllbnRUcmFuc2Zvcm09Im1hdHJpeCguNTYzIDAgMCAtLjU2OCAtMjkuMjE1IDcwNy44MTcpIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNGRkQ0M0IiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNGRkU4NzMiLz48L2xpbmVhckdyYWRpZW50PjxwYXRoIGZpbGw9InVybCgjcHl0aG9uLW9yaWdpbmFsLWEpIiBkPSJNNjMuMzkxIDEuOTg4Yy00LjIyMi4wMi04LjI1Mi4zNzktMTEuOCAxLjAwNy0xMC40NSAxLjg0Ni0xMi4zNDYgNS43MS0xMi4zNDYgMTIuODM3djkuNDExaDI0LjY5M3YzLjEzN0gyOS45NzdjLTcuMTc2IDAtMTMuNDYgNC4zMTMtMTUuNDI2IDEyLjUyMS0yLjI2OCA5LjQwNS0yLjM2OCAxNS4yNzUgMCAyNS4wOTYgMS43NTUgNy4zMTEgNS45NDcgMTIuNTE5IDEzLjEyNCAxMi41MTloOC40OTFWNjcuMjM0YzAtOC4xNTEgNy4wNTEtMTUuMzQgMTUuNDI2LTE1LjM0aDI0LjY2NWM2Ljg2NiAwIDEyLjM0Ni01LjY1NCAxMi4zNDYtMTIuNTQ4VjE1LjgzM2MwLTYuNjkzLTUuNjQ2LTExLjcyLTEyLjM0Ni0xMi44MzctNC4yNDQtLjcwNi04LjY0NS0xLjAyNy0xMi44NjYtMS4wMDh6TTUwLjAzNyA5LjU1N2MyLjU1IDAgNC42MzQgMi4xMTcgNC42MzQgNC43MjEgMCAyLjU5My0yLjA4MyA0LjY5LTQuNjM0IDQuNjktMi41NiAwLTQuNjMzLTIuMDk3LTQuNjMzLTQuNjktLjAwMS0yLjYwNCAyLjA3My00LjcyMSA0LjYzMy00LjcyMXoiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAgMTAuMjYpIi8+PHBhdGggZmlsbD0idXJsKCNweXRob24tb3JpZ2luYWwtYikiIGQ9Ik05MS42ODIgMjguMzh2MTAuOTY2YzAgOC41LTcuMjA4IDE1LjY1NS0xNS40MjYgMTUuNjU1SDUxLjU5MWMtNi43NTYgMC0xMi4zNDYgNS43ODMtMTIuMzQ2IDEyLjU0OXYyMy41MTVjMCA2LjY5MSA1LjgxOCAxMC42MjggMTIuMzQ2IDEyLjU0NyA3LjgxNiAyLjI5NyAxNS4zMTIgMi43MTMgMjQuNjY1IDAgNi4yMTYtMS44MDEgMTIuMzQ2LTUuNDIzIDEyLjM0Ni0xMi41NDd2LTkuNDEySDYzLjkzOHYtMy4xMzhoMzcuMDEyYzcuMTc2IDAgOS44NTItNS4wMDUgMTIuMzQ4LTEyLjUxOSAyLjU3OC03LjczNSAyLjQ2Ny0xNS4xNzQgMC0yNS4wOTYtMS43NzQtNy4xNDUtNS4xNjEtMTIuNTIxLTEyLjM0OC0xMi41MjFoLTkuMjY4ek03Ny44MDkgODcuOTI3YzIuNTYxIDAgNC42MzQgMi4wOTcgNC42MzQgNC42OTIgMCAyLjYwMi0yLjA3NCA0LjcxOS00LjYzNCA0LjcxOS0yLjU1IDAtNC42MzMtMi4xMTctNC42MzMtNC43MTkgMC0yLjU5NSAyLjA4My00LjY5MiA0LjYzMy00LjY5MnoiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAgMTAuMjYpIi8+PHJhZGlhbEdyYWRpZW50IGlkPSJweXRob24tb3JpZ2luYWwtYyIgY3g9IjE4MjUuNjc4IiBjeT0iNDQ0LjQ1IiByPSIyNi43NDMiIGdyYWRpZW50VHJhbnNmb3JtPSJtYXRyaXgoMCAtLjI0IC0xLjA1NSAwIDUzMi45NzkgNTU3LjU3NikiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNCOEI4QjgiIHN0b3Atb3BhY2l0eT0iLjQ5OCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzdGN0Y3RiIgc3RvcC1vcGFjaXR5PSIwIi8+PC9yYWRpYWxHcmFkaWVudD48cGF0aCBvcGFjaXR5PSIuNDQ0IiBmaWxsPSJ1cmwoI3B5dGhvbi1vcmlnaW5hbC1jKSIgZD0iTTk3LjMwOSAxMTkuNTk3YzAgMy41NDMtMTQuODE2IDYuNDE2LTMzLjA5MSA2LjQxNi0xOC4yNzYgMC0zMy4wOTItMi44NzMtMzMuMDkyLTYuNDE2IDAtMy41NDQgMTQuODE1LTYuNDE3IDMzLjA5Mi02LjQxNyAxOC4yNzUgMCAzMy4wOTEgMi44NzIgMzMuMDkxIDYuNDE3eiIvPjwvc3ZnPgo=">main.py</div><div class="mobrow subrow"><img alt="" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48bGluZWFyR3JhZGllbnQgaWQ9InB5dGhvbi1vcmlnaW5hbC1hIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgeDE9IjcwLjI1MiIgeTE9IjEyMzcuNDc2IiB4Mj0iMTcwLjY1OSIgeTI9IjExNTEuMDg5IiBncmFkaWVudFRyYW5zZm9ybT0ibWF0cml4KC41NjMgMCAwIC0uNTY4IC0yOS4yMTUgNzA3LjgxNykiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzVBOUZENCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzMwNjk5OCIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJweXRob24tb3JpZ2luYWwtYiIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiIHgxPSIyMDkuNDc0IiB5MT0iMTA5OC44MTEiIHgyPSIxNzMuNjIiIHkyPSIxMTQ5LjUzNyIgZ3JhZGllbnRUcmFuc2Zvcm09Im1hdHJpeCguNTYzIDAgMCAtLjU2OCAtMjkuMjE1IDcwNy44MTcpIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNGRkQ0M0IiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNGRkU4NzMiLz48L2xpbmVhckdyYWRpZW50PjxwYXRoIGZpbGw9InVybCgjcHl0aG9uLW9yaWdpbmFsLWEpIiBkPSJNNjMuMzkxIDEuOTg4Yy00LjIyMi4wMi04LjI1Mi4zNzktMTEuOCAxLjAwNy0xMC40NSAxLjg0Ni0xMi4zNDYgNS43MS0xMi4zNDYgMTIuODM3djkuNDExaDI0LjY5M3YzLjEzN0gyOS45NzdjLTcuMTc2IDAtMTMuNDYgNC4zMTMtMTUuNDI2IDEyLjUyMS0yLjI2OCA5LjQwNS0yLjM2OCAxNS4yNzUgMCAyNS4wOTYgMS43NTUgNy4zMTEgNS45NDcgMTIuNTE5IDEzLjEyNCAxMi41MTloOC40OTFWNjcuMjM0YzAtOC4xNTEgNy4wNTEtMTUuMzQgMTUuNDI2LTE1LjM0aDI0LjY2NWM2Ljg2NiAwIDEyLjM0Ni01LjY1NCAxMi4zNDYtMTIuNTQ4VjE1LjgzM2MwLTYuNjkzLTUuNjQ2LTExLjcyLTEyLjM0Ni0xMi44MzctNC4yNDQtLjcwNi04LjY0NS0xLjAyNy0xMi44NjYtMS4wMDh6TTUwLjAzNyA5LjU1N2MyLjU1IDAgNC42MzQgMi4xMTcgNC42MzQgNC43MjEgMCAyLjU5My0yLjA4MyA0LjY5LTQuNjM0IDQuNjktMi41NiAwLTQuNjMzLTIuMDk3LTQuNjMzLTQuNjktLjAwMS0yLjYwNCAyLjA3My00LjcyMSA0LjYzMy00LjcyMXoiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAgMTAuMjYpIi8+PHBhdGggZmlsbD0idXJsKCNweXRob24tb3JpZ2luYWwtYikiIGQ9Ik05MS42ODIgMjguMzh2MTAuOTY2YzAgOC41LTcuMjA4IDE1LjY1NS0xNS40MjYgMTUuNjU1SDUxLjU5MWMtNi43NTYgMC0xMi4zNDYgNS43ODMtMTIuMzQ2IDEyLjU0OXYyMy41MTVjMCA2LjY5MSA1LjgxOCAxMC42MjggMTIuMzQ2IDEyLjU0NyA3LjgxNiAyLjI5NyAxNS4zMTIgMi43MTMgMjQuNjY1IDAgNi4yMTYtMS44MDEgMTIuMzQ2LTUuNDIzIDEyLjM0Ni0xMi41NDd2LTkuNDEySDYzLjkzOHYtMy4xMzhoMzcuMDEyYzcuMTc2IDAgOS44NTItNS4wMDUgMTIuMzQ4LTEyLjUxOSAyLjU3OC03LjczNSAyLjQ2Ny0xNS4xNzQgMC0yNS4wOTYtMS43NzQtNy4xNDUtNS4xNjEtMTIuNTIxLTEyLjM0OC0xMi41MjFoLTkuMjY4ek03Ny44MDkgODcuOTI3YzIuNTYxIDAgNC42MzQgMi4wOTcgNC42MzQgNC42OTIgMCAyLjYwMi0yLjA3NCA0LjcxOS00LjYzNCA0LjcxOS0yLjU1IDAtNC42MzMtMi4xMTctNC42MzMtNC43MTkgMC0yLjU5NSAyLjA4My00LjY5MiA0LjYzMy00LjY5MnoiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAgMTAuMjYpIi8+PHJhZGlhbEdyYWRpZW50IGlkPSJweXRob24tb3JpZ2luYWwtYyIgY3g9IjE4MjUuNjc4IiBjeT0iNDQ0LjQ1IiByPSIyNi43NDMiIGdyYWRpZW50VHJhbnNmb3JtPSJtYXRyaXgoMCAtLjI0IC0xLjA1NSAwIDUzMi45NzkgNTU3LjU3NikiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNCOEI4QjgiIHN0b3Atb3BhY2l0eT0iLjQ5OCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzdGN0Y3RiIgc3RvcC1vcGFjaXR5PSIwIi8+PC9yYWRpYWxHcmFkaWVudD48cGF0aCBvcGFjaXR5PSIuNDQ0IiBmaWxsPSJ1cmwoI3B5dGhvbi1vcmlnaW5hbC1jKSIgZD0iTTk3LjMwOSAxMTkuNTk3YzAgMy41NDMtMTQuODE2IDYuNDE2LTMzLjA5MSA2LjQxNi0xOC4yNzYgMC0zMy4wOTItMi44NzMtMzMuMDkyLTYuNDE2IDAtMy41NDQgMTQuODE1LTYuNDE3IDMzLjA5Mi02LjQxNyAxOC4yNzUgMCAzMy4wOTEgMi44NzIgMzMuMDkxIDYuNDE3eiIvPjwvc3ZnPgo=">utils.py</div><div class="mobrow subrow"><svg class="ico csv" aria-hidden="true"><use href="#csv"/></svg>data.csv</div><div class="mobrow subrow"><svg class="ico braces" aria-hidden="true"><use href="#braces"/></svg>config.json</div><div class="mobrow subrow"><svg class="ico md" aria-hidden="true"><use href="#md"/></svg>README.md</div><div class="mobrow"><svg class="ico " aria-hidden="true"><use href="#folderfill"/></svg><svg class="ico cr" aria-hidden="true"><use href="#next"/></svg><span class="zh">数据分析</span><span class="en">Data Lab</span><small>3</small></div><div class="mobrow"><svg class="ico " aria-hidden="true"><use href="#folderfill"/></svg><svg class="ico cr" aria-hidden="true"><use href="#next"/></svg><span class="zh">自动化脚本</span><span class="en">Automation</span><small>8</small></div></div></div>
+<div class="toolbar"><div class="bubble"><svg class="ico " aria-hidden="true"><use href="#sidebar"/></svg></div><div class="bubble search"><svg class="ico " aria-hidden="true"><use href="#search"/></svg><span class="zh">搜索</span><span class="en">Search</span></div><div class="bubble"><svg class="ico " aria-hidden="true"><use href="#plus"/></svg></div></div><div class="homeLine"></div>
+</div></div></div></div></figure>
+</section>
+<section id="features" class="shell block">
+<p class="kicker"><span class="zh">功能</span><span class="en">Features</span></p>
+<h2 class="h2"><span class="zh">熟悉的开发环境，随身可用。</span><span class="en">Your development environment, on the go.</span></h2>
+<div class="capabilities"><article><svg class="ico " aria-hidden="true"><use href="#folder"/></svg><h3><span class="zh">远程文件</span><span class="en">Remote files</span></h3><p><span class="zh">浏览和搜索共享文件夹，把编辑后的代码直接存回电脑。</span><span class="en">Browse and search shared folders. Save your edits right back to your computer.</span></p></article><article><svg class="ico " aria-hidden="true"><use href="#play"/></svg><h3><span class="zh">运行代码</span><span class="en">Run code</span></h3><p><span class="zh">用电脑上已有的 Python 解释器运行脚本，在手机上查看输出。</span><span class="en">Use the Python interpreter on your computer and read the output on your phone.</span></p></article><article><svg class="ico " aria-hidden="true"><use href="#terminal"/></svg><h3><span class="zh">交互终端</span><span class="en">Interactive terminal</span></h3><p><span class="zh">从项目目录打开电脑上的终端，输入命令，查看实时输出。</span><span class="en">Open a terminal in your project folder, enter commands and see live output.</span></p></article><article><svg class="ico " aria-hidden="true"><use href="#git"/></svg><h3><span class="zh">Git 版本管理</span><span class="en">Git history</span></h3><p><span class="zh">查看文件差异和提交历史，确认改动后提交到电脑上的仓库。</span><span class="en">Review changes and history, then commit to the repository on your computer.</span></p></article><article><svg class="ico " aria-hidden="true"><use href="#cube"/></svg><h3><span class="zh">Python 库</span><span class="en">Python packages</span></h3><p><span class="zh">查看已安装的库，在选定的 Python 环境中管理项目依赖。</span><span class="en">See installed packages and manage dependencies in your selected Python environment.</span></p></article><article><svg class="ico " aria-hidden="true"><use href="#transfer"/></svg><h3><span class="zh">文件传输</span><span class="en">File transfers</span></h3><p><span class="zh">把手机上的资料传到项目里，或将电脑上的文件保存到本机。</span><span class="en">Add files from your phone to a project or save a local copy from your computer.</span></p></article></div>
+</section>
+<section class="guide block" id="guide" tabindex="-1"><div class="shell">
+<div class="sectionHead"><div><p class="kicker"><span class="zh">连接指南</span><span class="en">Setup guide</span></p><h2 class="h2"><span class="zh">三步连接你的电脑。</span><span class="en">Connect in three steps.</span></h2></div>
+<div class="osline" role="group" data-label="电脑系统|Computer platform"><button class="platform" data-platform="mac"><svg class="ico " aria-hidden="true"><use href="#mac"/></svg>macOS</button><button class="platform" data-platform="win"><svg class="ico " aria-hidden="true"><use href="#win"/></svg>Windows</button><button class="platform" data-platform="linux"><svg class="ico " aria-hidden="true"><use href="#linux"/></svg>Linux</button></div></div>
+<div class="walk">
+<div><ol class="steps"><li><button data-step="0" aria-controls="desc0"><span>1</span><span class="stepTitle"></span><svg class="ico " aria-hidden="true"><use href="#next"/></svg></button><p id="desc0" hidden></p></li><li><button data-step="1" aria-controls="desc1"><span>2</span><span class="stepTitle"></span><svg class="ico " aria-hidden="true"><use href="#next"/></svg></button><p id="desc1" hidden></p></li><li><button data-step="2" aria-controls="desc2"><span>3</span><span class="stepTitle"></span><svg class="ico " aria-hidden="true"><use href="#next"/></svg></button><p id="desc2" hidden></p></li></ol>
+<div class="note"><svg class="ico " aria-hidden="true"><use href="#info"/></svg><span class="zh">连接电脑需 PythonIDE 2.0.0 及 Pro 会员。</span><span class="en">Requires PythonIDE 2.0.0 and Pro.</span><button class="textbutton" data-dl><span class="zh">查看系统要求</span><span class="en">System requirements</span><svg class="ico " aria-hidden="true"><use href="#arrow"/></svg></button></div></div>
+<div class="stage">
+<div class="stageview"><svg class="landscape" viewBox="0 0 1280 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#silk"/></svg><div id="sample" style="display:contents"></div></div>
+<div class="stagefoot"><span id="stepName" aria-live="polite"></span><div class="bar">
+<button class="round" data-jump="-1" data-label="上一步|Previous step"><svg class="ico " aria-hidden="true"><use href="#prev"/></svg></button><button class="round" data-jump="1" data-label="下一步|Next step"><svg class="ico " aria-hidden="true"><use href="#next"/></svg></button></div></div>
+</div></div></div></section>
+<section class="shell faqBlock block" id="faq">
+<div><h2 class="h2"><span class="zh">常见问题</span><span class="en">FAQ</span></h2><a href="https://pythonide.xin/support/" class="textbutton"><span class="zh">前往帮助中心</span><span class="en">Visit support</span><svg class="ico " aria-hidden="true"><use href="#external"/></svg></a></div>
+<div class="faqs"><details><summary><span class="zh">连接电脑需要 Pro 吗？</span><span class="en">Do I need Pro to connect?</span><svg class="ico " aria-hidden="true"><use href="#plus"/></svg></summary><p><span class="zh">电脑端将免费提供，目前尚未开放下载。使用 iPhone 或 iPad 配对、访问电脑，需要 PythonIDE 2.0.0 或更高版本和有效的 Pro 会员资格。</span><span class="en">Connect will be free. Downloads are not available yet. Pairing and accessing a computer on iPhone or iPad requires PythonIDE 2.0.0 or later and an active Pro membership.</span></p></details><details><summary><span class="zh">我的电脑可以安装吗？</span><span class="en">Which computers are supported?</span><svg class="ico " aria-hidden="true"><use href="#plus"/></svg></summary><p><span class="zh">Mac 版适用于搭载 Apple 芯片的 Mac，要求 macOS 14.5 或更新版本。Windows 版适用于 x64，需安装 .NET 8 桌面运行时。Linux 版提供 x64 和 ARM64 两种命令行程序，要求 glibc 2.28 或更新版本。</span><span class="en">The Mac app requires Apple silicon and macOS 14.5 or later. Windows x64 requires the .NET 8 Desktop Runtime. The Linux command-line tool supports x64 or ARM64 with glibc 2.28 or later.</span></p></details><details><summary><span class="zh">需要在同一个 Wi-Fi 下吗？</span><span class="en">Do both devices need the same Wi-Fi?</span><svg class="ico " aria-hidden="true"><use href="#plus"/></svg></summary><p><span class="zh">可以在不同的网络下连接。请保持电脑唤醒、网络可用，并让 Connect 继续运行。手机会尝试直连电脑，必要时会通过中继连接。</span><span class="en">You can connect across different networks. Keep your computer awake, online and running Connect. PythonIDE tries a direct connection and can use a relay if needed.</span></p></details><details><summary><span class="zh">二维码过期了怎么办？</span><span class="en">What if the QR code expires?</span><svg class="ico " aria-hidden="true"><use href="#plus"/></svg></summary><p><span class="zh">在电脑上重新生成配对码，再用 PythonIDE 中的「扫码连接电脑」扫描。请核对两端的六位数字。如果数字不一致，请拒绝本次请求。</span><span class="en">Generate a new code on the computer and scan it from PythonIDE. Check the six digits on both devices. If they differ, reject the request.</span></p></details><details><summary><span class="zh">手机能访问电脑上的哪些内容？</span><span class="en">What can my phone access?</span><svg class="ico " aria-hidden="true"><use href="#plus"/></svg></summary><p><span class="zh">文件浏览和编辑以你为这台设备授权的目录和读写权限为准。运行 Python 和使用终端默认关闭。开启后，程序可以使用当前电脑账户的权限访问共享目录以外的内容。仅向可信设备开放这些权限。</span><span class="en">File browsing and editing follow the folders and access levels you grant. Python execution and terminal access are off by default. If enabled, processes can access content outside shared folders using your computer account’s permissions. Enable these only for trusted devices.</span></p></details><details><summary><span class="zh">如何停止共享或撤销设备授权？</span><span class="en">How do I stop sharing or revoke access?</span><svg class="ico " aria-hidden="true"><use href="#plus"/></svg></summary><p><span class="zh">临时停用可在电脑端点「暂停共享」。要取消对某台设备的授权，请在电脑端打开设备详情，选择「解除配对」。仅从手机移除记录不会撤销电脑上的授权。</span><span class="en">Use Pause Sharing on your computer to stop temporarily. To revoke access, open the device details in Connect and unpair it. Removing a record on your phone alone leaves the computer’s grant in place.</span></p></details><details id="release-notes">
+<summary><span class="zh">版本记录</span><span class="en">Version history</span><svg class="ico" aria-hidden="true"><use href="#plus"/></svg></summary>
+<p><b>PythonIDE Connect 0.1.0</b>　<span class="zh">预览版</span><span class="en">Preview</span><br><span class="zh">配合 PythonIDE 2.0.0 使用。首版支持按设备授权项目、远程编辑、文件传输、运行脚本和交互终端。正式安装包尚未开放下载。</span><span class="en">Designed for PythonIDE 2.0.0. The first version supports per-device folder access, remote editing, file transfers, script execution and a terminal. Public downloads are not yet available.</span></p>
+</details></div></section>
+</main>
+<footer><div class="shell bar"><a class="logofooter" href="https://pythonide.xin/"><img src="/assets/brand-mark.svg?v=e15a28ac8e15" alt="">PythonIDE</a><small>© 2026 PythonIDE</small><div class="bottomLinks"><a href="https://apps.apple.com/app/id6753987304"><span class="zh">获取手机端</span><span class="en">Get the iOS app</span> <svg class="ico " aria-hidden="true"><use href="#external"/></svg></a><a href="https://pythonide.xin/privacy/"><span class="zh">隐私政策</span><span class="en">Privacy</span></a><a href="https://pythonide.xin/terms/"><span class="zh">使用条款</span><span class="en">Terms</span></a><a href="https://pythonide.xin/contact/"><span class="zh">联系我们</span><span class="en">Contact</span></a></div></div></footer>
+<dialog id="downloads" aria-labelledby="dlTitle"><button class="close round" data-dismiss data-label="关闭|Close"><svg class="ico " aria-hidden="true"><use href="#close"/></svg></button>
+<h2 id="dlTitle"><span class="zh">电脑端版本</span><span class="en">Desktop apps</span></h2><div class="osline" role="group" data-label="电脑系统|Computer platform"><button class="platform" data-platform="mac"><svg class="ico " aria-hidden="true"><use href="#mac"/></svg>macOS</button><button class="platform" data-platform="win"><svg class="ico " aria-hidden="true"><use href="#win"/></svg>Windows</button><button class="platform" data-platform="linux"><svg class="ico " aria-hidden="true"><use href="#linux"/></svg>Linux</button></div>
+<div class="downloadItem"><div class="osLogo" id="osLogo"></div><div><h3 id="osLabel"></h3><p id="osInfo"></p></div></div>
+<div class="arch" hidden><button data-arch="x64">x64</button><button data-arch="ARM64">ARM64</button></div>
+<p class="desc" id="install"></p>
+<a class="textbutton" id="net" hidden href="https://dotnet.microsoft.com/download/dotnet/8.0" target="_blank" rel="noopener"><span class="zh">获取 .NET 8 桌面运行时</span><span class="en">Get .NET 8 Desktop Runtime</span><svg class="ico " aria-hidden="true"><use href="#external"/></svg></a>
+<div class="releaseState" aria-live="polite"><strong><span class="zh">0.1.0 预览版</span><span class="en">0.1.0 preview</span></strong><span id="pending"></span></div>
+<button class="pill" id="start"><span class="zh">查看连接指南</span><span class="en">View setup guide</span><svg class="ico " aria-hidden="true"><use href="#arrow"/></svg></button>
+</dialog>
+<dialog id="zoom" aria-label="PythonIDE Connect"><button class="close round" data-dismiss data-label="关闭|Close"><svg class="ico " aria-hidden="true"><use href="#close"/></svg></button>
+<img id="magnified" class="zoomImage" alt=""><div class="bar"><button class="round" data-jump="-1" data-label="上一步|Previous step"><svg class="ico " aria-hidden="true"><use href="#prev"/></svg></button><span id="zoomLabel" aria-live="polite"></span><button class="round" data-jump="1" data-label="下一步|Next step"><svg class="ico " aria-hidden="true"><use href="#next"/></svg></button></div>
+</dialog>
+<div id="toast" role="status" hidden></div>
+<script src="/connect/connect.js?v=c8aa9800b219"></script>
+</body></html>
