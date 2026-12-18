@@ -834,6 +834,106 @@
             "ru": {
               "title": "Быстрее в редакторе",
               "detail": "Файлы и Notebook открываются быстрее, а в тесте на файле объёмом 18 МБ с одной строкой переход с полосой прокрутки ускорился более чем в 10 раз."
+            },
+            "vi": {
+              "title": "Chỉnh sửa nhanh hơn",
+              "detail": "Tệp mở nhanh hơn, YAML được tô màu đầy đủ hơn, Notebook giữ lại biến thường khi quyền thay đổi và thao tác kéo thanh cuộn nhanh hơn 10 lần trong thử nghiệm với tệp 18 MB một dòng."
+            },
+            "id": {
+              "title": "Penyuntingan lebih cepat",
+              "detail": "File lebih cepat dibuka, sorotan YAML lebih lengkap, variabel di Notebook tetap ada saat akses berubah, dan lompatan bilah gulir lebih dari 10 kali lebih cepat dalam uji file satu baris 18 MB."
+            },
+            "it": {
+              "title": "Modifica più veloce",
+              "detail": "I file si aprono più in fretta, migliora la sintassi YAML, i notebook mantengono le variabili e, nel test su un file di 18 MB con una sola riga, lo scorrimento è oltre 10 volte più veloce."
+            },
+            "th": {
+              "title": "แก้ไขโค้ดได้เร็วขึ้น",
+              "detail": "เปิดไฟล์เร็วขึ้น ไฮไลต์ YAML ได้ครบขึ้น Notebook เก็บตัวแปรทั่วไปไว้เมื่อสิทธิ์เปลี่ยน และการทดสอบลากแถบเลื่อนในไฟล์บรรทัดเดียวขนาด 18 MB เร็วขึ้นกว่า 10 เท่า"
+            },
+            "pl": {
+              "title": "Szybsza edycja",
+              "detail": "Pliki otwierają się szybciej, poprawiono kolorowanie YAML, notatniki zachowują zmienne, a w teście pliku 18 MB z jednym wierszem skok suwakiem był ponad 10 razy szybszy."
+            },
+            "tr": {
+              "title": "Daha hızlı düzenleme",
+              "detail": "Dosyalar daha hızlı açılıyor, YAML vurgulaması düzeldi, not defterleri değişkenleri koruyor ve tek satırlık 18 MB dosya testinde kaydırma çubuğuyla atlama 10 kattan fazla hızlandı."
+            },
+            "uk": {
+              "title": "Швидше редагування",
+              "detail": "Файли відкриваються швидше, підсвічування YAML покращено, блокноти зберігають змінні, а в тесті з однорядковим файлом на 18 МБ перехід повзунком прискорився більш ніж у 10 разів."
+            },
+            "nl": {
+              "title": "Sneller bewerken",
+              "detail": "Bestanden openen sneller, YAML-markering is verbeterd, notebooks behouden variabelen en in een test met één regel van 18 MB ging springen met de schuifbalk ruim 10 keer zo snel."
+            },
+            "sv": {
+              "title": "Snabbare redigering",
+              "detail": "Filer öppnas snabbare, YAML-markeringen har förbättrats, anteckningsböcker behåller variabler och i ett test med en enradsfil på 18 MB gick hopp med rullningslisten över 10 gånger snabbare."
+            },
+            "ms": {
+              "title": "Pengeditan lebih pantas",
+              "detail": "Fail dibuka lebih pantas, penyerlahan YAML ditambah baik, pemboleh ubah buku nota dikekalkan dan lompatan bar skrol lebih 10 kali lebih pantas dalam ujian fail sebaris 18 MB."
+            },
+            "hi": {
+              "title": "तेज़ एडिटिंग",
+              "detail": "फ़ाइलें तेज़ी से खुलती हैं, YAML हाइलाइटिंग सुधरी है, Notebook के वेरिएबल बने रहते हैं और 18 MB की एक लाइन वाली फ़ाइल के टेस्ट में स्क्रॉल बार से किसी जगह पर पहुँचना 10 गुना से भी तेज़ था।"
+            },
+            "kk": {
+              "title": "Өңдеу жылдамдады",
+              "detail": "Файлдар жылдам ашылады, YAML түстері жақсарды, дәптер айнымалыларды сақтайды, ал бір жолдық 18 МБ файлмен сынақта айналдыру жолағы арқылы өту 10 еседен астам жылдамдады."
+            },
+            "fil": {
+              "title": "Mas mabilis na pag-edit",
+              "detail": "Mas mabilis magbukas ng file, mas malinaw ang YAML, napapanatili ang mga variable sa notebook, at mahigit 10 beses na mas mabilis ang scrollbar sa test ng 18 MB na file na iisang linya."
+            },
+            "az": {
+              "title": "Daha sürətli redaktə",
+              "detail": "Fayllar daha tez açılır, YAML vurğulaması yaxşılaşıb, qeyd dəftərində dəyişənlər saxlanır və birsətirli 18 MB faylla sınaqda sürüşdürmə zolağı ilə keçid 10 dəfədən çox sürətlənib."
+            },
+            "uz": {
+              "title": "Tezroq tahrirlash",
+              "detail": "Fayllar tezroq ochiladi, YAML ranglari yaxshilandi, daftar oʻzgaruvchilarni saqlaydi va bir qatorli 18 MB fayl sinovida surish paneli orqali oʻtish 10 baravardan koʻproq tezlashdi."
+            },
+            "ky": {
+              "title": "Ылдамыраак түзөтүү",
+              "detail": "Файлдар бат ачылат, YAML жакшыраак түстөлөт, блокнот өзгөрмөлөрдү сактайт, ал эми бир саптуу 18 МБ файлдагы сыноодо жылдыргыч менен өтүү 10 эседен ашык тездеди."
+            },
+            "cs": {
+              "title": "Rychlejší úpravy",
+              "detail": "Soubory se otevírají rychleji, zvýraznění YAML je přesnější, notebooky zachovají proměnné a při testu s jednořádkovým souborem o velikosti 18 MB byl přesun posuvníkem přes 10× rychlejší."
+            },
+            "ro": {
+              "title": "Editare mai rapidă",
+              "detail": "Fișierele se deschid mai repede, evidențierea YAML e mai precisă, notebookurile păstrează variabilele, iar în testul cu un fișier de 18 MB pe un rând derularea a fost de peste 10 ori mai rapidă."
+            },
+            "sk": {
+              "title": "Rýchlejšie úpravy",
+              "detail": "Súbory sa otvárajú rýchlejšie, zvýrazňovanie YAML je presnejšie, notebooky zachovajú premenné a v teste s jednoriadkovým súborom s veľkosťou 18 MB bol presun posúvačom vyše 10× rýchlejší."
+            },
+            "km": {
+              "title": "កែសម្រួលលឿនជាងមុន",
+              "detail": "ឯកសារបើកលឿនជាងមុន ការរំលេច YAML កាន់តែច្បាស់ Notebook រក្សាអថេរ ហើយពេលសាកល្បងលើឯកសារមួយបន្ទាត់ទំហំ 18 MB ការអូសរបាររមូរលឿនជាងមុនលើស 10 ដង។"
+            },
+            "hy": {
+              "title": "Ավելի արագ խմբագրում",
+              "detail": "Ֆայլերն ավելի արագ են բացվում, YAML-ի գունավորումը բարելավվել է, Notebook-ը պահպանում է փոփոխականները, իսկ 18 ՄԲ միատող ֆայլի փորձարկման ժամանակ ոլորումը ավելի քան 10 անգամ արագացել է։"
+            },
+            "el": {
+              "title": "Ταχύτερη επεξεργασία",
+              "detail": "Τα αρχεία ανοίγουν ταχύτερα, βελτιώθηκε η επισήμανση YAML, τα notebook διατηρούν τις μεταβλητές και η κύλιση ήταν πάνω από 10 φορές ταχύτερη σε δοκιμή με αρχείο μίας γραμμής 18 MB."
+            },
+            "hu": {
+              "title": "Gyorsabb szerkesztés",
+              "detail": "Gyorsabb a fájlmegnyitás, pontosabb a YAML-kiemelés, a jegyzetfüzet megőrzi a változókat, és a tesztben egy 18 MB-os egysoros fájlban több mint tízszer gyorsabb lett az ugrás a görgetősávval."
+            },
+            "fi": {
+              "title": "Nopeampi muokkaus",
+              "detail": "Tiedostot avautuvat nopeammin, YAML-korostus tarkentui, muistikirjan muuttujat säilyvät ja vierityspalkilla siirtyminen nopeutui yli kymmenkertaiseksi 18 Mt:n yksirivisen tiedoston testissä."
+            },
+            "da": {
+              "title": "Hurtigere åbning og rulning",
+              "detail": "Filer åbner hurtigere, YAML-fremhævningen er bedre, notesbøger bevarer variabler, og i en test med en enkeltlinjefil på 18 MB gik det over 10 gange hurtigere at hoppe med rullepanelet."
             }
           },
           "websiteDetails": {
@@ -846,7 +946,32 @@
             "zh-Hant": "在 iPhone 模擬器的編輯器測試中，拖曳捲軸跳到約 18.2 MB 單行檔案的中段，耗時從約 3.31 秒降至 0.25 秒。HTML 開啟更快，分享、文件和設定移到了編輯器檔名下方。",
             "ja": "iPhoneシミュレータのエディタで約18.2 MBの1行ファイルをテストしたところ、スクロールバーで中央へ移動する時間が約3.31秒から0.25秒になりました。HTMLもすばやく開き、共有、ドキュメント、設定はファイル名の下に並びます。",
             "ko": "iPhone 시뮬레이터의 편집기에서 약 18.2MB의 한 줄짜리 파일을 테스트했을 때 스크롤 막대로 중간까지 이동하는 시간이 약 3.31초에서 0.25초로 줄었습니다. HTML이 더 빨리 열리고 공유, 문서, 설정을 파일 이름 아래에서 찾을 수 있습니다.",
-            "ru": "В редакторе на симуляторе iPhone переход к середине файла объёмом 18,2 МБ с одной строкой занял 0,25 секунды вместо 3,31. HTML открывается быстрее, а команды «Поделиться», «Документы» и «Настройки» находятся под именем файла."
+            "ru": "В редакторе на симуляторе iPhone переход к середине файла объёмом 18,2 МБ с одной строкой занял 0,25 секунды вместо 3,31. HTML открывается быстрее, а команды «Поделиться», «Документы» и «Настройки» находятся под именем файла.",
+            "vi": "Trong thử nghiệm trình soạn thảo trên trình mô phỏng iPhone, kéo thanh cuộn đến giữa tệp 18,2 MB chỉ có một dòng mất 0,25 giây, giảm từ 3,31 giây. Tệp HTML mở nhanh hơn. Các mục Chia sẻ, Tài liệu và Cài đặt nằm dưới tên tệp. YAML tô màu tên khóa, giá trị Boolean, chuỗi trong danh sách và ánh xạ nội dòng, cũng như chuỗi nhiều dòng. Khi quyền truy cập thay đổi, Notebook không còn xóa nhầm các biến thông thường.",
+            "id": "Dalam pengujian editor di simulator iPhone, menyeret bilah gulir ke tengah file satu baris berukuran 18,2 MB kini memerlukan 0,25 detik, sebelumnya 3,31 detik. File HTML terbuka lebih cepat. Bagikan, Dokumentasi, dan Pengaturan berada di bawah nama file. YAML menyorot kunci, nilai boolean, string dalam daftar dan pemetaan sebaris, serta teks multibaris. Perubahan hak akses tidak lagi menghapus variabel biasa di Notebook.",
+            "it": "Nel test dell’editor sul simulatore di iPhone, spostarsi a metà di un file di una sola riga da 18,2 MB con la barra di scorrimento ha richiesto 0,25 secondi anziché 3,31. I file HTML si aprono più velocemente. Condivisione, documentazione e impostazioni si trovano sotto il nome del file. In YAML sono evidenziati chiavi, valori booleani, stringhe nelle liste e nelle mappe in linea e testo su più righe. Le modifiche ai permessi di accesso non cancellano più le normali variabili dei notebook.",
+            "th": "ในการทดสอบตัวแก้ไขบนโปรแกรมจำลอง iPhone การลากแถบเลื่อนไปกลางไฟล์บรรทัดเดียวขนาด 18.2 MB ใช้เวลา 0.25 วินาที จากเดิม 3.31 วินาที ไฟล์ HTML เปิดเร็วขึ้น ปุ่มแชร์ เอกสาร และการตั้งค่าอยู่ใต้ชื่อไฟล์ ส่วน YAML ไฮไลต์คีย์ ค่าบูลีน สตริงในรายการและแมปแบบอินไลน์ รวมถึงข้อความหลายบรรทัด เมื่อสิทธิ์เข้าถึงเปลี่ยนไป ตัวแปรทั่วไปใน Notebook จะไม่ถูกลบอีกต่อไป",
+            "pl": "W teście edytora w symulatorze iPhone’a przejście paskiem przewijania do połowy pliku o rozmiarze 18,2 MB z jednym wierszem zajęło 0,25 s zamiast 3,31 s. Pliki HTML otwierają się szybciej. Udostępnianie, dokumentacja i ustawienia są pod nazwą pliku. W YAML wyróżniane są klucze, wartości logiczne, ciągi znaków w listach i mapowaniach w jednym wierszu oraz tekst wielowierszowy. Po zmianie uprawnień zwykłe zmienne w notatniku nie są już usuwane.",
+            "tr": "iPhone simülatöründeki düzenleyici testinde tek satırlık 18,2 MB dosyanın ortasına kaydırma çubuğuyla gitme süresi 3,31 saniyeden 0,25 saniyeye indi. HTML dosyaları daha hızlı açılır. Paylaş, Belgeler ve Ayarlar dosya adının altındadır. YAML anahtarları, mantıksal değerler, satır içi liste ve eşlemelerdeki metinler ve çok satırlı metinler vurgulanır. Erişim izinleri değiştiğinde not defterindeki normal değişkenler artık silinmiyor.",
+            "uk": "Під час тестування редактора в симуляторі iPhone перехід смугою прокручування до середини однорядкового файла на 18,2 МБ зайняв 0,25 с замість 3,31 с. HTML відкривається швидше. Поширення, документація й параметри доступні під назвою файла. У YAML підсвічуються ключі, логічні значення, рядки в однорядкових списках і словниках та багаторядковий текст. Зміна прав доступу більше не видаляє звичайні змінні в блокноті.",
+            "nl": "In een test met de iPhone-simulator duurde het verslepen van de schuifbalk naar het midden van een bestand van 18,2 MB met één regel nog maar 0,25 seconde in plaats van 3,31 seconden. HTML opent sneller. Delen, documentatie en instellingen staan onder de bestandsnaam. In YAML krijgen sleutels, booleaanse waarden, tekenreeksen in lijsten en toewijzingen op één regel en meerregelige tekst syntaxiskleuren. Bij gewijzigde toegangsrechten blijven gewone variabelen in notebooks behouden.",
+            "sv": "I ett redigerartest i iPhone-simulatorn tog det 0,25 sekunder i stället för 3,31 att dra rullningslisten till mitten av en enradig fil på 18,2 MB. HTML öppnas snabbare och delning, dokumentation och inställningar ligger under filnamnet. I YAML färgmarkeras nycklar, booleska värden, strängar i listor och mappningar på samma rad samt text över flera rader. Vanliga variabler i anteckningsböcker raderas inte längre när åtkomsten ändras.",
+            "ms": "Dalam ujian editor pada simulator iPhone, masa yang diambil untuk menyeret bar skrol ke tengah fail sebaris 18.2 MB berkurang daripada 3.31 saat kepada 0.25 saat. Fail HTML dibuka lebih cepat. Pilihan perkongsian, dokumentasi dan tetapan terdapat di bawah nama fail. YAML kini menyerlahkan kunci, nilai Boolean, rentetan dalam senarai dan pemetaan sebaris serta teks berbilang baris. Perubahan kebenaran akses tidak lagi memadamkan pemboleh ubah biasa dalam buku nota.",
+            "hi": "iPhone सिम्युलेटर पर परीक्षण में 18.2 MB की एक लाइन वाली फ़ाइल के बीच तक स्क्रोल बार खींचने में 3.31 सेकंड की जगह 0.25 सेकंड लगे। HTML जल्दी खुलता है और शेयर, दस्तावेज़ और सेटिंग्स के बटन फ़ाइल के नाम के नीचे हैं। YAML में कुंजियाँ, बूलियन, इनलाइन लिस्ट और मैपिंग की स्ट्रिंग और कई लाइनों वाला टेक्स्ट हाइलाइट होता है। ऐक्सेस बदलने पर अब Notebook के सामान्य वेरिएबल नहीं हटते।",
+            "kk": "iPhone симуляторындағы сынақта бір жолдан тұратын 18,2 МБ файлдың ортасына жылжыту жолағымен өту уақыты 3,31 секундтан 0,25 секундқа қысқарды. HTML жылдам ашылады. Бөлісу, құжаттама және баптаулар файл атауының астында. YAML кілттері, логикалық мәндер, жол ішіндегі тізімдер мен сәйкестіктердегі мәтін және көпжолды мәтін түспен ерекшеленеді. Қол жеткізу құқығы өзгергенде дәптердегі кәдімгі айнымалылар енді өшпейді.",
+            "fil": "Sa pagsubok sa iPhone simulator, bumaba mula 3.31 segundo sa 0.25 segundo ang oras ng pag-drag sa scrollbar papunta sa gitna ng 18.2 MB na file na iisa ang linya. Mas mabilis bumukas ang HTML. Nasa ilalim na ng pangalan ng file ang pagbabahagi, dokumentasyon at mga setting. Naka-highlight sa YAML ang mga key, boolean, string sa mga inline na listahan at mapping, pati ang text na maraming linya. Hindi na nabubura ang mga karaniwang variable ng notebook kapag nagbago ang access.",
+            "az": "iPhone simulyatorunda sınaq zamanı sürüşdürmə zolağı ilə birsətirli 18,2 MB faylın ortasına keçid vaxtı 3,31 saniyədən 0,25 saniyəyə düşdü. HTML daha tez açılır, paylaşma, sənədlər və ayarlar fayl adının altındadır. YAML açarları, məntiqi dəyərlər, sətirdaxili siyahı və uyğunluqlardakı mətnlər, eləcə də çoxsətirli mətn vurğulanır. Giriş icazəsi dəyişəndə qeyd dəftərindəki adi dəyişənlər artıq silinmir.",
+            "uz": "iPhone simulyatoridagi sinovda aylantirish paneli yordamida bir satrli 18,2 MB fayl oʻrtasiga oʻtish vaqti 3,31 soniyadan 0,25 soniyaga tushdi. HTML tezroq ochiladi, ulashish, hujjatlar va sozlamalar fayl nomi ostida joylashgan. YAML kalitlari, mantiqiy qiymatlar, satr ichidagi roʻyxat va xaritalardagi matnlar hamda koʻp satrli matn rang bilan ajratiladi. Ruxsatlar oʻzgarganda daftardagi oddiy oʻzgaruvchilar endi oʻchib ketmaydi.",
+            "ky": "Редакторду iPhone симуляторунда сынаганда, сыдыргычты сүйрөп бир саптуу 18,2 МБ файлдын ортосуна өтүүгө кеткен убакыт 3,31 секунддан 0,25 секундга чейин кыскарды. HTML файлдары тезирээк ачылат. «Бөлүшүү», «Документтер» жана «Жөндөөлөр» баскычтары файлдын аталышынын астына жайгаштырылды. YAML кодунда ачкычтар, логикалык маанилер, бир сапка жазылган тизмелердеги жана ачкыч-маани жуптарындагы тексттик саптар, ошондой эле көп саптуу текст түс менен белгиленет. Уруксат өзгөргөндө блокноттогу кадимки өзгөрмөлөр өчпөйт.",
+            "cs": "Při testu editoru v simulátoru iPhonu trvalo přetažení posuvníku doprostřed jednořádkového souboru o velikosti 18,2 MB jen 0,25 s místo původních 3,31 s. Soubory HTML se otevírají rychleji a volby Sdílet, Dokumentace a Nastavení najdete pod názvem souboru. V YAML se zvýrazňují klíče, logické hodnoty, řetězce v seznamech a mapováních zapsaných na jednom řádku i víceřádkový text. Při změně oprávnění se už v notebooku nemažou běžné proměnné.",
+            "ro": "Într-un test al editorului pe un simulator de iPhone, glisarea barei de derulare până la mijlocul unui fișier de 18,2 MB cu un singur rând a durat 0,25 secunde în loc de 3,31 secunde. Fișierele HTML se deschid mai rapid, iar Partajează, Documentație și Configurări apar sub numele fișierului. În YAML, editorul evidențiază cheile, valorile booleene, șirurile de caractere din listele și mapările inline, precum și textul pe mai multe rânduri. Schimbarea drepturilor de acces nu mai șterge variabilele obișnuite din notebook.",
+            "sk": "Pri teste editora v simulátore iPhonu sa čas presunu posúvačom do stredu jednoriadkového súboru s veľkosťou 18,2 MB skrátil z 3,31 sekundy na 0,25 sekundy. Súbory HTML sa otvárajú rýchlejšie a možnosti Zdieľať, Dokumentácia a Nastavenia nájdete pod názvom súboru. V súboroch YAML sa zvýrazňujú kľúče, logické hodnoty, reťazce v zoznamoch a mapovaniach zapísaných na jednom riadku aj viacriadkový text. Pri zmene prístupových práv sa už z notebooku nevymažú bežné premenné.",
+            "km": "ក្នុងការសាកល្បងកម្មវិធីកែកូដលើឧបករណ៍ក្លែងធ្វើ iPhone ការអូសរបាររមូរទៅកណ្ដាលឯកសារមួយបន្ទាត់ទំហំ 18.2 MB ចំណាយពេលត្រឹម 0.25 វិនាទី បើធៀបនឹង 3.31 វិនាទីពីមុន។ ឯកសារ HTML បើកលឿនជាងមុន ហើយមុខងារចែករំលែក ឯកសារណែនាំ និងការកំណត់ស្ថិតនៅក្រោមឈ្មោះឯកសារ។ សម្រាប់ YAML កម្មវិធីរំលេចពណ៌លើកូនសោ តម្លៃប៊ូលីន ខ្សែអក្សរក្នុងបញ្ជី និងបណ្ដុំគូកូនសោ-តម្លៃដែលសរសេរលើបន្ទាត់តែមួយ ព្រមទាំងអត្ថបទច្រើនបន្ទាត់។ ការផ្លាស់ប្ដូរសិទ្ធិចូលប្រើលែងលុបអថេរធម្មតាក្នុង Notebook ដោយចៃដន្យទៀតហើយ។",
+            "hy": "iPhone-ի սիմուլյատորում փորձարկեցինք խմբագրիչը։ Ոլորման գոտու սահիչը քաշելով՝ 18,2 ՄԲ ծավալով միատող ֆայլի միջնամաս հասանք 0,25 վայրկյանում՝ նախկին 3,31 վայրկյանի փոխարեն։ HTML ֆայլերն ավելի արագ են բացվում, իսկ «Կիսվել», «Փաստաթղթեր» և «Կարգավորումներ» կոճակները ֆայլի անվան տակ են։ YAML-ում գունանշվում են բանալիները, բուլյան արժեքները, ներտողային ցուցակների ու բառարանների տողային արժեքները և բազմատող տեքստը։ Հասանելիության իրավունքի փոփոխությունն այլևս չի ջնջում Notebook-ի սովորական փոփոխականները։",
+            "el": "Σε δοκιμή του επεξεργαστή κώδικα σε προσομοιωτή iPhone, η μετάβαση με σύρσιμο της γραμμής κύλισης στη μέση ενός αρχείου 18,2 MB με μία μόνο γραμμή χρειάστηκε 0,25 δευτερόλεπτα αντί για 3,31. Τα αρχεία HTML ανοίγουν ταχύτερα και οι επιλογές «Κοινή χρήση», «Τεκμηρίωση» και «Ρυθμίσεις» εμφανίζονται κάτω από το όνομα του αρχείου. Στα αρχεία YAML επισημαίνονται κλειδιά, λογικές τιμές, συμβολοσειρές σε λίστες και αντιστοιχίσεις εντός γραμμής, καθώς και κείμενο πολλών γραμμών. Οι αλλαγές στα δικαιώματα πρόσβασης δεν διαγράφουν πλέον τις κοινές μεταβλητές του notebook.",
+            "hu": "A szerkesztőt iPhone-szimulátorban teszteltük. A görgetősáv csúszkáját húzva 3,31 másodperc helyett 0,25 másodperc alatt értük el egy 18,2 MB-os, egysoros fájl közepét. A HTML-fájlok gyorsabban nyílnak meg, a Megosztás, a Dokumentáció és a Beállítások pedig a fájlnév alá kerültek. A YAML szintaxiskiemelése már a kulcsokra, a logikai értékekre, a soron belüli listákban és leképezésekben szereplő karakterláncokra, valamint a többsoros szövegekre is kiterjed. A hozzáférés módosítása már nem törli a jegyzetfüzet szokásos változóit.",
+            "fi": "iPhone-simulaattorin editoritestissä vierityspalkin vetäminen yksirivisen 18,2 Mt:n tiedoston puoliväliin kesti 0,25 sekuntia aiemman 3,31 sekunnin sijaan. HTML-tiedostot avautuvat nopeammin, ja Jaa, Ohjeet ja Asetukset löytyvät tiedostonimen alta. YAML-korostus kattaa avaimet, totuusarvot, rivinsisäisten listojen ja sanakirjojen merkkijonot sekä monirivisen tekstin. Käyttöoikeuksien muutos ei enää tyhjennä muistikirjan tavallisia muuttujia.",
+            "da": "I en test af editoren i iPhone-simulatoren tog det 0,25 sekunder mod tidligere 3,31 sekunder at trække rullepanelet til midten af en fil på 18,2 MB med én linje. HTML-filer åbner hurtigere, og Del, Dokumentation og Indstillinger ligger under filnavnet. I YAML fremhæves nøgler, booleske værdier, tekststrenge i inline-lister og -mappings samt tekst over flere linjer. Almindelige variabler i notesbøger bliver ikke længere slettet, når adgangsrettighederne ændres."
           }
         },
         {
@@ -891,6 +1016,106 @@
             "ru": {
               "title": "Публичные ссылки с Instanton",
               "detail": "Установите instanton, чтобы поделиться веб-сервисом из PythonIDE по публичной ссылке, а адрес сервера выберется автоматически."
+            },
+            "vi": {
+              "title": "PyArrow và instanton",
+              "detail": "Pro bổ sung PyArrow cho tệp Parquet và Feather, instanton chọn máy chủ cho liên kết công khai và Vision hiển thị trạng thái từng yêu cầu."
+            },
+            "id": {
+              "title": "PyArrow dan instanton",
+              "detail": "Pro menyertakan PyArrow untuk berkas Parquet dan Feather, instanton memilih server untuk tautan publik, dan Vision menampilkan status setiap permintaan."
+            },
+            "it": {
+              "title": "PyArrow e instanton",
+              "detail": "Pro include PyArrow per i file Parquet e Feather, instanton sceglie il server per i link pubblici e Vision mostra lo stato di ogni richiesta."
+            },
+            "th": {
+              "title": "PyArrow และ instanton",
+              "detail": "Pro เพิ่ม PyArrow สำหรับไฟล์ Parquet และ Feather โดย instanton จะเลือกเซิร์ฟเวอร์สำหรับลิงก์สาธารณะ และ Vision จะแสดงสถานะของแต่ละคำขอ"
+            },
+            "pl": {
+              "title": "PyArrow i instanton",
+              "detail": "W Pro jest teraz PyArrow do plików Parquet i Feather, instanton wybiera serwer dla publicznych linków, a Vision pokazuje stan każdego żądania."
+            },
+            "tr": {
+              "title": "PyArrow ve instanton",
+              "detail": "Pro artık Parquet ve Feather dosyaları için PyArrow içeriyor, instanton herkese açık bağlantılar için sunucu seçiyor ve Vision her isteğin durumunu gösteriyor."
+            },
+            "uk": {
+              "title": "PyArrow та instanton",
+              "detail": "У Pro з’явився PyArrow для файлів Parquet і Feather, instanton вибирає сервер для публічних посилань, а Vision показує стан кожного запиту."
+            },
+            "nl": {
+              "title": "PyArrow en instanton",
+              "detail": "Pro biedt PyArrow voor Parquet- en Feather-bestanden, instanton kiest de server voor openbare links en Vision toont de status van elk verzoek."
+            },
+            "sv": {
+              "title": "PyArrow och instanton",
+              "detail": "Pro har fått PyArrow för Parquet- och Feather-filer, instanton väljer server för offentliga länkar och Vision visar status för varje begäran."
+            },
+            "ms": {
+              "title": "PyArrow dan instanton",
+              "detail": "Pro kini menyertakan PyArrow untuk fail Parquet dan Feather, instanton memilih pelayan untuk pautan awam dan Vision memaparkan status setiap permintaan."
+            },
+            "hi": {
+              "title": "PyArrow और instanton",
+              "detail": "Pro में Parquet और Feather फ़ाइलों के लिए PyArrow जुड़ा है, instanton सार्वजनिक लिंक के लिए सर्वर चुनता है और Vision हर अनुरोध की स्थिति दिखाता है।"
+            },
+            "kk": {
+              "title": "PyArrow және instanton",
+              "detail": "Pro нұсқасына Parquet және Feather файлдарына арналған PyArrow қосылды, instanton ашық сілтемелер үшін серверді таңдайды, ал Vision әр сұраудың күйін көрсетеді."
+            },
+            "fil": {
+              "title": "PyArrow at instanton",
+              "detail": "May PyArrow na sa Pro para sa mga Parquet at Feather file, pumipili ang instanton ng server para sa mga pampublikong link, at ipinapakita ng Vision ang status ng bawat request."
+            },
+            "az": {
+              "title": "PyArrow və instanton",
+              "detail": "Pro versiyasına Parquet və Feather faylları üçün PyArrow əlavə edilib, instanton açıq keçidlər üçün server seçir, Vision isə hər sorğunun statusunu göstərir."
+            },
+            "uz": {
+              "title": "PyArrow va instanton",
+              "detail": "Pro versiyasiga Parquet va Feather fayllari uchun PyArrow qoʻshildi, instanton ochiq havolalar uchun server tanlaydi, Vision esa har bir soʻrov holatini koʻrsatadi."
+            },
+            "ky": {
+              "title": "PyArrow жана instanton",
+              "detail": "Pro версиясына Parquet жана Feather файлдары үчүн PyArrow кошулду, instanton ачык шилтемелер үчүн сервер тандайт, ал эми Vision ар бир сурамдын абалын көрсөтөт."
+            },
+            "cs": {
+              "title": "PyArrow a instanton",
+              "detail": "V Pro je nově PyArrow pro soubory Parquet a Feather, instanton vybírá server pro veřejné odkazy a Vision zobrazuje stav jednotlivých požadavků."
+            },
+            "ro": {
+              "title": "PyArrow și instanton",
+              "detail": "Pro include PyArrow pentru fișiere Parquet și Feather, instanton alege serverul pentru linkurile publice, iar Vision afișează starea fiecărei solicitări."
+            },
+            "sk": {
+              "title": "PyArrow a instanton",
+              "detail": "Vo verzii Pro pribudol PyArrow pre súbory Parquet a Feather, instanton vyberá server pre verejné odkazy a Vision zobrazuje stav každej požiadavky."
+            },
+            "km": {
+              "title": "PyArrow និង instanton",
+              "detail": "Pro មាន PyArrow សម្រាប់ឯកសារ Parquet និង Feather ហើយ instanton ជ្រើសរើសម៉ាស៊ីនមេសម្រាប់តំណសាធារណៈ ខណៈដែល Vision បង្ហាញស្ថានភាពសំណើនីមួយៗ។"
+            },
+            "hy": {
+              "title": "PyArrow և instanton",
+              "detail": "Pro-ում ավելացել է PyArrow-ը Parquet և Feather ֆայլերի համար, instanton-ն ընտրում է հանրային հղումների սերվերը, իսկ Vision-ը ցույց է տալիս յուրաքանչյուր հարցման վիճակը։"
+            },
+            "el": {
+              "title": "PyArrow και instanton",
+              "detail": "Το Pro περιλαμβάνει το PyArrow για αρχεία Parquet και Feather, το instanton επιλέγει διακομιστή για δημόσιους συνδέσμους και το Vision δείχνει την κατάσταση κάθε αιτήματος."
+            },
+            "hu": {
+              "title": "PyArrow és instanton",
+              "detail": "A Pro a PyArrow-val kezeli a Parquet- és Feather-fájlokat, az instanton szervert választ a nyilvános hivatkozásokhoz, a Vision pedig jelzi a kérések állapotát."
+            },
+            "fi": {
+              "title": "PyArrow ja instanton",
+              "detail": "Pro sisältää PyArrow’n Parquet- ja Feather-tiedostoille, instanton valitsee palvelimen julkisille linkeille ja Vision näyttää kunkin pyynnön tilan."
+            },
+            "da": {
+              "title": "PyArrow og instanton",
+              "detail": "Pro indeholder PyArrow til Parquet- og Feather-filer, instanton vælger server til offentlige links, og Vision viser status for hver anmodning."
             }
           },
           "websiteDetails": {
@@ -903,7 +1128,32 @@
             "zh-Hant": "從套件管理或終端機安裝 instanton，執行轉送指令後，就能用公開連結存取你在 App 裡執行的 HTTP 服務。",
             "ja": "ライブラリ管理またはターミナルからinstantonを入れ、転送コマンドで実行中のウェブサービスを共有できます。",
             "ko": "라이브러리 관리자나 터미널에서 instanton을 설치한 뒤 전달 명령으로 실행 중인 웹 서비스를 공유하세요.",
-            "ru": "Установите instanton через менеджер библиотек или терминал и запустите команду перенаправления, чтобы поделиться своим веб-сервисом."
+            "ru": "Установите instanton через менеджер библиотек или терминал и запустите команду перенаправления, чтобы поделиться своим веб-сервисом.",
+            "vi": "Cài instanton từ trình quản lý thư viện hoặc Terminal, rồi dùng lệnh chuyển tiếp để chia sẻ dịch vụ HTTP đang chạy trong PythonIDE. Instanton tự chọn máy chủ, Vision báo trạng thái yêu cầu, đồng thời sửa lỗi nhập Pygame, mất thời gian chờ HTTP mặc định khi chạy lại và ghép video không có âm thanh. Với PyArrow 26.0.1 trong Pro, bạn có thể dùng pandas để đọc và ghi tệp Parquet và Feather trên thiết bị, chọn cột hoặc phân vùng. Sau khi tập lệnh kết thúc, ứng dụng giải phóng các biến không dùng đến sớm hơn. Phần cài đặt chỉ lập chỉ mục tìm kiếm khi cần.",
+            "id": "Instal instanton dari pengelola pustaka atau Terminal, lalu gunakan perintah penerusan untuk membagikan layanan web yang berjalan di PythonIDE. Instanton memilih server otomatis, Vision menampilkan status permintaan, dan masalah impor Pygame, batas waktu HTTP saat dijalankan ulang serta penggabungan video tanpa audio telah diperbaiki. Dengan PyArrow 26.0.1 di Pro, Anda dapat memakai pandas untuk membaca dan menulis berkas Parquet dan Feather lokal serta memilih kolom atau partisi. Variabel yang tidak terpakai lebih cepat dilepas setelah skrip selesai. Indeks pencarian Pengaturan dibuat saat diperlukan.",
+            "it": "Installa instanton dal gestore delle librerie o dal Terminale e usa il comando di inoltro per condividere il servizio web in esecuzione in PythonIDE. Instanton sceglie il server, Vision mostra lo stato delle richieste e sono stati risolti i problemi di importazione di Pygame, dei timeout HTTP alle esecuzioni successive e dei video senza audio. Con PyArrow 26.0.1 in Pro puoi usare pandas per leggere e scrivere file Parquet e Feather locali e selezionare colonne o partizioni. Al termine dello script le variabili inutilizzate vengono liberate prima. Le impostazioni creano l’indice di ricerca quando serve.",
+            "th": "ติดตั้ง instanton จากตัวจัดการไลบรารีหรือเทอร์มินัล แล้วใช้คำสั่งส่งต่อเพื่อแชร์บริการเว็บที่รันอยู่ใน PythonIDE Instanton เลือกเซิร์ฟเวอร์ให้อัตโนมัติ Vision แสดงสถานะคำขอ และแก้ปัญหาการนำเข้า Pygame การหมดเวลา HTTP เมื่อรันซ้ำ และการรวมวิดีโอที่ไม่มีแทร็กเสียง เมื่อใช้ PyArrow 26.0.1 ใน Pro คุณสามารถใช้ pandas อ่านและเขียนไฟล์ Parquet และ Feather ในเครื่อง รวมถึงเลือกคอลัมน์หรือพาร์ทิชันได้ แอปจะคืนหน่วยความจำของตัวแปรที่ไม่ใช้เร็วขึ้นเมื่อสคริปต์ทำงานเสร็จ และสร้างดัชนีค้นหาการตั้งค่าเมื่อจำเป็น",
+            "pl": "Zainstaluj instanton w menedżerze bibliotek lub w terminalu i użyj polecenia przekierowania, aby udostępnić usługę WWW uruchomioną w PythonIDE. Instanton wybiera serwer, Vision podaje stan żądania, a poprawki obejmują import Pygame, domyślny limit czasu HTTP przy kolejnym uruchomieniu oraz łączenie filmów bez ścieżki dźwiękowej. Dzięki PyArrow 26.0.1 w Pro możesz używać pandas do odczytu i zapisu lokalnych plików Parquet i Feather oraz wybierać kolumny lub partycje. Po zakończeniu skryptu aplikacja szybciej zwalnia nieużywane zmienne. Indeks wyszukiwania w ustawieniach powstaje w razie potrzeby.",
+            "tr": "Kütüphane yöneticisinden veya Terminal’den instanton’u yükleyin. Yönlendirme komutuyla PythonIDE’de çalıştırdığınız web hizmetini paylaşın. Instanton sunucuyu seçiyor, Vision istek durumunu gösteriyor, Pygame içe aktarma, yeniden çalıştırmada HTTP zaman aşımı ve sessiz videoları birleştirme sorunları giderildi. Pro sürümündeki PyArrow 26.0.1 ile pandas kullanarak yerel Parquet ve Feather dosyalarını okuyup yazabilir, sütun veya bölüm seçebilirsiniz. Betik bittiğinde kullanılmayan değişkenler daha erken serbest bırakılır. Ayarlarda arama dizini gerektiğinde oluşturulur.",
+            "uk": "Установіть instanton через менеджер бібліотек або Термінал і скористайтеся командою переспрямування для спільного доступу до вебсервісу в PythonIDE. Instanton добирає сервер, Vision показує стан запиту, а виправлення стосуються імпорту Pygame, тайм-ауту HTTP під час повторного запуску й об’єднання відео без звуку. З PyArrow 26.0.1 у Pro ви можете читати й записувати локальні файли Parquet і Feather за допомогою pandas та вибирати стовпці або розділи. Після завершення скрипту невикористані змінні звільняються раніше. Індекс пошуку в параметрах створюється за потреби.",
+            "nl": "Installeer instanton via het bibliotheekbeheer of de terminal en gebruik de doorstuuropdracht om een webdienst die in PythonIDE draait te delen. Instanton kiest de server, Vision toont de aanvraagstatus en problemen met Pygame-imports, de standaard HTTP-time-out bij herhaald uitvoeren en het samenvoegen van stille video’s zijn opgelost. Met PyArrow 26.0.1 in Pro kun je via pandas lokale Parquet- en Feather-bestanden lezen en schrijven en kolommen of partities selecteren. Na afloop van een script worden ongebruikte variabelen eerder vrijgegeven. De zoekindex voor instellingen wordt aangemaakt zodra dat nodig is.",
+            "sv": "Installera instanton i bibliotekshanteraren eller Terminal och använd kommandot för vidarebefordran för att dela webbtjänsten som körs i PythonIDE. Instanton väljer server, Vision visar förfrågans status och problem med import av Pygame, HTTP-tidsgränser vid omkörning och sammanfogning av videor utan ljud har åtgärdats. Med PyArrow 26.0.1 i Pro kan du använda pandas för att läsa och skriva lokala Parquet- och Feather-filer och välja kolumner eller partitioner. Oanvända variabler frigörs tidigare efter att skriptet har körts. Sökindexet för inställningar skapas vid behov.",
+            "ms": "Pasang instanton daripada pengurus pustaka atau Terminal. Gunakan perintah pemajuan untuk berkongsi perkhidmatan web yang anda jalankan dalam PythonIDE. Instanton memilih pelayan, Vision menunjukkan status permintaan dan masalah import Pygame, tamat masa HTTP apabila dijalankan semula serta penggabungan video tanpa audio telah dibaiki. Dengan PyArrow 26.0.1 dalam Pro, anda boleh menggunakan pandas untuk membaca dan menulis fail Parquet dan Feather setempat serta memilih lajur atau petak. Pemboleh ubah yang tidak digunakan dibebaskan lebih awal selepas skrip tamat. Indeks carian tetapan dibina apabila diperlukan.",
+            "hi": "लाइब्रेरी मैनेजर या टर्मिनल से instanton इंस्टॉल करें। इसके फ़ॉरवर्डिंग कमांड से PythonIDE में चल रही वेब सेवा का लिंक शेयर कर सकते हैं। Instanton सर्वर चुनता है, Vision अनुरोध की स्थिति दिखाता है और Pygame इंपोर्ट, दोबारा चलाने पर HTTP टाइमआउट और बिना ऑडियो वाले वीडियो जोड़ने की समस्याएँ ठीक हुई हैं। Pro में PyArrow 26.0.1 के साथ आप pandas से स्थानीय Parquet और Feather फ़ाइलें पढ़ और लिख सकते हैं और कॉलम या विभाजन चुन सकते हैं। स्क्रिप्ट खत्म होने पर अब उन वेरिएबल की मेमोरी पहले खाली होती है जिनका इस्तेमाल नहीं हो रहा है। सेटिंग्स का खोज इंडेक्स ज़रूरत पड़ने पर बनता है।",
+            "kk": "Кітапхана менеджері немесе терминал арқылы instanton орнатыңыз. Бағыттау пәрменімен PythonIDE ішінде жұмыс істеп тұрған веб-қызметті бөлісуге болады. Instanton серверді таңдайды, Vision сұрау күйін көрсетеді, ал Pygame импорттау, қайта іске қосқанда HTTP күту уақытының жоғалуы және дыбыссыз бейнелерді біріктіру мәселелері түзетілді. Pro нұсқасындағы PyArrow 26.0.1 арқылы pandas көмегімен жергілікті Parquet және Feather файлдарын оқып, жазуға, бағандарды немесе бөлімдерді таңдауға болады. Скрипт аяқталғанда қолданылмайтын айнымалылардың жады ертерек босатылады. Баптаулардағы іздеу индексі қажет кезде жасалады.",
+            "fil": "I-install ang instanton mula sa library manager o Terminal at gamitin ang forwarding command nito para ibahagi ang web service na tumatakbo sa PythonIDE. Pipili ang Instanton ng server, makikita sa Vision ang status ng request, at inayos ang pag-import ng Pygame, HTTP timeout sa muling pagpapatakbo at pagsasama ng mga video na walang audio. Sa PyArrow 26.0.1 sa Pro, gamitin ang pandas para magbasa at magsulat ng mga lokal na Parquet at Feather file at pumili ng mga column o partition. Mas maagang inaalis sa memory ang mga hindi na ginagamit na variable kapag natapos ang script. Ginagawa lang ang index ng paghahanap sa Mga Setting kapag kailangan.",
+            "az": "Kitabxana menecerindən və ya terminaldan instanton quraşdırın. Yönləndirmə əmri ilə PythonIDE-də işləyən veb xidməti paylaşa bilərsiniz. Instanton serveri seçir, Vision sorğunun vəziyyətini göstərir, Pygame idxalı, təkrar icrada HTTP vaxt limitinin itməsi və səssiz videoların birləşdirilməsi ilə bağlı problemlər aradan qaldırılıb. Pro versiyasındakı PyArrow 26.0.1 ilə pandas vasitəsilə yerli Parquet və Feather fayllarını oxuyub yaza, sütunlar və ya bölmələr seçə bilərsiniz. Skript bitdikdən sonra istifadə olunmayan dəyişənlərin tutduğu yaddaş daha tez boşaldılır. Parametrlərdə axtarış indeksi ehtiyac olduqda yaradılır.",
+            "uz": "Kutubxona menejeri yoki terminal orqali instanton paketini oʻrnating va uning yoʻnaltirish buyrugʻi yordamida PythonIDE ichida ishlayotgan veb-xizmatni ulashing. Instanton serverni tanlaydi, Vision soʻrov holatini koʻrsatadi, Pygame importi, qayta ishga tushirganda HTTP kutish muddati yoʻqolishi va ovozsiz videolarni birlashtirishdagi xatolar tuzatildi. Pro versiyasidagi PyArrow 26.0.1 bilan pandas orqali mahalliy Parquet va Feather fayllarini oʻqish va yozish, ustunlar yoki boʻlimlarni tanlash mumkin. Skript tugagach, ishlatilmayotgan oʻzgaruvchilar xotiradan tezroq chiqariladi. Sozlamalar uchun qidiruv indeksi zarur boʻlganda yaratiladi.",
+            "ky": "Китепканаларды башкаруу бөлүмү же терминал аркылуу instanton топтомун орнотуңуз. Анын трафикти багыттоо буйругу менен PythonIDE ичинде иштетип жаткан веб-кызматыңызды бөлүшүңүз. Instanton серверди тандайт, Vision сурамдын абалын көрсөтөт, Pygame импортундагы, кайра иштеткенде HTTP күтүү мөөнөтүндөгү жана үнү жок видеолорду бириктирүүдөгү каталар оңдолду. Pro версиясындагы PyArrow 26.0.1 менен pandas аркылуу жергиликтүү Parquet жана Feather файлдарын окуп, жазып, мамычаларды же бөлүмдөрдү тандай аласыз. Скрипт бүткөндө колдонулбаган өзгөрмөлөр ээлеген эс тутум эртерээк бошотулат. Жөндөөлөрдүн издөө индекси керек болгондо түзүлөт.",
+            "cs": "Ve správci knihoven nebo v Terminálu nainstalujte balíček instanton. Pomocí jeho příkazu pro přesměrování pak můžete sdílet webovou službu spuštěnou v PythonIDE. Instanton vybere server, Vision zobrazí stav požadavku a opravili jsme import Pygame, výchozí časový limit HTTP při opakovaném spuštění i spojování videí bez zvukové stopy. S PyArrow 26.0.1 v Pro můžete pomocí pandas číst a zapisovat místní soubory Parquet a Feather a vybírat sloupce nebo oddíly. Po skončení skriptu se nepoužívané proměnné uvolní dříve. Index pro hledání v nastavení se vytváří podle potřeby.",
+            "ro": "Instalează instanton din managerul de biblioteci sau din Terminal și folosește comanda de redirecționare pentru a partaja serviciul web pe care îl rulezi în PythonIDE. Instanton alege serverul, Vision arată starea cererii și am remediat problemele de import Pygame, de expirare a cererilor HTTP la reluare și de îmbinare a clipurilor fără sunet. Cu PyArrow 26.0.1 în Pro poți folosi pandas pentru a citi și scrie fișiere Parquet și Feather locale și a selecta coloane sau partiții. La încheierea scriptului, variabilele neutilizate sunt eliberate mai devreme. Indexul de căutare din configurări se creează la nevoie.",
+            "sk": "Nainštalujte si balík instanton cez správcu knižníc alebo Terminál a pomocou jeho príkazu na presmerovanie zdieľajte webovú službu, ktorú máte spustenú v PythonIDE. Instanton vyberie server, Vision zobrazí stav požiadavky a opravili sme import Pygame, predvolený časový limit HTTP pri opätovnom spustení aj spájanie videí bez zvuku. S PyArrow 26.0.1 vo verzii Pro môžete pomocou pandas čítať a zapisovať lokálne súbory Parquet a Feather a vyberať stĺpce alebo oddiely. Po skončení skriptu sa nepoužívané premenné uvoľnia skôr. Index vyhľadávania v nastaveniach sa vytvára podľa potreby.",
+            "km": "ដំឡើង instanton តាមកម្មវិធីគ្រប់គ្រងបណ្ណាល័យ ឬ Terminal រួចប្រើពាក្យបញ្ជារបស់វាសម្រាប់បញ្ជូនបន្ត ដើម្បីចែករំលែកសេវាវេបដែលអ្នកកំពុងដំណើរការក្នុង PythonIDE។ Instanton ជ្រើសម៉ាស៊ីនមេដោយស្វ័យប្រវត្តិ Vision បង្ហាញស្ថានភាពសំណើ ហើយបានកែបញ្ហានាំចូល Pygame ពេលផុតកំណត់ HTTP ពេលដំណើរការឡើងវិញ និងការបញ្ចូលវីដេអូគ្មានសំឡេងចូលគ្នា។ ជាមួយ PyArrow 26.0.1 ក្នុង Pro អ្នកអាចប្រើ pandas ដើម្បីអាន និងសរសេរឯកសារ Parquet និង Feather ក្នុងឧបករណ៍ ហើយជ្រើសរើសជួរឈរ ឬភាគថាស។ បន្ទាប់ពីស្គ្រីបបញ្ចប់ កម្មវិធីបញ្ចេញអង្គចងចាំដែលអថេរលែងប្រើបានលឿនជាងមុន។ សន្ទស្សន៍ស្វែងរកក្នុងការកំណត់នឹងបង្កើតឡើងនៅពេលចាំបាច់។",
+            "hy": "Տեղադրե՛ք instanton-ը գրադարանների կառավարչի կամ տերմինալի միջոցով և դրա վերահասցեավորման հրամանով հասանելի դարձրե՛ք PythonIDE-ում աշխատող վեբ ծառայությունը։ Instanton-ն ընտրում է սերվերը, Vision-ը ցույց է տալիս հարցման վիճակը, շտկվել են Pygame-ի ներմուծման, կրկնակի գործարկման HTTP սպասաժամի և անձայն տեսանյութերի միացման խնդիրները։ Pro-ում PyArrow 26.0.1-ի և pandas-ի միջոցով կարող եք կարդալ ու գրել տեղային Parquet և Feather ֆայլեր և ընտրել սյունակներ կամ բաժիններ։ Սկրիպտի ավարտից հետո չօգտագործվող փոփոխականներն ավելի շուտ են ազատվում։ Կարգավորումների որոնման ցուցիչը ստեղծվում է ըստ անհրաժեշտության։",
+            "el": "Εγκατάστησε το instanton από τη διαχείριση βιβλιοθηκών ή το Τερματικό και χρησιμοποίησε την εντολή προώθησης για να μοιραστείς την υπηρεσία ιστού που εκτελείς στο PythonIDE. Το Instanton επιλέγει διακομιστή, το Vision δείχνει την κατάσταση του αιτήματος και διορθώθηκαν η εισαγωγή Pygame, το χρονικό όριο HTTP σε νέα εκτέλεση και η συνένωση βίντεο χωρίς ήχο. Με το PyArrow 26.0.1 στο Pro μπορείτε μέσω pandas να διαβάζετε και να γράφετε τοπικά αρχεία Parquet και Feather και να επιλέγετε στήλες ή κατατμήσεις. Οι μεταβλητές που δεν χρησιμοποιούνται αποδεσμεύονται νωρίτερα μετά την εκτέλεση του σεναρίου. Το ευρετήριο αναζήτησης στις ρυθμίσεις δημιουργείται όταν χρειάζεται.",
+            "hu": "Telepítsd az instanton csomagot a könyvtárkezelőben vagy a Terminálban, majd a csomag továbbítási parancsával oszd meg a PythonIDE-ben futó webszolgáltatásodat. Az Instanton szervert választ, a Vision jelzi a kérés állapotát, és javítottuk a Pygame importálását, a HTTP időkorlátját újrafuttatáskor és a hangsáv nélküli videók összefűzését. A Pro csomagban a PyArrow 26.0.1 és a pandas segítségével helyi Parquet- és Feather-fájlokat olvashatsz és írhatsz, valamint oszlopokat vagy partíciókat választhatsz ki. A szkript lefutása után a nem használt változók hamarabb felszabadulnak. A beállítások keresési indexe szükség esetén készül el.",
+            "fi": "Asenna instanton kirjastojen hallinnassa tai Päätteessä. Jaa sitten PythonIDE:ssä käynnissä oleva verkkopalvelu instantonin edelleenohjauskomennolla. Instanton valitsee palvelimen, Vision näyttää pyynnön tilan ja korjaukset koskevat Pygamen tuontia, HTTP-aikakatkaisua uusinta-ajossa sekä ääniraidattomien videoiden yhdistämistä. Pron PyArrow 26.0.1:n avulla voit lukea ja kirjoittaa paikallisia Parquet- ja Feather-tiedostoja pandasilla ja valita sarakkeita tai osioita. Käyttämättömät muuttujat vapautetaan aiemmin komentosarjan päätyttyä. Asetusten hakemisto luodaan tarvittaessa.",
+            "da": "Installér instanton via bibliotekshåndteringen eller Terminal, og brug videresendelseskommandoen til at dele den webtjeneste, du kører i PythonIDE. Instanton vælger server, Vision viser status for anmodninger, og vi har rettet fejl ved import af Pygame, HTTP-timeout ved gentagne kørsler og samling af videoer uden lydspor. Med PyArrow 26.0.1 i Pro kan du bruge pandas til at læse og skrive lokale Parquet- og Feather-filer og vælge kolonner eller partitioner. Ubrugte variabler frigives tidligere, når scriptet er kørt færdigt. Søgeindekset i indstillingerne oprettes efter behov."
           }
         },
         {
@@ -948,6 +1198,106 @@
             "ru": {
               "title": "Сообщество и Agent",
               "detail": "Код Python в постах подсвечивается, карточки выровнены, черновик сохраняется при смене аватара, а панель Agent движется вместе с вкладками."
+            },
+            "vi": {
+              "title": "Cộng đồng và Agent",
+              "detail": "Cộng đồng đồng bộ số tin chưa đọc, tải trước trang sau, tải lại ảnh khi có mạng và hiển thị tiến độ mở dự án, còn Agent có biểu tượng quyền và phản hồi rung mới."
+            },
+            "id": {
+              "title": "Komunitas dan Agent",
+              "detail": "Komunitas menyinkronkan jumlah pesan belum dibaca, memuat halaman berikutnya lebih awal, mencoba memuat ulang gambar saat kembali online, dan menampilkan progres pembukaan karya."
+            },
+            "it": {
+              "title": "Community e Agent",
+              "detail": "La community sincronizza i messaggi da leggere, precarica la pagina successiva, riprova a caricare le immagini al ritorno della rete e mostra lo stato di avvio dei progetti."
+            },
+            "th": {
+              "title": "ชุมชนและ Agent",
+              "detail": "ชุมชนซิงค์จำนวนข้อความที่ยังไม่ได้อ่าน โหลดหน้าถัดไปล่วงหน้า ลองโหลดรูปใหม่เมื่อกลับมาออนไลน์ และแสดงความคืบหน้าขณะเปิดผลงาน"
+            },
+            "pl": {
+              "title": "Społeczność i Agent",
+              "detail": "Społeczność synchronizuje liczbę nieprzeczytanych wiadomości, wczytuje kolejną stronę z wyprzedzeniem, ponawia pobieranie zdjęć po odzyskaniu połączenia i pokazuje postęp uruchamiania projektów."
+            },
+            "tr": {
+              "title": "Topluluk ve Agent",
+              "detail": "Topluluk okunmamış mesaj sayısını eşitliyor, sonraki sayfayı önceden yüklüyor, bağlantı geri geldiğinde görselleri yeniden deniyor ve projelerin açılış ilerlemesini gösteriyor."
+            },
+            "uk": {
+              "title": "Спільнота й Агент",
+              "detail": "Спільнота синхронізує кількість непрочитаних повідомлень, заздалегідь завантажує наступну сторінку, повторює завантаження зображень після відновлення зв’язку й показує перебіг запуску проєктів."
+            },
+            "nl": {
+              "title": "Community en Agent",
+              "detail": "De community werkt het aantal ongelezen berichten bij, laadt de volgende pagina vooraf, haalt afbeeldingen opnieuw op zodra je weer online bent en toont de voortgang bij het starten van projecten."
+            },
+            "sv": {
+              "title": "Community och Agent",
+              "detail": "Communityn synkar antalet olästa meddelanden, förladdar nästa sida, hämtar bilder igen när anslutningen är tillbaka och visar hur långt projektstarten har kommit."
+            },
+            "ms": {
+              "title": "Komuniti dan Agent",
+              "detail": "Komuniti menyegerakkan bilangan mesej belum dibaca, memuatkan halaman seterusnya lebih awal, mencuba semula muat turun imej apabila talian pulih dan memaparkan kemajuan pelancaran projek."
+            },
+            "hi": {
+              "title": "कम्युनिटी और Agent",
+              "detail": "कम्युनिटी में बिना पढ़े मैसेज की गिनती सिंक होती है, अगला पेज पहले लोड होता है, नेटवर्क लौटने पर तस्वीरें फिर लोड होती हैं और प्रोजेक्ट खुलने की प्रगति दिखती है।"
+            },
+            "kk": {
+              "title": "Қауымдастық пен Агент",
+              "detail": "Қауымдастық оқылмаған хабар санын синхрондайды, келесі бетті алдын ала жүктейді, байланыс қалпына келгенде суреттерді қайта жүктеп, жобаның іске қосылу барысын көрсетеді."
+            },
+            "fil": {
+              "title": "Komunidad at Agent",
+              "detail": "Nagsi-sync ang bilang ng hindi pa nababasang mensahe, maagang nilo-load ang susunod na page, bumabalik ang mga larawan pag-online at makikita ang progreso ng pagbukas ng proyekto."
+            },
+            "az": {
+              "title": "İcma və Agent",
+              "detail": "İcmada oxunmamış mesajların sayı sinxronlaşır, növbəti səhifə əvvəlcədən yüklənir, bağlantı bərpa ediləndə şəkillər yenidən yüklənir və layihənin açılış gedişi göstərilir."
+            },
+            "uz": {
+              "title": "Hamjamiyat va Agent",
+              "detail": "Hamjamiyatda oʻqilmagan xabarlar soni sinxronlanadi, keyingi sahifa oldindan yuklanadi, aloqa tiklanganda rasmlar qayta yuklanadi va loyiha ochilish jarayoni koʻrsatiladi."
+            },
+            "ky": {
+              "title": "Коомчулук жана Agent",
+              "detail": "Коомчулукта окула элек билдирүүлөрдүн саны шайкештелет, кийинки бет алдын ала жүктөлөт, байланыш кайтып келсе сүрөттөр кайра жүктөлүп, долбоордун ачылышы көрсөтүлөт."
+            },
+            "cs": {
+              "title": "Komunita a Agent s haptikou iOS",
+              "detail": "Komunita synchronizuje počet nepřečtených zpráv, přednačítá další stránku, po obnovení připojení znovu načte obrázky a zobrazí průběh spouštění projektu."
+            },
+            "ro": {
+              "title": "Comunitate și Agent",
+              "detail": "Comunitatea sincronizează numărul mesajelor necitite, preîncarcă pagina următoare, reîncearcă încărcarea imaginilor după reconectare și arată progresul lansării proiectelor."
+            },
+            "sk": {
+              "title": "Komunita a Agent s haptikou iOS",
+              "detail": "Komunita synchronizuje počet neprečítaných správ, načíta ďalšiu stránku vopred, po obnovení spojenia znova načíta obrázky a ukáže priebeh spúšťania projektov."
+            },
+            "km": {
+              "title": "សហគមន៍ និង Agent",
+              "detail": "សហគមន៍ធ្វើសមកាលកម្មចំនួនសារមិនទាន់អាន ផ្ទុកទំព័របន្ទាប់ជាមុន ផ្ទុករូបឡើងវិញពេលមានអ៊ីនធឺណិត និងបង្ហាញវឌ្ឍនភាពពេលបើកស្នាដៃ។"
+            },
+            "hy": {
+              "title": "Համայնք և Agent",
+              "detail": "Համայնքում համաժամացվում է չընթերցված հաղորդագրությունների թիվը, նախապես բեռնվում է հաջորդ էջը, կապը վերականգնվելիս նկարները կրկին բեռնվում են, իսկ բացելիս երևում է նախագծի գործարկման ընթացքը։"
+            },
+            "el": {
+              "title": "Κοινότητα και Agent",
+              "detail": "Η κοινότητα συγχρονίζει τα αδιάβαστα μηνύματα, προφορτώνει την επόμενη σελίδα, φορτώνει ξανά τις εικόνες κατά την επανασύνδεση και δείχνει την πρόοδο εκκίνησης των έργων."
+            },
+            "hu": {
+              "title": "Közösség és Agent",
+              "detail": "A közösség szinkronizálja az olvasatlan üzenetek számát, előre betölti a következő oldalt, újracsatlakozáskor újra letölti a képeket, és jelzi a projektek indításának folyamatát."
+            },
+            "fi": {
+              "title": "Yhteisö ja Agent",
+              "detail": "Yhteisö synkronoi lukemattomien viestien määrän, esilataa seuraavan sivun, lataa kuvat uudelleen yhteyden palattua ja näyttää projektin käynnistymisen edistymisen."
+            },
+            "da": {
+              "title": "Fællesskab og Agent",
+              "detail": "Fællesskabet synkroniserer antallet af ulæste beskeder, henter næste side på forhånd, prøver at hente billeder igen, når forbindelsen vender tilbage, og viser status for projektstart."
             }
           },
           "websiteDetails": {
@@ -960,7 +1310,32 @@
             "zh-Hant": "舊貼文裡的 Python 程式碼也會上色，最新作品的卡片高度和底部按鈕會對齊。iPhone 上的頭像面板以半屏開啟，重新整理個人資料時保留面板和草稿。",
             "ja": "過去の投稿でもPythonコードが色分けされ、文字サイズを変えても最新作品のカードがそろいます。iPhoneではアバターの選択画面が半分の高さで開き、更新しても下書きが残ります。",
             "ko": "이전 게시물의 Python 코드도 강조되며 글자 크기가 달라도 최신 작품 카드가 가지런합니다. iPhone의 아바타 선택 화면은 절반 높이로 열리고 새로고침해도 초안이 유지됩니다.",
-            "ru": "Python подсвечивается и в старых постах, а карточки последних работ выровнены при любом размере текста. На iPhone окно выбора аватара открывается на половину экрана и сохраняет черновик при обновлении."
+            "ru": "Python подсвечивается и в старых постах, а карточки последних работ выровнены при любом размере текста. На iPhone окно выбора аватара открывается на половину экрана и сохраняет черновик при обновлении.",
+            "vi": "Mã Python trong bài đăng cũ cũng được tô màu cú pháp. Các thẻ Tác phẩm mới nhất thẳng hàng ở mọi cỡ chữ. Trên iPhone, bộ chọn ảnh đại diện mở ở nửa màn hình và giữ lại bản nháp khi làm mới hồ sơ. Thanh nhập và menu quyền của Agent dùng biểu tượng bàn tay cho Hỏi trước khi thực hiện và biểu tượng khiên cho Toàn quyền truy cập. Agent dùng phản hồi xúc giác của iOS khi mở bảng đính kèm, đổi lựa chọn, chuyển đến tin nhắn, hoàn tất câu trả lời và báo lỗi khi tiện ích mở rộng không kết nối được. Danh sách dự án làm mới ngay mà không cần đợi đếm từng danh mục. Khi có mạng trở lại, ứng dụng tải lại ảnh và số liệu. Bạn có thể dừng dự án trong lúc chuẩn bị. Khi quay lại Cộng đồng, số tin chưa đọc được cập nhật và trang tin nhắn tải các thông báo còn thiếu.",
+            "id": "Sorotan sintaks Python juga tersedia di postingan lama. Kartu Karya Terbaru tetap sejajar pada berbagai ukuran teks. Di iPhone, pemilih avatar terbuka setengah layar dan draf tetap tersimpan saat penyegaran. Bilah input dan menu Agent memakai ikon baru untuk izin dengan persetujuan dan akses penuh. Umpan balik haptik iOS terasa saat membuka panel lampiran, mengubah pilihan, berpindah pesan, menyelesaikan balasan, atau saat ekstensi gagal terhubung. Daftar karya diperbarui tanpa menunggu jumlah per kategori. Anda dapat menghentikan proses saat karya masih disiapkan. Saat kembali ke Komunitas, jumlah pesan yang belum dibaca diperbarui. Buka halaman pesan untuk memuat notifikasi yang terlewat.",
+            "it": "Il codice Python viene evidenziato anche nei vecchi post. Le schede dei lavori recenti restano allineate a ogni dimensione del testo. Su iPhone il selettore dell’avatar si apre a metà schermo e conserva la bozza durante l’aggiornamento. La barra di inserimento di Agent e il suo menu hanno nuove icone per le richieste di approvazione e l’accesso completo. Il feedback aptico di iOS accompagna l’apertura degli allegati, i cambi di selezione, i passaggi tra i messaggi, la fine delle risposte e gli avvisi di connessione delle estensioni. L’elenco dei progetti si aggiorna senza attendere i conteggi per categoria. Puoi interrompere l’avvio anche durante la preparazione. Quando torni nella community si aggiorna il numero di messaggi da leggere e, aprendo i messaggi, recuperi le notifiche mancanti.",
+            "th": "โพสต์เก่าแสดงสีไวยากรณ์ Python ได้แล้ว การ์ดผลงานล่าสุดเรียงตรงกันทุกขนาดตัวอักษร บน iPhone ตัวเลือกรูปโปรไฟล์เปิดครึ่งหน้าจอและเก็บแบบร่างไว้เมื่อรีเฟรช แถบป้อนข้อความและเมนูของ Agent ใช้ไอคอนใหม่สำหรับการขออนุมัติและการเข้าถึงแบบเต็ม พร้อมการตอบสนองแบบสั่นของ iOS เมื่อเปิดแผงไฟล์แนบ เปลี่ยนรายการที่เลือก ข้ามไปยังข้อความอื่น ตอบเสร็จ หรือแจ้งเตือนเมื่อส่วนขยายเชื่อมต่อไม่ได้ รายการผลงานรีเฟรชได้โดยไม่ต้องรอจำนวนผลงานแต่ละหมวด คุณหยุดการเปิดผลงานได้แม้ในขั้นเตรียมการ เมื่อกลับมาที่ชุมชน ระบบจะอัปเดตจำนวนข้อความที่ยังไม่ได้อ่านและโหลดการแจ้งเตือนที่ขาดไปเมื่อเปิดหน้าข้อความ",
+            "pl": "Wyróżnianie składni Pythona działa też w starszych wpisach. Karty najnowszych prac są wyrównane przy każdym rozmiarze tekstu. Na iPhonie wybór awatara zajmuje połowę ekranu, a odświeżenie nie usuwa szkicu. Pasek wiadomości i menu Agenta mają nowe ikony prośby o zgodę i pełnego dostępu. Reakcje haptyczne iOS towarzyszą otwieraniu paneli załączników, zmianie zaznaczenia, przechodzeniu między wiadomościami, zakończeniu odpowiedzi i ostrzeżeniom o braku połączenia z rozszerzeniem. Lista projektów odświeża się niezależnie od liczników kategorii. Uruchamianie można przerwać także w trakcie przygotowań. Po powrocie do społeczności licznik jest aktualizowany, a po otwarciu wiadomości pobierane są brakujące powiadomienia.",
+            "tr": "Eski gönderilerde de Python kodu renklendirilir. Son çalışmaların kartları her metin boyutunda hizalı kalır. iPhone’da profil resmi seçici ekranın yarısını kaplar ve yenileme sırasında taslağınız korunur. Agent’ın giriş çubuğu ve menüsündeki onay isteme ve tam erişim simgeleri yenilendi. Ek panelini açtığınızda, seçimi değiştirdiğinizde, iletiler arasında geçiş yaptığınızda, yanıt tamamlandığında ve uzantı bağlanamadığında iOS dokunsal geri bildirim verir. Proje listesi kategori sayıları beklenmeden yenilenir. Hazırlık aşamasında da projeyi durdurabilirsiniz. Topluluğa döndüğünüzde okunmamış mesaj sayısı güncellenir, mesajları açtığınızda eksik bildirimler alınır.",
+            "uk": "Підсвічування Python працює і в давніх дописах. Картки останніх робіт вирівняно за будь-якого розміру тексту. На iPhone вибір аватара займає половину екрана, а оновлення не стирає чернетку. На панелі введення Агента та в її меню оновлено значки запиту дозволу й повного доступу. Ви відчуєте вібровідгук iOS під час відкриття панелей вкладень, зміни вибору, переходу між повідомленнями, завершення відповіді або попередження про відсутність з’єднання з розширенням. Список проєктів оновлюється незалежно від підрахунку проєктів у категоріях. Запуск можна зупинити ще під час підготовки. Коли ви повертаєтеся до спільноти, лічильник оновлюється, а на сторінці повідомлень з’являються пропущені сповіщення.",
+            "nl": "Ook in oudere berichten heeft Python-code syntaxiskleuren. De kaarten met recent werk blijven bij elke tekstgrootte uitgelijnd. Op de iPhone neemt de avatarkiezer de helft van het scherm in en blijft je concept bij verversen bewaard. De invoerbalk en het menu van Agent hebben nieuwe symbolen voor het vragen om toestemming en voor volledige toegang. Je voelt feedback van iOS bij het openen van bijlagenpanelen, wijzigen van selecties, springen tussen berichten, voltooien van antwoorden en bij een verbindingswaarschuwing voor een extensie. De projectlijst wordt vernieuwd zonder te wachten tot de projecten per categorie zijn geteld. Je kunt een project al tijdens de voorbereiding stoppen. Bij terugkeer wordt de teller bijgewerkt en in Berichten worden gemiste meldingen opgehaald.",
+            "sv": "Python-kod får syntaxfärger även i äldre inlägg. Korten med de senaste projekten ligger i linje oavsett textstorlek. På iPhone tar valet av avatar upp halva skärmen och utkastet finns kvar vid uppdatering. Agent har nya symboler för att be om godkännande och ge full åtkomst i inmatningsfältet och menyn. Du får haptisk återkoppling från iOS när du öppnar bilagepaneler, ändrar markering, hoppar mellan meddelanden, får ett färdigt svar eller när ett tillägg inte kan ansluta. Projektlistan uppdateras utan att vänta på antalet projekt per kategori. Du kan stoppa starten redan under förberedelserna. Räknaren uppdateras när du återvänder och missade notiser hämtas när du öppnar meddelandena.",
+            "ms": "Kod Python turut diserlahkan dalam siaran lama. Kad karya terkini kekal sejajar pada semua saiz teks. Pemilih avatar pada iPhone menggunakan separuh skrin dan draf dikekalkan apabila paparan disegar semula. Bar input dan menu Agent menggunakan ikon baharu untuk meminta kelulusan dan memberi akses penuh. Maklum balas haptik iOS mengiringi pembukaan panel lampiran, perubahan pilihan, peralihan antara mesej, balasan yang selesai dan amaran apabila sambungan gagal disambungkan. Senarai projek disegarkan tanpa menunggu kiraan mengikut kategori. Anda boleh menghentikan pelancaran semasa persediaan. Bilangan mesej belum dibaca dikemas kini apabila anda kembali dan pemberitahuan yang terlepas dimuatkan apabila anda membuka mesej.",
+            "hi": "पुरानी पोस्ट में भी Python कोड हाइलाइट होता है। टेक्स्ट का आकार बदलने पर भी कार्ड एक सीध में रहते हैं। iPhone पर फ़ोटो चुनने का पैनल आधी स्क्रीन पर खुलता है और रीफ़्रेश होने पर ड्राफ़्ट बना रहता है। Agent का साइडबार टैब के साथ बदलता है। अनुमति के नए आइकन और अटैचमेंट, चयन, संदेशों के बीच आने-जाने, जवाब पूरा होने और कनेक्शन की चेतावनी के लिए हैप्टिक फ़ीडबैक जोड़ा गया है। प्रोजेक्ट सूची को रीफ़्रेश करने के लिए हर कैटेगरी की गिनती का इंतज़ार नहीं करना पड़ता। आप तैयारी के दौरान भी प्रोजेक्ट रोक सकते हैं। वापस आने पर गिनती अपडेट होती है और मैसेज खोलने पर छूटे हुए नोटिफ़िकेशन मिलते हैं।",
+            "kk": "Бұрынғы жазбалардағы Python коды да боялады. Қаріп өлшеміне қарамастан карточкалар біркелкі орналасады. iPhone құрылғысында аватар таңдау терезесі экранның жартысын алады, жаңарту кезінде нобай жоғалмайды. Агенттің бүйірлік тақтасы қойындымен бірге ауысады. Рұқсат белгішелері жаңарып, тіркеме ашу, таңдау, хабарлар арасында өту, жауапты аяқтау және қосылым қатесі кезінде діріл қосылды. Жоба тізімі санаттағы жобалар саны есептелгенше күтпей жаңарады. Жобаны дайындық кезінде де тоқтатуға болады. Қауымдастыққа оралғанда оқылмаған хабар саны жаңарады, ал хабарлар бетін ашқанда өткізіп алған хабарландырулар жүктеледі.",
+            "fil": "Naka-highlight din ang Python sa mga lumang post. Pantay ang mga card kahit magbago ang laki ng text. Kalahati ng screen ang sakop ng pagpili ng avatar sa iPhone at nananatili ang draft kapag nag-refresh. Sumusunod sa tab ang sidebar ng Agent. May bagong icon ang mga pahintulot at may haptic feedback kapag nagbukas ng mga attachment, nagpalit ng pinili o mensahe, natapos ang sagot o hindi makakonekta ang extension. Hindi na hinihintay ng listahan ng proyekto ang bilang sa bawat kategorya. Puwede mong ihinto ang pagbukas habang naghahanda pa lang. Pagbalik sa komunidad, mag-a-update ang bilang at lalabas ang mga napalampas na abiso kapag binuksan ang mga mensahe.",
+            "az": "Köhnə paylaşımlarda da Python kodu vurğulanır. Mətnin ölçüsü dəyişəndə kartlar düzülüşünü saxlayır. iPhone-da avatar seçimi ekranın yarısında açılır və yenilənmə zamanı qaralama itmir. Agentin yan paneli vərəqlə birlikdə dəyişir. İcazə nişanları yenilənib. Qoşma panelini açanda, seçimi dəyişəndə, mesajlar arasında keçid edəndə, cavab tamamlananda və genişlənmə qoşula bilməyəndə toxunuş reaksiyası verilir. Layihə siyahısı kateqoriyalar üzrə sayın hesablanmasını gözləmədən yenilənir. Layihəni hazırlıq zamanı da dayandıra bilərsiniz. İcmaya qayıtdıqda say yenilənir, mesajları açdıqda isə buraxılmış bildirişlər yüklənir.",
+            "uz": "Eski postlarda ham Python kodi ranglanadi. Matn oʻlchami oʻzgarganda kartalar tekis turadi. iPhone da avatar tanlash oynasi ekranning yarmini egallaydi va yangilash paytida qoralama saqlanadi. Agent yon paneli varaqqa qarab oʻzgaradi. Ruxsat belgilari yangilandi. Biriktirmalarni ochish, tanlovni oʻzgartirish, xabarlar orasida oʻtish, javob tugashi va kengaytma ulana olmaganda tizim tebranishi qoʻshildi. Loyihalar roʻyxati toifalar boʻyicha hisoblashni kutmay yangilanadi. Loyihani tayyorlash bosqichida ham toʻxtatish mumkin. Hamjamiyatga qaytganingizda hisob yangilanadi, xabarlarni ochganda esa oʻtkazib yuborilgan bildirishnomalar yuklanadi.",
+            "ky": "Мурунку посттордо да Python синтаксиси түс менен белгиленет. «Акыркы иштер» бөлүмүндөгү карталар тексттин өлчөмүнө карабай тегиз жайгашат. iPhone түзмөгүндө аватар тандоо терезеси экрандын жарымын ээлейт. Маалымат жаңырганда профилиңиздин сомдомосу сакталат. Agent бөлүмүндөгү текст киргизүү тилкесинде жана анын менюсунда «Уруксат суроо» менен «Толук жеткилик» режимдеринин сүрөтчөлөрү жаңырды. Тиркөө панелдерин ачканыңызда, тандооңузду өзгөрткөнүңүздө же бир билдирүүдөн экинчисине өткөнүңүздө Agent iOS тутумунун жеңил дирилдөөсү менен жооп берет. Жооп даяр болгондо же кеңейтме туташа албай калганы тууралуу эскертүү чыкканда да түзмөк жеңил дирилдейт. Долбоорлордун тизмеси ар бир категориядагы санды күтпөй жаңыланат. Даярдык маалында да иштетүүнү токтото аласыз. Коомчулукка кайтканыңызда сан такталып, билдирүүлөрдү ачканда келип түшпөй калган эскертмелер жүктөлөт.",
+            "cs": "Zvýraznění syntaxe Pythonu funguje i ve starších příspěvcích a karty v oddílu Nejnovější práce jsou zarovnané při jakékoli velikosti textu. Na iPhonu zabírá panel pro výběr avataru po otevření polovinu obrazovky. Při obnovení se rozpracované změny profilu zachovají. Agent má na liště pro zadávání zpráv i v její nabídce nové ikony pro volby Požádat o schválení a Plný přístup. Při otevírání panelů příloh, změně výběru, přecházení mezi zprávami a dokončení odpovědi využívá Agent haptickou odezvu iOS. Hapticky vás upozorní i v případě, že se rozšíření nemůže připojit. Seznam projektů nečeká na dopočítání položek v kategoriích. Spouštění můžete zastavit už při přípravě. Po návratu do komunity se počítadlo aktualizuje a po otevření zpráv se načtou zmeškaná oznámení.",
+            "ro": "Evidențierea sintaxei Python funcționează și în postările mai vechi, iar cardurile din Proiecte recente se aliniază indiferent de dimensiunea textului. Pe iPhone, selectorul de avatar ocupă jumătate de ecran la deschidere și îți păstrează schița la reîmprospătare. Bara de introducere a textului din Agent și meniul acesteia au pictograme noi pentru Cere aprobarea și Acces complet. Agent folosește feedbackul haptic nativ din iOS când deschizi panourile de atașamente, schimbi selecția, treci de la un mesaj la altul, primești un răspuns complet sau ești avertizat că o extensie nu se poate conecta. Lista proiectelor se actualizează fără să aștepte numărătoarea pe categorii. Poți opri lansarea chiar din etapa de pregătire. La revenire se actualizează numărul mesajelor necitite, iar când deschizi mesajele se încarcă notificările lipsă.",
+            "sk": "Zvýrazňovanie syntaxe Pythonu funguje aj v starších príspevkoch a karty v časti Najnovšie diela sú zarovnané pri akejkoľvek veľkosti textu. Na iPhone zaberá výber avatara polovicu obrazovky a pri obnovení sa zachovajú rozpracované zmeny profilu. V paneli na zadávanie správ v časti Agent aj v jeho menu majú možnosti Vyžiadať schválenie a Úplný prístup nové ikony. Agent využíva haptickú odozvu iOS pri otváraní panelov príloh, zmene výberu, prechode medzi správami, dokončení odpovede aj pri upozornení na neúspešné pripojenie rozšírenia. Zoznam projektov sa obnoví bez čakania na počty v kategóriách. Spúšťanie môžete zastaviť aj počas prípravy. Po návrate sa počet neprečítaných správ aktualizuje a po otvorení správ sa načítajú chýbajúce hlásenia.",
+            "km": "ការរំលេចពណ៌កូដ Python ក៏ដំណើរការលើការបង្ហោះចាស់ៗដែរ ហើយកាតស្នាដៃថ្មីបំផុតតម្រឹមគ្នានៅគ្រប់ទំហំអក្សរ។ លើ iPhone ផ្ទាំងជ្រើសរូបតំណាងបើកត្រឹមពាក់កណ្ដាលអេក្រង់ ហើយរក្សាសេចក្ដីព្រាងប្រវត្តិរូបរបស់អ្នកពេលផ្ទុកទិន្នន័យឡើងវិញ។ របារបញ្ចូលរបស់ Agent និងម៉ឺនុយរបស់វាបង្ហាញរូបតំណាងថ្មីសម្រាប់មុខងារស្នើសុំការអនុម័ត និងសិទ្ធិចូលប្រើពេញលេញ។ Agent ប្រើរំញ័ររបស់ iOS ពេលបើកផ្ទាំងឯកសារភ្ជាប់ ប្ដូរជម្រើស លោតពីសារមួយទៅសារមួយ បញ្ចប់ការឆ្លើយតប និងព្រមានពេលផ្នែកបន្ថែមមិនអាចភ្ជាប់បាន។ បញ្ជីស្នាដៃធ្វើបច្ចុប្បន្នភាពដោយមិនចាំបាច់រង់ចាំការរាប់តាមប្រភេទ។ អ្នកអាចបញ្ឈប់ការបើកនៅពេលកំពុងរៀបចំ។ នៅពេលត្រឡប់មកសហគមន៍វិញ ចំនួនសារមិនទាន់អាននឹងត្រូវធ្វើបច្ចុប្បន្នភាព ហើយពេលបើកសារ កម្មវិធីនឹងផ្ទុកការជូនដំណឹងដែលខកខាន។",
+            "hy": "Python-ի շարահյուսությունը գունանշվում է նաև հին գրառումներում, իսկ «Վերջին աշխատանքները» բաժնի քարտերը հավասարեցված են տեքստի ցանկացած չափի դեպքում։ iPhone-ում պրոֆիլի նկարի ընտրիչը բացվելիս զբաղեցնում է էկրանի կեսը և թարմացման ընթացքում պահպանում է ձեր սևագիրը։ Agent-ի մուտքագրման գոտում և դրա ընտրացանկում «Հաստատում խնդրել» և «Լիարժեք հասանելիություն» ընտրանքները նոր պատկերակներ ունեն։ Agent-ն օգտագործում է iOS-ի հպումային արձագանքը՝ կցորդների վահանակները բացելիս, ընտրությունը փոխելիս, հաղորդագրությունների միջև անցնելիս, պատասխանն ավարտելիս և զգուշացնելիս, որ ընդլայնումը չի կարողանում միանալ։ Նախագծերի ցանկը թարմացվում է առանց սպասելու ըստ կատեգորիաների հաշվարկին։ Գործարկումը կարելի է կանգնեցնել պատրաստման փուլում։ Վերադառնալիս չընթերցվածների թիվը թարմացվում է, իսկ հաղորդագրությունները բացելիս բեռնվում են բաց թողած ծանուցումները։",
+            "el": "Η επισήμανση σύνταξης Python λειτουργεί και σε παλιότερες αναρτήσεις, ενώ οι κάρτες στην ενότητα «Πρόσφατα έργα» ευθυγραμμίζονται σε κάθε μέγεθος κειμένου. Στο iPhone, ο επιλογέας εικόνας προφίλ ανοίγει στο μισό ύψος της οθόνης και οι μη αποθηκευμένες αλλαγές στο προφίλ σου διατηρούνται κατά την ανανέωση. Η γραμμή εισαγωγής του Agent και το μενού της έχουν νέα εικονίδια για τις επιλογές «Αίτημα έγκρισης» και «Πλήρης πρόσβαση». Ο Agent χρησιμοποιεί την απτική ανάδραση του iOS όταν ανοίγεις τα πλαίσια συνημμένων, αλλάζεις επιλογές ή μεταβαίνεις από μήνυμα σε μήνυμα, όταν ολοκληρώνεται μια απάντηση και όταν σε προειδοποιεί ότι μια επέκταση δεν μπορεί να συνδεθεί. Η λίστα έργων ανανεώνεται χωρίς αναμονή για την καταμέτρηση ανά κατηγορία. Μπορείς να διακόψεις την εκκίνηση ακόμη και στην προετοιμασία. Ο μετρητής ενημερώνεται όταν επιστρέφεις και οι ειδοποιήσεις που χάθηκαν φορτώνονται όταν ανοίγεις τα μηνύματα.",
+            "hu": "A Python-kód szintaxiskiemelése a régebbi bejegyzésekben is működik, a Legújabb munkák kártyái pedig minden szövegméretnél egy vonalba rendeződnek. iPhone-on a profilképválasztó a képernyő felét foglalja el, és frissítéskor is megmarad a profilod vázlata. Az Agent beviteli sávjában és annak menüjében új ikont kapott a Jóváhagyás kérése és a Teljes hozzáférés. Az Agent az iOS beépített haptikus visszajelzéseit használja a mellékletpanelek megnyitásakor, a kijelölés módosításakor, az üzenetek közötti ugráskor és a válasz elkészültekor. Haptikus jelzéssel figyelmeztet arra is, ha egy bővítmény nem tud csatlakozni. A projektlista a kategóriánkénti darabszámtól függetlenül frissül. Az indítást előkészítés közben is leállíthatod. Visszatéréskor frissül a számláló, az üzenetek megnyitásakor pedig betöltődnek a kimaradt értesítések.",
+            "fi": "Python-koodin korostus toimii myös vanhoissa julkaisuissa, ja Uusimmat työt -osion kortit ovat kohdakkain tekstikoosta riippumatta. Profiilikuvan valitsin avautuu iPhonessa puolen näytön korkuisena, ja luonnoksesi säilyy näkymän päivittyessä. Agentin syöttöpalkissa ja sen valikossa on uudet kuvakkeet vaihtoehdoille ”Pyydä hyväksyntää” ja ”Täydet käyttöoikeudet”. Agent käyttää iOS:n tuntopalautetta, kun avaat liitepaneeleja, muutat valintoja tai siirryt viestistä toiseen. Saat tuntopalautteen myös vastauksen valmistuessa ja varoituksena, jos laajennus ei saa yhteyttä. Projektilista päivittyy odottamatta luokkakohtaisia määriä. Voit keskeyttää käynnistyksen jo valmisteluvaiheessa. Laskuri päivittyy palatessasi yhteisöön, ja puuttuvat ilmoitukset haetaan, kun avaat viestit.",
+            "da": "Syntaksfremhævning af Python virker også i ældre opslag, og kortene under Seneste værker flugter ved alle tekststørrelser. På iPhone fylder vælgeren til profilbilleder halvdelen af skærmen, når den åbnes, og din kladde bevares, når indholdet opdateres. Indtastningslinjen i Agent og den tilhørende menu har nye ikoner for Bed om godkendelse og Fuld adgang. Agent bruger haptisk feedback fra iOS, når du åbner paneler til vedhæftede filer, ændrer valg eller hopper mellem beskeder. Du får også haptisk feedback, når et svar er færdigt, og en advarsel med haptisk feedback, hvis en udvidelse ikke kan oprette forbindelse. Projektlisten opdateres uden at vente på optællingen i hver kategori. Du kan stoppe et projekt, mens det gøres klar. Når du vender tilbage, opdateres tælleren, og når du åbner beskeder, hentes manglende notifikationer."
           }
         },
         {
@@ -1005,6 +1380,106 @@
             "ru": {
               "title": "Файлы, терминал и MiniApp",
               "detail": "Предпросмотр быстрее, терминал поддерживает конвейеры и дополняет пути, а в MiniApp поиск использует свежий ввод и с iOS 26 вернулась панель плеера."
+            },
+            "vi": {
+              "title": "Tệp, Terminal và MiniApp",
+              "detail": "Bản này tích hợp Python 3.15.3, hỗ trợ tạo tệp SQLite và YAML, sửa cơ sở dữ liệu trên máy, thống nhất biểu tượng thao tác tệp và khôi phục thanh phát MiniApp trên iOS 26."
+            },
+            "id": {
+              "title": "File, Terminal, dan MiniApp",
+              "detail": "Buat file SQLite dan YAML, edit database lokal, gunakan Python 3.15.3 dan ikon file yang konsisten, serta akses kembali bilah pemutar MiniApp di iOS 26."
+            },
+            "it": {
+              "title": "File, Terminale e MiniApp",
+              "detail": "Crea file SQLite e YAML, modifica database locali e usa Python 3.15.3, con icone più coerenti per i file e il ritorno della barra di riproduzione nelle MiniApp su iOS 26."
+            },
+            "th": {
+              "title": "ไฟล์ เทอร์มินัล และ MiniApp",
+              "detail": "สร้างไฟล์ SQLite และ YAML แก้ไขฐานข้อมูลในเครื่อง ใช้ Python 3.15.3 และไอคอนเมนูไฟล์ที่สอดคล้องกัน พร้อมแถบควบคุมการเล่นที่กลับมาใน MiniApp บน iOS 26"
+            },
+            "pl": {
+              "title": "Pliki, terminal i MiniApp",
+              "detail": "Twórz pliki SQLite i YAML, edytuj lokalne bazy i korzystaj z Pythona 3.15.3, spójnych ikon czynności na plikach i przywróconego paska odtwarzania w MiniApp w iOS 26."
+            },
+            "tr": {
+              "title": "Dosyalar, Terminal ve MiniApp",
+              "detail": "SQLite ve YAML dosyaları oluşturun, yerel veritabanlarını düzenleyin ve Python 3.15.3’ü, tutarlı dosya simgelerini ve iOS 26’da geri gelen MiniApp oynatma çubuğunu kullanın."
+            },
+            "uk": {
+              "title": "Файли, Термінал і MiniApp",
+              "detail": "Створюйте файли SQLite і YAML та редагуйте локальні бази даних, користуйтеся Python 3.15.3, узгодженими значками й відновленою панеллю відтворення MiniApp в iOS 26."
+            },
+            "nl": {
+              "title": "Bestanden, Terminal en MiniApps",
+              "detail": "Maak SQLite- en YAML-bestanden, bewerk lokale databases en gebruik Python 3.15.3, bijpassende bestandssymbolen en de teruggekeerde afspeelbalk in MiniApps op iOS 26."
+            },
+            "sv": {
+              "title": "Filer, Terminal och MiniApp",
+              "detail": "Skapa SQLite- och YAML-filer, redigera lokala databaser och använd Python 3.15.3, enhetliga filsymboler och uppspelningsfältet som är tillbaka i MiniApp i iOS 26."
+            },
+            "ms": {
+              "title": "Fail, Terminal dan MiniApp",
+              "detail": "Cipta fail SQLite dan YAML, edit pangkalan data setempat serta gunakan Python 3.15.3, ikon fail yang seragam dan bar main balik yang kembali dalam MiniApp pada iOS 26."
+            },
+            "hi": {
+              "title": "फ़ाइलें, टर्मिनल और MiniApp",
+              "detail": "SQLite और YAML फ़ाइलें बनाएँ, स्थानीय डेटाबेस एडिट करें और Python 3.15.3 चलाएँ, साथ ही फ़ाइल मेन्यू में एक जैसे आइकन और iOS 26 पर MiniApp का प्लेयर बार फिर पाएँ।"
+            },
+            "kk": {
+              "title": "Файлдар, терминал және MiniApp",
+              "detail": "SQLite және YAML файлдарын жасап, жергілікті дерекқорларды өңдеңіз, Python 3.15.3 қолданыңыз, файл белгішелері біріздендірілді, iOS 26 жүйесінде MiniApp ойнатқыш жолағы қайтарылды."
+            },
+            "fil": {
+              "title": "Mga file, Terminal at MiniApp",
+              "detail": "Gumawa ng SQLite at YAML, mag-edit ng lokal na database at gamitin ang Python 3.15.3, na may pare-parehong icon sa mga menu ng file at muling pagpapakita ng player bar ng MiniApp sa iOS 26."
+            },
+            "az": {
+              "title": "Fayllar, terminal və MiniApp",
+              "detail": "SQLite və YAML faylları yaradın, yerli bazaları redaktə edin və Python 3.15.3 işlədin, fayl nişanları uyğunlaşdırılıb, iOS 26-da MiniApp pleyer paneli geri qayıdıb."
+            },
+            "uz": {
+              "title": "Fayllar, terminal va MiniApp",
+              "detail": "SQLite va YAML fayllarini yarating, mahalliy bazalarni tahrirlang va Python 3.15.3 ni ishlating, fayl belgilari birxillashtirildi va iOS 26 da MiniApp pleyer paneli qaytdi."
+            },
+            "ky": {
+              "title": "Файлдар, терминал жана MiniApp",
+              "detail": "Python 3.15.3, SQLite/YAML түзүү, түзмөктө база түзөтүү, бирдей файл белгилери бар, iOS 26да MiniApp ойнотуу тилкеси кайтты."
+            },
+            "cs": {
+              "title": "Soubory, Terminál a MiniApp",
+              "detail": "Přibyl Python 3.15.3, tvorba souborů SQLite a YAML, úpravy místních DB i jednotné ikony, v iOS 26 je zpět lišta přehrávače."
+            },
+            "ro": {
+              "title": "Fișiere, Terminal și MiniApp",
+              "detail": "Creezi SQLite/YAML, editezi baze locale, ai Python 3.15.3, pictograme unitare și din nou bara de redare MiniApp pe iOS 26."
+            },
+            "sk": {
+              "title": "Súbory, Terminál a MiniApp",
+              "detail": "Python 3.15.3, tvorba súborov SQLite a YAML, úpravy lokálnych DB, zladené ikony a v iOS 26 opäť lišta prehrávača v MiniApp."
+            },
+            "km": {
+              "title": "ឯកសារ Terminal និង MiniApp",
+              "detail": "បង្កើតឯកសារ SQLite/YAML កែ DB លើឧបករណ៍ ប្រើ Python 3.15.3 និងរូបតំណាងសកម្មភាពឯកសារស៊ីគ្នា ឯរបារចាក់ MiniApp មានវិញលើ iOS 26។"
+            },
+            "hy": {
+              "title": "Ֆայլեր, տերմինալ և MiniApp-եր",
+              "detail": "Python 3.15.3, SQLite/YAML-ի ստեղծում, բազաների խմբագրում, միաոճ պատկերակներ, iOS 26-ում՝ կրկին MiniApp-ի նվագարկման գոտի։"
+            },
+            "el": {
+              "title": "Αρχεία, Τερματικό και MiniApps",
+              "detail": "Python 3.15.3, νέα αρχεία SQLite/YAML, αλλαγές σε τοπικές βάσεις, ενιαία εικονίδια και ξανά χειριστήρια MiniApp στο iOS 26."
+            },
+            "hu": {
+              "title": "Fájlok, Terminál és MiniAppok",
+              "detail": "Új SQLite- és YAML-fájlok, helyi adatbázis-szerkesztés, Python 3.15.3, egységes ikonok, iOS 26-on újra MiniApp-lejátszósáv."
+            },
+            "fi": {
+              "title": "Tiedostot, Pääte ja MiniAppit",
+              "detail": "Luo SQLite- ja YAML-tiedostoja ja muokkaa tietokantoja – mukana Python 3.15.3 ja iOS 26:ssa taas MiniAppien toistopalkit."
+            },
+            "da": {
+              "title": "Terminal og Python 3.15.3",
+              "detail": "Opret SQLite- og YAML-filer, rediger lokale databaser, og brug Python 3.15.3 med ensartede handlingsikoner og afspillerlinjen tilbage i MiniApps på iOS 26."
             }
           },
           "websiteDetails": {
@@ -1017,7 +1492,32 @@
             "zh-Hant": "iPad 預覽檔案時會收起底欄，重新開啟表格和壓縮檔更快。終端機能補齊含空格的路徑，iOS 26 及以上的 MiniApp 恢復底部播放列。",
             "ja": "iPadのファイルプレビューではタブバーが隠れ、表や圧縮ファイルを開き直すのが速くなりました。ターミナルは空白を含むパスを補完し、iOS 26以降ではMiniAppの再生バーが復活します。",
             "ko": "iPad의 파일 미리보기에서 탭 막대가 숨겨지고 표와 압축 파일을 다시 열 때 더 빨라졌습니다. 터미널은 공백이 있는 경로를 자동 완성하며 iOS 26부터 MiniApp 재생 막대가 다시 표시됩니다.",
-            "ru": "На iPad предпросмотр скрывает панель вкладок, а таблицы и архивы повторно открываются быстрее. Терминал дополняет пути с пробелами, и с iOS 26 в MiniApp снова доступна нижняя панель плеера."
+            "ru": "На iPad предпросмотр скрывает панель вкладок, а таблицы и архивы повторно открываются быстрее. Терминал дополняет пути с пробелами, и с iOS 26 в MiniApp снова доступна нижняя панель плеера.",
+            "vi": "Bản này tích hợp Python 3.15.3. Trên iPad, bản xem trước tệp ẩn thanh tab, còn các bảng và tệp nén mở lại nhanh hơn. Terminal tự hoàn thành đường dẫn có dấu cách và thanh phát MiniApp xuất hiện trở lại từ iOS 26. Nút thêm trong Tệp tạo và mở ngay tệp SQLite hoặc YAML. Mục Truy vấn lưu thay đổi SQL vào cơ sở dữ liệu trong không gian làm việc trên thiết bị sau khi bạn xác nhận. Trong menu tệp và thư mục, Xóa nằm cuối danh sách và Ghim hoặc Bỏ ghim ở vị trí thứ ba trên hàng thao tác nếu menu hỗ trợ ghim. Sao chép dùng lại biểu tượng hai ô vuông ban đầu. Thư mục bên ngoài, Đóng gói thành MiniApp, Chia sẻ có mã hóa và Tạo mã QR có biểu tượng cùng kiểu. Trong thanh chọn nhiều tệp, biểu tượng Chia sẻ có cùng kích thước với các nút bên cạnh. Nút Tải lên luôn hiện khi đã cấu hình máy chủ và chỉ bật sau khi bạn chọn mục. Di chuyển và Tải lên dùng biểu tượng thư mục mới. Nén trong menu thư mục và Giải nén trong bản xem trước tệp nén dùng chung biểu tượng mới. Thao tác chuyển tệp Python và HTML thành MiniApp dùng biểu tượng đóng gói thư mục. Khi tập lệnh kết thúc, không gian làm việc cục bộ kiểm tra các thay đổi và giữ nguyên chỉ mục nếu danh sách tệp và siêu dữ liệu không đổi.",
+            "id": "Versi ini menyertakan Python 3.15.3. Di iPad, bilah tab disembunyikan saat melihat pratinjau file. Tabel dan arsip lebih cepat dibuka kembali. Terminal melengkapi jalur yang berisi spasi, dan bilah pemutar MiniApp kembali tersedia di iOS 26 atau lebih baru. Buat dan langsung buka file SQLite atau YAML dari menu tambah di File. Setelah dikonfirmasi, kueri dapat menyimpan perubahan SQL pada database di ruang kerja perangkat. Hapus berada paling bawah, sedangkan Sematkan atau Lepas Sematan berada di urutan ketiga bila tersedia. Ikon Salin kembali memakai dua persegi. Folder eksternal, pengemasan MiniApp, berbagi terenkripsi, dan kode QR memakai ikon yang seragam. Saat memilih file, ikon bagikan lebih besar dan unggah tetap terlihat jika server tersedia, tetapi baru aktif setelah ada pilihan. Pindahkan dan Unggah memakai ikon folder baru, Kompres dan Ekstrak memakai ikon yang sama, dan konversi Python atau HTML ke MiniApp memakai ikon pengemasan folder. Setelah skrip selesai, ruang kerja lokal memeriksa perubahan dan menggunakan kembali indeks jika daftar dan metadata berkas tetap sama.",
+            "it": "Questa versione include Python 3.15.3. Su iPad l’anteprima dei file nasconde la barra dei pannelli. Tabelle e archivi si riaprono più rapidamente. Il Terminale completa i percorsi con spazi e, da iOS 26, nelle MiniApp torna la barra di riproduzione. Il menu di aggiunta in File crea e apre subito file SQLite o YAML. Dopo la conferma, le query possono salvare modifiche SQL nei database dell’area di lavoro sul dispositivo. Nei menu di file e cartelle, Elimina è in fondo e il comando per fissare o rimuovere dall’alto è al terzo posto, se disponibile. Copia torna ai due quadrati e le icone di cartelle esterne, pacchetti MiniApp, condivisione cifrata e codici QR sono uniformi. Durante la selezione, l’icona di condivisione è più grande e, se hai configurato un server, il caricamento resta visibile e si attiva quando scegli i file. Spostamento e caricamento hanno nuove icone, compressione ed estrazione condividono la stessa icona e la conversione di file Python e HTML in MiniApp usa quella dei pacchetti. Al termine dello script, l’area di lavoro locale verifica le modifiche e riutilizza l’indice se l’elenco dei file e i relativi metadati sono invariati.",
+            "th": "เวอร์ชันนี้มาพร้อม Python 3.15.3 บน iPad แถบแท็บจะซ่อนเมื่อดูตัวอย่างไฟล์ และเปิดตารางกับไฟล์บีบอัดซ้ำได้เร็วขึ้น เทอร์มินัลเติมเส้นทางที่มีช่องว่างได้ และแถบควบคุมการเล่นกลับมาใน MiniApp บน iOS 26 ขึ้นไป เมนูเพิ่มในไฟล์สร้างและเปิดไฟล์ SQLite หรือ YAML ได้ทันที หลังยืนยันแล้วบันทึกการเปลี่ยนแปลง SQL ในฐานข้อมูลของพื้นที่ทำงานบนอุปกรณ์ได้ เมนูไฟล์และโฟลเดอร์วางปุ่มลบไว้ท้ายสุด และปุ่มปักหมุดหรือเลิกปักหมุดไว้ลำดับที่สามเมื่อใช้งานได้ ปุ่มคัดลอกกลับมาใช้รูปสี่เหลี่ยมสองอัน ไอคอนโฟลเดอร์ภายนอก การสร้างแพ็กเกจ MiniApp การแชร์แบบเข้ารหัส และการสร้างคิวอาร์โค้ดใช้รูปแบบเดียวกัน ขณะเลือกไฟล์ ไอคอนแชร์ใหญ่ขึ้น เมื่อตั้งค่าเซิร์ฟเวอร์แล้วปุ่มอัปโหลดจะยังแสดงอยู่และเปิดใช้เมื่อเลือกรายการ ปุ่มย้ายและอัปโหลดใช้ไอคอนโฟลเดอร์ใหม่ ปุ่มบีบอัดและแตกไฟล์ใช้ไอคอนเดียวกัน ส่วนการแปลงไฟล์ Python หรือ HTML เป็น MiniApp ใช้ไอคอนแพ็กโฟลเดอร์ เมื่อสคริปต์ทำงานเสร็จ พื้นที่ทำงานในเครื่องจะตรวจหาการเปลี่ยนแปลงและใช้ดัชนีเดิมหากรายการไฟล์และข้อมูลกำกับไม่เปลี่ยนแปลง",
+            "pl": "Ta wersja zawiera Pythona 3.15.3. Na iPadzie podgląd plików ukrywa pasek kart. Tabele i archiwa otwierają się ponownie szybciej. Terminal uzupełnia ścieżki ze spacjami, a w iOS 26 i nowszych wersjach w MiniApp znów widać pasek odtwarzania. W Plikach możesz utworzyć i od razu otworzyć plik SQLite lub YAML. Po potwierdzeniu możesz zapisywać zmiany SQL w bazach danych obszaru roboczego na urządzeniu. W menu plików i folderów polecenie Usuń jest na końcu, a Przypnij lub Odepnij na trzeciej pozycji, jeśli jest dostępne. Przywrócono ikonę dwóch kwadratów dla polecenia Kopiuj i ujednolicono ikony folderów zewnętrznych, pakowania MiniApp, szyfrowanego udostępniania i kodów QR. Po zaznaczeniu plików ikona udostępniania jest większa. Przy skonfigurowanym serwerze przycisk wysyłania jest stale widoczny, a aktywuje się po zaznaczeniu elementów. Przenoszenie i wysyłanie mają nowe ikony folderów, kompresja i rozpakowywanie wspólną ikonę, a zamiana plików Pythona i HTML na MiniApp używa ikony pakowania folderu. Po zakończeniu skryptu lokalny obszar roboczy sprawdza zmiany i zachowuje indeks, jeśli lista plików i ich metadane się nie zmieniły.",
+            "tr": "Bu sürümde Python 3.15.3 bulunur. iPad’de dosya önizlemesi sekme çubuğunu gizler. Tablolar ve arşivler daha hızlı yeniden açılır. Terminal boşluk içeren yolları tamamlar. iOS 26 ve sonraki sürümlerde MiniApp oynatma çubuğu geri geldi. Dosyalar’da SQLite ve YAML dosyalarını oluşturup hemen açabilir, aygıttaki çalışma alanının veritabanlarına SQL değişikliklerini onayladıktan sonra kaydedebilirsiniz. Dosya ve klasör menülerinde Sil sonda, Sabitle veya Sabitlemeyi Kaldır varsa üçüncü sıradadır. Kopyala için iki kareli simge geri geldi. Harici klasörler, MiniApp olarak paketleme, şifreli paylaşım ve QR kodu oluşturma simgeleri uyumlu hâle getirildi. Seçim sırasında paylaşma simgesi daha büyüktür. Sunucu ayarlandıysa yükleme düğmesi görünür kalır ve seçim yaptığınızda etkinleşir. Taşıma ve yüklemede yeni klasör simgeleri, sıkıştırma ve ayıklamada ortak bir simge, Python ve HTML dosyalarını MiniApp’e dönüştürürken paketleme simgesi kullanılır. Betik sona erdiğinde yerel çalışma alanı değişiklikleri denetler ve dosya listesi ile üst veriler aynıysa dizini yeniden kullanır.",
+            "uk": "Ця версія містить Python 3.15.3. На iPad під час перегляду файлів панель вкладок ховається, таблиці й архіви повторно відкриваються швидше. Термінал доповнює шляхи з пробілами. В iOS 26 і новіших версіях у MiniApp знову є панель відтворення. У Файлах можна створити й одразу відкрити файл SQLite або YAML. Після підтвердження можна зберігати зміни SQL у базах даних локального робочого простору. Видалення завжди в кінці меню файла або папки, а закріплення або відкріплення, якщо доступне, на третьому місці. Для копіювання повернено значок із двох квадратів. Узгоджено значки зовнішніх папок, пакування MiniApp, зашифрованого поширення й створення QR-коду. У режимі вибору значок поширення більший. Якщо налаштовано сервер, кнопка вивантаження завжди видима й стає активною після вибору файлів. Переміщення й вивантаження мають нові значки папок, стискання й розпакування мають спільний значок, а перетворення Python і HTML на MiniApp позначено значком пакування папки. Після завершення скрипту локальна робоча область перевіряє зміни та зберігає індекс, якщо список файлів і їхні метадані не змінилися.",
+            "nl": "Deze versie bevat Python 3.15.3. Op de iPad verdwijnt de tabbladbalk in bestandsvoorvertoningen en openen tabellen en archieven sneller als je ze opnieuw bekijkt. De terminal vult paden met spaties aan. Vanaf iOS 26 zie je in MiniApps weer de afspeelbalk. In Bestanden kun je een SQLite- of YAML-bestand maken en direct openen. Na bevestiging kun je SQL-wijzigingen in databases in je lokale werkruimte bewaren. In bestands- en mapmenu’s staat Verwijder onderaan en Vastzetten of Losmaken waar beschikbaar op de derde plaats. Kopieer heeft weer twee vierkantjes. De symbolen voor externe mappen, MiniApps inpakken, versleuteld delen en QR-codes maken passen bij elkaar. Bij het selecteren van bestanden is het deelsymbool groter. Als er een server is ingesteld, blijft de uploadknop zichtbaar en wordt deze actief bij een selectie. Verplaatsen en uploaden hebben nieuwe mapsymbolen. Comprimeren en uitpakken delen een symbool. Bij het omzetten van Python- en HTML-bestanden naar een MiniApp zie je het symbool voor het inpakken van een map. Na afloop van een script controleert de lokale werkruimte wat er is veranderd en hergebruikt de index als de bestandslijst en de metagegevens ongewijzigd zijn.",
+            "sv": "Versionen innehåller Python 3.15.3. På iPad döljs flikfältet när du förhandsvisar filer. Tabeller och arkiv öppnas snabbare andra gången. Terminal fyller i sökvägar med mellanslag och i iOS 26 eller senare är uppspelningsfältet tillbaka i MiniApp. I Filer kan du skapa en SQLite- eller YAML-fil och öppna den direkt. När du har bekräftat kan du spara SQL-ändringar i databaser i den lokala arbetsytan. I menyerna för filer och mappar ligger Radera sist och Fäst eller Lossa på tredje plats när det är tillgängligt. Kopiera har återfått symbolen med två fyrkanter. Externa mappar, paketering av MiniApp, krypterad delning och QR-koder har enhetliga symboler. När du markerar filer är delningssymbolen större. Om en server är inställd visas uppladdningsknappen hela tiden och blir aktiv när du markerar något. Flytt och uppladdning har nya mappsymboler. Komprimering och uppackning delar symbol. När Python- och HTML-filer görs om till MiniApp används symbolen för mappaketering. När skriptet är klart söker den lokala arbetsytan efter ändringar och behåller indexet om fillistan och filernas metadata är oförändrade.",
+            "ms": "Versi ini menyertakan Python 3.15.3. Pada iPad, bar tab disembunyikan semasa pratonton fail. Jadual dan arkib dibuka semula dengan lebih cepat. Terminal melengkapkan laluan yang mengandungi ruang. Bar main balik kembali dalam MiniApp pada iOS 26 dan lebih baharu. Dalam Fail, anda boleh mencipta dan terus membuka fail SQLite atau YAML. Selepas pengesahan, perubahan SQL boleh disimpan dalam pangkalan data ruang kerja pada peranti. Dalam menu fail dan folder, Padam diletakkan terakhir manakala Pin atau Nyahpin di tempat ketiga jika tersedia. Salin kembali menggunakan ikon dua petak. Ikon folder luaran, pembungkusan MiniApp, perkongsian disulitkan dan penjanaan kod QR kini seragam. Ikon perkongsian lebih besar semasa anda memilih fail. Jika pelayan telah disediakan, butang muat naik sentiasa kelihatan dan diaktifkan apabila anda memilih item. Alih dan Muat Naik menggunakan ikon folder baharu. Pemampatan dan pengekstrakan menggunakan ikon yang sama. Penukaran fail Python dan HTML kepada MiniApp menggunakan ikon pembungkusan folder. Selepas skrip tamat, ruang kerja setempat menyemak perubahan dan menggunakan semula indeks jika senarai fail dan metadata tidak berubah.",
+            "hi": "Python 3.15.3 शामिल है। iPad पर प्रीव्यू में टैब बार छिप जाता है। टेबल और आर्काइव दोबारा जल्दी खुलते हैं। टर्मिनल में स्पेस वाले पाथ पूरे कर सकते हैं। iOS 26 में MiniApp का प्लेयर बार फिर दिखता है। नई SQLite या YAML फ़ाइल बनते ही खुलती है और पुष्टि के बाद स्थानीय डेटाबेस में SQL बदलाव सेव कर सकते हैं। फ़ाइल मेन्यू में हटाने का विकल्प आख़िर में है। आइकन अब एक जैसे हैं और सर्वर सेट होने पर अपलोड दिखता है, लेकिन चयन के बाद ही काम करता है। स्क्रिप्ट खत्म होने पर स्थानीय कार्यक्षेत्र बदलावों की जाँच करता है और फ़ाइलों की सूची और मेटाडेटा में बदलाव न होने पर उसी इंडेक्स का इस्तेमाल करता है।",
+            "kk": "Python 3.15.3 қамтылған. iPad құрылғысында файлды қарағанда қойынды жолағы жасырылады. Кестелер мен архивтер тезірек ашылады. Терминал бос орны бар жолдарды толықтырады. iOS 26 жүйесінде MiniApp ойнатқыш жолағы қайта көрсетіледі. Жаңа SQLite және YAML файлдары бірден ашылады, ал жергілікті дерекқордағы SQL өзгерістері расталғаннан кейін сақталады. Мәзірдегі жою әрекеті соңына көшіп, белгішелер біріздендірілді. Сервер бапталса, жүктеп салу түймесі көрінеді де, файл таңдалғанда іске қосылады. Скрипт аяқталғанда жергілікті жұмыс кеңістігі өзгерістерді тексеріп, файлдар тізімі мен метадеректер өзгермесе, бұрынғы индексті пайдаланады.",
+            "fil": "Kasama ang Python 3.15.3. Nakatago ang tab bar sa preview sa iPad. Mas mabilis buksang muli ang mga table at archive. Nakukumpleto sa Terminal ang mga path na may espasyo. Bumalik ang player bar ng MiniApp sa iOS 26. Bumubukas agad ang mga bagong SQLite at YAML file at puwede nang mag-save ng mga pagbabago sa SQL sa lokal na database pagkatapos kumpirmahin. Nasa dulo na ng menu ang pagbura at mas pare-pareho ang mga icon. Kapag may server, makikita ang pag-upload at magagamit ito pagkapili ng mga file. Pagkatapos tumakbo ng script, sinusuri ng lokal na workspace kung may mga pagbabago at ginagamit muli ang index kung pareho pa rin ang listahan at metadata ng mga file.",
+            "az": "Python 3.15.3 daxildir. iPad-də fayla önbaxış zamanı vərəq paneli gizlənir. Cədvəllər və arxivlər təkrar daha tez açılır. Terminal boşluq olan yolları tamamlayır. iOS 26-da MiniApp pleyer paneli yenidən görünür. Yeni SQLite və YAML faylları dərhal açılır. Təsdiqdən sonra yerli verilənlər bazasında SQL dəyişikliklərini saxlamaq olur. Silmə əməliyyatı menyunun sonuna keçirilib, nişanlar uyğunlaşdırılıb. Server qurulduqda yükləmə düyməsi görünür və seçimdən sonra aktivləşir. Skript bitdikdə yerli iş sahəsi dəyişiklikləri yoxlayır və fayl siyahısı ilə metaverilənlər dəyişməyibsə, mövcud indeksdən istifadə edir.",
+            "uz": "Python 3.15.3 kiritildi. iPad da faylni oldindan koʻrishda varaqlar paneli yashiriladi. Jadvallar va arxivlar qayta ochilganda tezroq yuklanadi. Terminal boʻsh joyli yoʻllarni toʻldiradi. iOS 26 da MiniApp pleyer paneli qaytdi. Yangi SQLite va YAML fayllari darhol ochiladi, mahalliy bazadagi SQL oʻzgarishlarini tasdiqlab saqlash mumkin. Oʻchirish amali menyu oxiriga oʻtdi, belgilar birxillashtirildi. Server sozlangan boʻlsa, yuklash tugmasi koʻrinadi va fayl tanlanganda faollashadi. Skript tugagach, mahalliy ish maydoni oʻzgarishlarni tekshiradi va fayllar roʻyxati hamda metamaʼlumotlar oʻzgarmagan boʻlsa, mavjud indeksdan foydalanadi.",
+            "ky": "Бул чыгарылышта Python 3.15.3 бар. iPad түзмөгүндө файлды алдын ала көргөндө өтмөктөр тилкеси жашырылат, жадыбалдар менен архивдер кайра тезирээк ачылат. Терминал боштук камтылган жолдорду автоматтык түрдө толуктайт. iOS 26 жана андан кийинки версияларда MiniApp колдонмолорунда ойноткучтун тилкеси кайрадан көрүнөт. «Файлдар» бөлүмүндөгү кошуу панелинен SQLite же YAML файлын түзсөңүз, ал дароо ачылат. «Сурам» бөлүмүндө түзмөктөгү жумуш мейкиндигинин маалымат базаларына SQL аркылуу киргизилген өзгөртүүлөрдү ырастап, сактай аласыз. Файлдардын жана папкалардын менюларында «Өчүрүү» эң аягында турат. Кадоо мүмкүнчүлүгү бар менюларда «Кадоо» же «Кадоодон чыгаруу» үчүнчү орунда турат. «Көчүрүү» үчүн мурдагыдай эле эки чарчыдан турган сүрөтчө колдонулат. «Тышкы папкалар», «MiniApp катары таңгактоо», «Шифрлеп бөлүшүү» жана «QR код түзүү» аракеттеринин менюдагы сүрөтчөлөрү бири-бирине шайкеш келтирилди. «Файлдар» бөлүмүнүн тандоо тилкесиндеги «Бөлүшүү» сүрөтчөсү жанындагы сүрөтчөлөрдүн өлчөмүнө чейин чоңойтулду. Сервер жөндөлгөн болсо, тандоо режиминде «Жүктөп берүү» баскычы дайыма көрүнүп турат, бирок файл же папка тандалмайынча жигерсиз болот. «Жылдыруу» жана «Жүктөп берүү» үчүн жаңы папка сүрөтчөлөрү колдонулат. Папканын менюсундагы «Кысуу» менен архивди алдын ала көрүү терезесиндеги «Чыгарып алуу» аракеттерине бирдей жаңы сүрөтчө берилди. Python жана HTML файлдары үчүн «MiniApp колдонмосуна айландыруу» аракети папканы таңгактоо сүрөтчөсү менен белгиленет. Скрипт аяктаганда жергиликтүү иш мейкиндиги өзгөрүүлөрдү текшерип, файлдардын тизмеси менен метадайындар өзгөрбөсө, мурунку индексти колдонот.",
+            "cs": "Tato verze obsahuje Python 3.15.3. Na iPadu se při náhledu souborů skryje lišta karet a tabulky i archivy se znovu otevírají rychleji. Terminál doplňuje cesty s mezerami a v iOS 26 a novějších verzích se v aplikacích MiniApp opět zobrazuje lišta přehrávače. Na panelu pro přidávání v Souborech můžete vytvořit soubor SQLite nebo YAML, který se hned otevře. V části Dotaz můžete po potvrzení uložit změny provedené pomocí SQL do databází v pracovním prostoru na zařízení. V nabídkách souborů a složek je volba Smazat na konci. Pokud je dostupné připínání, je volba Připnout nebo Odepnout na třetím místě. Volba Kopírovat má opět původní ikonu dvou čtverců a volby Externí složky, Zabalit jako MiniApp, Šifrované sdílení a Vygenerovat QR kód mají v nabídkách sjednocené ikony. Na nástrojové liště v režimu výběru v Souborech je zvětšená ikona Sdílet stejně velká jako sousední ikony. Pokud máte nastavený server, volba Nahrát zůstává v režimu výběru viditelná a aktivuje se až po výběru položek. Volby Přesunout a Nahrát mají nové ikony složek. Volba Komprimovat v nabídkách složek a volba Rozbalit v náhledech archivů mají stejnou novou ikonu. Volba Převést na MiniApp používá u skriptů v Pythonu a souborů HTML ikonu pro zabalení složky. Po skončení skriptu místní pracovní prostor zkontroluje změny a ponechá stávající index, pokud se seznam souborů ani jejich metadata nezměnily.",
+            "ro": "Această versiune include Python 3.15.3. Pe iPad, bara de file se ascunde când previzualizezi fișiere, iar tabelele și arhivele se redeschid mai rapid. Terminalul completează căile care conțin spații, iar pe iOS 26 și versiunile ulterioare, MiniApp-urile afișează din nou bara de redare. Din panoul de adăugare din Fișiere poți crea fișiere SQLite sau YAML, care se deschid imediat. După confirmare, poți salva din Interogare modificările SQL în bazele de date din spațiul de lucru de pe dispozitiv. În meniurile fișierelor și dosarelor, Șterge apare la final, iar Fixează sau Desprinde ocupă a treia poziție acolo unde este disponibilă fixarea. Copiază folosește pictograma originală cu două pătrate, iar Dosare externe, Împachetează ca MiniApp, Partajare criptată și Generează cod QR au pictograme în același stil. În bara de instrumente pentru selecție din Fișiere, pictograma Partajează a fost mărită pentru a se potrivi cu cele alăturate. În modul de selecție din Fișiere, dacă ai configurat un server, opțiunea Încarcă rămâne vizibilă, dar este dezactivată până când selectezi elemente. Mută și Încarcă folosesc noile pictograme de dosar. Opțiunile Comprimă din meniurile dosarelor și Extrage din previzualizarea arhivelor folosesc aceeași pictogramă nouă. Pentru fișierele Python și HTML, Convertește în MiniApp folosește pictograma de împachetare a dosarelor. La încheierea scriptului, spațiul de lucru local verifică modificările și păstrează indexul dacă lista fișierelor și metadatele lor nu s-au schimbat.",
+            "sk": "Toto vydanie obsahuje Python 3.15.3. Na iPade sa pri náhľade súborov skryje lišta s kartami a tabuľky aj archívy sa pri opätovnom otvorení načítajú rýchlejšie. Terminál dopĺňa aj cesty s medzerami a v aplikáciách MiniApp sa v iOS 26 a novších verziách opäť zobrazuje lišta prehrávača. Cez panel na pridávanie súborov v časti Súbory môžete vytvoriť súbor SQLite alebo YAML, ktorý sa hneď otvorí. V časti Dopyt môžete po potvrdení uložiť zmeny vykonané cez SQL do databáz v pracovnom priestore na zariadení. V menu súborov a priečinkov je možnosť Vymazať na konci. Ak je dostupné pripínanie, na treťom mieste je Pripnúť alebo Odopnúť. Akcia Kopírovať má pôvodnú ikonu s dvoma štvorcami. Ikony akcií Externé priečinky, Zabaliť ako MiniApp, Šifrované zdieľanie a Vygenerovať QR kód sú zladené s ostatnými ikonami v menu. Na paneli nástrojov v režime výberu v časti Súbory má zväčšená ikona Zdieľať rovnakú veľkosť ako susedné ikony. Ak máte nastavený server, v režime výberu sa vždy zobrazuje aj možnosť Nahrať. Aktivuje sa až po výbere aspoň jednej položky. Akcie Presunúť a Nahrať majú nové ikony priečinkov. Akcie Komprimovať v menu priečinkov a Rozbaliť v náhľadoch archívov majú rovnakú novú ikonu. Pri súboroch Pythonu a HTML používa akcia Previesť na MiniApp rovnakú ikonu ako pri balení priečinkov. Po skončení skriptu lokálny pracovný priestor skontroluje zmeny a zachová index, ak sa zoznam súborov ani ich metaúdaje nezmenili.",
+            "km": "កំណែនេះរួមបញ្ចូល Python 3.15.3។ លើ iPad របារផ្ទាំងត្រូវបានលាក់ពេលមើលឯកសារជាមុន ហើយការបើកតារាង និងឯកសារបណ្ណសារឡើងវិញលឿនជាងមុន។ Terminal បំពេញផ្លូវឯកសារដែលមានតួអក្សរដកឃ្លាដោយស្វ័យប្រវត្តិ ហើយលើ iOS 26 ឡើងទៅ MiniApp បង្ហាញរបារបញ្ជាការចាក់ម្ដងទៀត។ ផ្ទាំងបន្ថែមក្នុងផ្នែកឯកសារអាចបង្កើតឯកសារ SQLite ឬ YAML ហើយបើកឯកសារថ្មីភ្លាមៗ។ បន្ទាប់ពីអ្នកបញ្ជាក់ ផ្ទាំងសំណួរ SQL អាចរក្សាទុកការកែប្រែក្នុងមូលដ្ឋានទិន្នន័យនៅកន្លែងធ្វើការលើឧបករណ៍។ ក្នុងម៉ឺនុយឯកសារ និងថត មុខងារលុបស្ថិតនៅចុងក្រោយ ហើយមុខងារខ្ទាស់ ឬដោះខ្ទាស់ស្ថិតនៅលំដាប់ទី 3 បើអាចខ្ទាស់បាន។ មុខងារចម្លងប្រើរូបតំណាងការ៉េពីរដូចដើម។ មុខងារថតខាងក្រៅ វេចខ្ចប់ជា MiniApp ចែករំលែកដោយអ៊ិនគ្រីប និងបង្កើតកូដ QR ប្រើរូបតំណាងដូចគ្នានឹងរូបក្នុងម៉ឺនុយ។ ក្នុងរបារឧបករណ៍ពេលជ្រើសឯកសារ រូបតំណាងចែករំលែកមានទំហំធំជាងមុន ដើម្បីឱ្យស្មើនឹងរូបតំណាងនៅក្បែរ។ ពេលជ្រើសឯកសារ បើបានកំណត់ម៉ាស៊ីនមេរួច មុខងារផ្ទុកឡើងនៅតែបង្ហាញ ប៉ុន្តែមិនអាចប្រើបានរហូតដល់អ្នកជ្រើសធាតុ។ មុខងារផ្លាស់ទី និងផ្ទុកឡើងប្រើរូបតំណាងថតថ្មី។ មុខងារបង្ហាប់ក្នុងម៉ឺនុយថត និងមុខងារពន្លាក្នុងផ្ទាំងមើលបណ្ណសារជាមុន ប្រើរូបតំណាងថ្មីដូចគ្នា។ មុខងារបម្លែងជា MiniApp សម្រាប់ឯកសារ Python និង HTML ប្រើរូបតំណាងវេចខ្ចប់ថត។ ពេលស្គ្រីបបញ្ចប់ កន្លែងធ្វើការក្នុងឧបករណ៍ពិនិត្យមើលការផ្លាស់ប្ដូរ ហើយប្រើសន្ទស្សន៍ដដែល ប្រសិនបើបញ្ជីឯកសារ និងទិន្នន័យមេតាមិនបានផ្លាស់ប្ដូរ។",
+            "hy": "Այս թողարկումը ներառում է Python 3.15.3-ը։ iPad-ում ֆայլերը նախադիտելիս ներդիրների գոտին թաքնվում է, իսկ աղյուսակներն ու արխիվներն ավելի արագ են վերաբացվում։ Տերմինալն ինքնալրացնում է բացատներ պարունակող ուղիները, իսկ iOS 26-ում և ավելի նոր տարբերակներում MiniApp-երում կրկին երևում է նվագարկման գոտին։ «Ֆայլեր» բաժնի ավելացման վահանակում կարող եք ստեղծել SQLite կամ YAML ֆայլ, որն անմիջապես բացվում է։ «Հարցում» բաժնում հաստատումից հետո կարող եք պահել սարքի աշխատանքային տարածքում գտնվող տվյալների բազաներում SQL-ով կատարված փոփոխությունները։ Ֆայլերի և պանակների ընտրացանկերում «Ջնջել» հրամանը վերջինն է։ Այնտեղ, որտեղ հնարավոր է ամրացնել տարրերը, «Ամրացնել» կամ «Հանել ամրացումը» հրամանը երրորդն է։ «Պատճենել» հրամանն ունի երկու քառակուսի պատկերող սկզբնական պատկերակը, իսկ «Արտաքին պանակներ», «Փաթեթավորել որպես MiniApp», «Կիսվել գաղտնագրմամբ» և «Ստեղծել QR կոդ» հրամանների պատկերակները համապատասխանում են ընտրացանկի ոճին։ «Ֆայլեր» բաժնի ընտրության գործիքագոտում «Կիսվել» պատկերակը մեծացվել է և այժմ նույն չափի է, ինչ հարևան գործողությունների պատկերակները։ Եթե սերվերը կարգավորված է, «Ֆայլեր» բաժնի ընտրության ռեժիմում «Վերբեռնել» հրամանը մնում է տեսանելի, բայց անգործուն է, մինչև տարրեր ընտրեք։ «Տեղափոխել» և «Վերբեռնել» հրամաններն ունեն պանակների նոր պատկերակներ։ Պանակների ընտրացանկերի «Սեղմել» և արխիվների նախադիտման «Ապասեղմել» հրամաններն ունեն նույն նոր պատկերակը, իսկ Python և HTML ֆայլերի «Վերածել MiniApp-ի» հրամանն օգտագործում է պանակի փաթեթավորման պատկերակը։ Սկրիպտի ավարտից հետո տեղային աշխատանքային տարածքը ստուգում է փոփոխությունները և պահպանում ցուցիչը, եթե ֆայլերի ցանկն ու մետատվյալները չեն փոխվել։",
+            "el": "Η έκδοση περιλαμβάνει την Python 3.15.3. Στο iPad, η γραμμή καρτελών κρύβεται στην προεπισκόπηση αρχείων και χρειάζεται λιγότερος χρόνος για να ανοίξεις ξανά πίνακες και συμπιεσμένα αρχεία. Το Τερματικό συμπληρώνει διαδρομές που περιέχουν κενά, ενώ στο iOS 26 και σε νεότερες εκδόσεις τα MiniApps εμφανίζουν ξανά τη γραμμή αναπαραγωγής. Στα «Αρχεία», από το πλαίσιο προσθήκης μπορείς να δημιουργήσεις ένα αρχείο SQLite ή YAML, το οποίο ανοίγει αμέσως. Με την επιλογή «Ερώτημα» μπορείς, μετά από επιβεβαίωση, να αποθηκεύσεις αλλαγές SQL σε βάσεις δεδομένων στον χώρο εργασίας της συσκευής. Στα μενού αρχείων και φακέλων, η «Διαγραφή» εμφανίζεται τελευταία και, όπου υποστηρίζεται το καρφίτσωμα, η τρίτη επιλογή είναι «Καρφίτσωμα» ή «Ξεκαρφίτσωμα». Η «Αντιγραφή» χρησιμοποιεί το αρχικό εικονίδιο με τα δύο τετράγωνα, ενώ οι επιλογές «Εξωτερικοί φάκελοι», «Δημιουργία πακέτου MiniApp», «Κρυπτογραφημένη κοινή χρήση» και «Δημιουργία κωδικού QR» έχουν πλέον ομοιόμορφα εικονίδια στα μενού. Στη γραμμή εργαλείων επιλογής των «Αρχείων», το εικονίδιο κοινής χρήσης μεγάλωσε ώστε να ταιριάζει με τα διπλανά εικονίδια. Στη λειτουργία επιλογής των «Αρχείων», η «Μεταφόρτωση» παραμένει ορατή αν έχει ρυθμιστεί διακομιστής και είναι ανενεργή μέχρι να επιλέξεις στοιχεία. Η «Μετακίνηση» και η «Μεταφόρτωση» χρησιμοποιούν νέα εικονίδια φακέλων. Η «Συμπίεση» στα μενού φακέλων και η «Αποσυμπίεση» στις προεπισκοπήσεις συμπιεσμένων αρχείων έχουν το ίδιο νέο εικονίδιο. Για αρχεία Python και HTML, η επιλογή «Μετατροπή σε MiniApp» χρησιμοποιεί το εικονίδιο δημιουργίας πακέτου από φάκελο. Όταν τελειώνει το σενάριο, ο τοπικός χώρος εργασίας ελέγχει για αλλαγές και διατηρεί το ευρετήριο αν η λίστα και τα μεταδεδομένα των αρχείων παραμένουν ίδια.",
+            "hu": "Ebben a kiadásban már a Python 3.15.3 fut. iPaden a fájlok előnézetében eltűnik a lapsáv, a táblák és az archívumok pedig gyorsabban nyílnak meg újra. A Terminál a szóközt tartalmazó elérési utakat is kiegészíti. Az iOS 26-os és újabb verzióin a MiniAppokban ismét megjelenik a lejátszósáv. A Fájlok nézet Hozzáadás paneljén SQLite- vagy YAML-fájlt hozhatsz létre. Az új fájl azonnal megnyílik. A Lekérdezés nézetben megerősítés után mentheted az SQL-módosításokat a készülék munkaterületén lévő adatbázisokba. A fájlok és mappák menüjében a Törlés az utolsó menüpont. Ahol elérhető a rögzítés, a Rögzítés vagy a Rögzítés feloldása a harmadik helyre került. A Másolást ismét az eredeti, két négyzetből álló ikon jelöli. A Külső mappák, a Csomagolás MiniAppként, a Titkosított megosztás és a QR-kód létrehozása egymáshoz illő menüikonokat kapott. A Fájlok kijelölési eszköztárán a Megosztás ikonját a szomszédos ikonok méretére nagyítottuk. Ha van beállított szerver, kijelölési módban a Feltöltés végig látható, de csak az első elem kijelölésekor válik aktívvá. Az Áthelyezés és a Feltöltés új mappaikonokat kapott. A mappák menüjében a Tömörítés és az archívumok előnézetében a Kibontás ugyanazt az új ikont kapta. A Python- és HTML-fájloknál az Átalakítás MiniAppá menüpontot ugyanaz az ikon jelöli, mint a mappák csomagolását. A szkript lefutása után a helyi munkaterület ellenőrzi a változásokat, és megtartja az indexet, ha a fájlok listája és metaadatai nem változtak.",
+            "fi": "Mukana on Python 3.15.3. iPadissa välilehtipalkki piilotetaan tiedostojen esikatselussa, ja taulukot ja arkistot avautuvat uudelleen nopeammin. Pääte täydentää myös välilyöntejä sisältävät polut. MiniAppien toistopalkki näkyy jälleen iOS 26:ssa ja uudemmissa versioissa. Tiedostot-näkymän lisäyspaneelissa voit luoda SQLite- tai YAML-tiedoston, joka avautuu heti. Kysely-näkymässä voit vahvistuksen jälkeen tallentaa SQL-muutokset laitteen työtilan tietokantoihin. Tiedostojen ja kansioiden valikoissa Poista on viimeisenä. Jos kohteen voi kiinnittää, valikon kolmas komento on Kiinnitä tai Poista kiinnitys. Kopioi-komennolla on alkuperäinen kahden neliön kuvake. Valikkokomentojen ”Ulkoiset kansiot”, ”Pakkaa MiniAppiksi”, ”Jaa salattuna” ja ”Luo QR-koodi” kuvakkeet on yhtenäistetty. Tiedostot-näkymän valintatilassa Jaa-kuvake on suurennettu samankokoiseksi kuin työkalurivin viereiset kuvakkeet. Kun palvelin on määritetty, Lähetä näkyy valintatilassa koko ajan, mutta se on käytettävissä vasta, kun olet valinnut kohteita. Siirrä- ja Lähetä-komennoilla on uudet kansiokuvakkeet. Kansiovalikon Pakkaa ja arkiston esikatselun Pura käyttävät samaa uutta kuvaketta. Python- ja HTML-tiedostojen Muunna MiniAppiksi -komennolla on sama kuvake kuin kansion pakkaustoiminnolla. Komentosarjan päätyttyä paikallinen työtila tarkistaa muutokset ja käyttää samaa hakemistoa, jos tiedostoluettelo ja metatiedot eivät ole muuttuneet.",
+            "da": "Denne version indeholder Python 3.15.3. På iPad skjules fanelinjen ved forhåndsvisning af filer, og det går hurtigere at genåbne tabeller og arkiver. Terminal fuldfører stier med mellemrum, og på iOS 26 og nyere viser MiniApps igen afspillerlinjen. I panelet til tilføjelse af filer i Filer kan du oprette SQLite- eller YAML-filer, som åbnes med det samme. Under Forespørgsel kan du efter bekræftelse gemme SQL-ændringer i databaser i enhedens arbejdsområde. I fil- og mappemenuerne står Slet sidst. Hvor det er muligt at fastgøre emner, står Fastgør eller Frigør som tredje menupunkt. Kopiér bruger det oprindelige ikon med to kvadrater, og Eksterne mapper, Pak som MiniApp, Krypteret deling og Generér QR-kode har fået ensartede menuikoner. Når du vælger emner i Filer, er ikonet for Del nu lige så stort som de andre ikoner på værktøjslinjen. Hvis du har konfigureret en server, vises Overfør altid i valgtilstand, men du kan først bruge knappen, når du har valgt mindst ét emne. Flyt og Overfør bruger de nye mappeikoner. Komprimer i mappemenuer og Pak ud i forhåndsvisninger af arkiver har fået samme nye ikon. Konverter til MiniApp bruger ikonet for pakning af mapper til både Python- og HTML-filer. Når scriptet er kørt færdigt, tjekker det lokale arbejdsområde, om der er ændringer, og beholder indekset, hvis fillisten og filernes metadata er uændrede."
           }
         },
         {
@@ -1062,6 +1562,106 @@
             "ru": {
               "title": "Git, FTP и языки",
               "detail": "Смотрите результаты обновления Git, ищите папки FTP и решайте конфликты имён, а фразы Siri и примеры в документации следуют языку приложения."
+            },
+            "vi": {
+              "title": "Git, FTP và 35 ngôn ngữ",
+              "detail": "Git khôi phục huy hiệu khi mở ứng dụng, hiển thị giờ commit, kết quả pull và biểu tượng thẻ mới, còn FTP cho phép tìm thư mục và xử lý tệp trùng tên."
+            },
+            "id": {
+              "title": "Git, FTP, dan 35 bahasa",
+              "detail": "Git memulihkan lencana saat aplikasi dibuka, menampilkan waktu commit, hasil pull dan ikon tag baru, sedangkan FTP mendukung pencarian folder dan penanganan nama duplikat."
+            },
+            "it": {
+              "title": "Git, FTP e 35 lingue",
+              "detail": "Git ripristina i badge all’avvio e mostra orari dei commit, risultati del pull e una nuova icona per i tag, mentre FTP consente di cercare cartelle e gestire i nomi duplicati."
+            },
+            "th": {
+              "title": "Git, FTP และ 35 ภาษา",
+              "detail": "Git คืนป้ายสถานะเมื่อเปิดแอป แสดงเวลาคอมมิต ผลการดึงข้อมูลและไอคอนแท็กใหม่ ส่วน FTP ค้นหาโฟลเดอร์และจัดการไฟล์ชื่อซ้ำได้"
+            },
+            "pl": {
+              "title": "Git, FTP i 35 języków",
+              "detail": "Git przywraca oznaczenia po otwarciu aplikacji, pokazuje czas commitów, wynik polecenia pull i nową ikonę tagów, a FTP pozwala wyszukiwać foldery i rozwiązywać konflikty nazw."
+            },
+            "tr": {
+              "title": "Git, FTP ve 35 dil",
+              "detail": "Git açılışta rozetleri geri getiriyor, commit saatlerini, pull sonucunu ve yeni etiket simgesini gösteriyor, FTP ise klasör aramayı ve ad çakışmalarını yönetmeyi destekliyor."
+            },
+            "uk": {
+              "title": "Git, FTP і 35 мов",
+              "detail": "Git відновлює позначки під час запуску, показує час комітів, результат pull і нову іконку тегів, а FTP підтримує пошук папок і розв’язання конфліктів назв."
+            },
+            "nl": {
+              "title": "Git, FTP en 35 talen",
+              "detail": "Git herstelt badges bij het openen en toont committijden, pull-resultaten en een nieuw tagpictogram, terwijl je met FTP mappen kunt zoeken en naamconflicten kunt oplossen."
+            },
+            "sv": {
+              "title": "Git, FTP och 35 språk",
+              "detail": "Git återställer märken vid start och visar tider för incheckningar, pull-resultat och en ny taggikon, och med FTP kan du söka efter mappar och hantera namnkonflikter."
+            },
+            "ms": {
+              "title": "Git, FTP dan 35 bahasa",
+              "detail": "Git memulihkan lencana semasa pelancaran dan memaparkan masa komit, hasil pull serta ikon tag baharu, manakala FTP menyokong carian folder dan penyelesaian konflik nama."
+            },
+            "hi": {
+              "title": "Git, FTP और 35 भाषाएँ",
+              "detail": "ऐप खोलने पर Git बैज वापस दिखते हैं, कमिट का समय, पुल के नतीजे और टैग का नया आइकन दिखता है और FTP में फ़ोल्डर खोजने और एक जैसे नाम सँभालने के विकल्प मिलते हैं।"
+            },
+            "kk": {
+              "title": "Git, FTP және 35 тіл",
+              "detail": "Git іске қосылғанда белгілерді қалпына келтіріп, коммит уақытын, pull нәтижесін және жаңа тег белгішесін көрсетеді, ал FTP қалта іздеуге және атау қайшылығын шешуге мүмкіндік береді."
+            },
+            "fil": {
+              "title": "Git, FTP at 35 wika",
+              "detail": "Bumabalik ang mga badge ng Git sa pagbukas, makikita ang oras ng commit, resulta ng pull at bagong icon ng mga tag, at puwede nang maghanap ng folder at ayusin ang magkaparehong pangalan sa FTP."
+            },
+            "az": {
+              "title": "Git, FTP və 35 dil",
+              "detail": "Git açılışda nişanları bərpa edir, kommit vaxtını, pull nəticəsini və yeni teq işarəsini göstərir, FTP isə qovluq axtarışını və ad ziddiyyətlərinin həllini dəstəkləyir."
+            },
+            "uz": {
+              "title": "Git, FTP va 35 ta til",
+              "detail": "Git ilova ochilganda belgilarni tiklaydi, kommit vaqti, pull natijasi va yangi teg belgisini koʻrsatadi, FTP orqali esa jild qidirish va bir xil nomlar muammosini hal qilish mumkin."
+            },
+            "ky": {
+              "title": "Git, FTP жана 35 тил",
+              "detail": "Git ачылганда белгилерди калыбына келтирип, коммиттин убактысын, pull жыйынтыгын жана жаңы тег сүрөтчөсүн көрсөтөт, ал эми FTP папка издеп, аттар дал келгенде чечим тандоого мүмкүндүк берет."
+            },
+            "cs": {
+              "title": "Git, FTP a 35 jazyků",
+              "detail": "Git po spuštění obnoví odznaky a ukáže časy commitů, výsledky příkazu pull i novou ikonu značek, zatímco na FTP můžete vyhledat složku a vyřešit kolize názvů."
+            },
+            "ro": {
+              "title": "Git, FTP și 35 de limbi",
+              "detail": "Git restabilește insignele la pornire și arată orele commiturilor, rezultatele pull și noua pictogramă de etichete, iar FTP permite căutarea dosarelor și rezolvarea conflictelor de nume."
+            },
+            "sk": {
+              "title": "Git, FTP a 35 jazykov",
+              "detail": "Git pri spustení obnoví odznaky, zobrazí časy commitov, výsledky príkazu pull a novú ikonu značiek, kým na FTP môžete vyhľadať priečinky a riešiť konflikty názvov."
+            },
+            "km": {
+              "title": "Git, FTP និង 35 ភាសា",
+              "detail": "Git ស្ដារសញ្ញាស្ថានភាពពេលបើកកម្មវិធី បង្ហាញពេលវេលា commit លទ្ធផល pull និងរូបតំណាងស្លាកថ្មី រីឯ FTP អាចស្វែងរកថត និងដោះស្រាយឈ្មោះស្ទួន។"
+            },
+            "hy": {
+              "title": "Git, FTP և 35 լեզու",
+              "detail": "Git-ը բացելիս վերականգնում է նշանները, ցույց է տալիս կոմիտների ժամը, pull-ի արդյունքը և պիտակների նոր պատկերակը, իսկ FTP-ն օգնում է գտնել պանակներ ու լուծել անունների բախումները։"
+            },
+            "el": {
+              "title": "Git, FTP και 35 γλώσσες",
+              "detail": "Το Git επαναφέρει τις ενδείξεις στην εκκίνηση και εμφανίζει ώρες commit, αποτελέσματα pull και νέο εικονίδιο ετικετών, ενώ το FTP υποστηρίζει αναζήτηση φακέλων και επίλυση διενέξεων ονομάτων."
+            },
+            "hu": {
+              "title": "Git, FTP és 35 nyelv",
+              "detail": "Indításkor visszatérnek a Git-jelvények, látható a commitok ideje, a pull eredménye és a címkék új ikonja, FTP-n pedig kereshetsz mappát és kezelheted a névütközéseket."
+            },
+            "fi": {
+              "title": "Git, FTP ja 35 kieltä",
+              "detail": "Git palauttaa merkit käynnistyksessä ja näyttää commitien ajat, pull-tulokset ja uuden tagikuvakkeen, ja FTP:ssä voit etsiä kansioita ja ratkaista nimiristiriitoja."
+            },
+            "da": {
+              "title": "Git, FTP og 35 sprog",
+              "detail": "Git gendanner mærker ved start og viser tidspunkter for commits, resultater af pull og et nyt ikon for tags, og med FTP kan du søge efter mapper og håndtere navnekonflikter."
             }
           },
           "websiteDetails": {
@@ -1074,7 +1674,32 @@
             "zh-Hant": "Git 拉取後能看到更新了多少提交和檔案。FTP 上傳遇到同名檔案時可保留兩份、略過或覆寫。Siri 詞句、圖表提示和文件範例使用 App 所選語言。",
             "ja": "Gitで取り込んだコミットとファイルの数が分かります。FTPでは同じ名前のファイルを両方残す、スキップする、置き換える、のいずれかを選べます。Siriのフレーズ、グラフのメッセージ、例はアプリの言語で表示します。",
             "ko": "Git 가져오기 후 갱신된 커밋과 파일 수를 표시합니다. FTP에서 같은 이름을 만나면 둘 다 보관하거나 건너뛰거나 바꿀 수 있습니다. Siri 구문, 차트 메시지 및 문서 예시는 앱 언어를 따릅니다.",
-            "ru": "Git показывает число обновлённых коммитов и файлов. При совпадении имён в FTP можно сохранить оба файла, пропустить или заменить. Фразы Siri, сообщения диаграмм и примеры используют язык приложения."
+            "ru": "Git показывает число обновлённых коммитов и файлов. При совпадении имён в FTP можно сохранить оба файла, пропустить или заменить. Фразы Siri, сообщения диаграмм и примеры используют язык приложения.",
+            "vi": "Giao diện nay hỗ trợ tiếng Việt, tiếng Indonesia, tiếng Ý, tiếng Thái, tiếng Ba Lan, tiếng Thổ Nhĩ Kỳ, tiếng Ukraina, tiếng Hà Lan, tiếng Thụy Điển, tiếng Mã Lai, tiếng Hindi, tiếng Kazakh, tiếng Filipino, tiếng Azerbaijan, tiếng Uzbek, tiếng Kyrgyz, tiếng Séc, tiếng Romania, tiếng Slovak, tiếng Khmer, tiếng Armenia, tiếng Hy Lạp, tiếng Hungary, tiếng Phần Lan và tiếng Đan Mạch. Với 25 ngôn ngữ này, tài liệu dành cho nhà phát triển được hiển thị bằng tiếng Anh. Sau khi pull, Git hiển thị số commit và số tệp đã cập nhật. Khi tải lên qua FTP gặp tệp trùng tên, bạn có thể giữ cả hai, bỏ qua hoặc ghi đè. Cụm từ Siri và thông báo biểu đồ theo ngôn ngữ ứng dụng. Mục Thẻ trong menu kho Git có biểu tượng nét viền mới. Khi bạn thiết lập phím tắt đồng bộ, hướng dẫn được sao chép vào bảng nhớ tạm bằng ngôn ngữ của ứng dụng. Huy hiệu Git được khôi phục khi mở lại ứng dụng. Giờ commit hiển thị theo định dạng địa phương.",
+            "id": "Antarmuka kini tersedia dalam bahasa Indonesia, Italia, Thai, Polandia, Vietnam, Turki, Ukraina, Belanda, Swedia, Melayu, Hindi, Kazakh, Filipino, Azerbaijan, Uzbek, Kirgiz, Ceko, Rumania, Slowakia, Khmer, Armenia, Yunani, Hungaria, Finlandia, dan Denmark. Dokumentasi pengembang untuk 25 bahasa ini tersedia dalam bahasa Inggris. Git menampilkan jumlah commit dan file yang diperbarui setelah pull serta ikon garis baru untuk Tag. Cari folder tujuan FTP dan pilih untuk menyimpan keduanya, melewati, atau mengganti file dengan nama yang sama. Frasa Siri dan pesan bagan mengikuti bahasa aplikasi. Saat Anda mengatur sinkronisasi pintasan, petunjuk disalin ke papan klip dalam bahasa app. Lencana Git muncul kembali saat aplikasi dibuka. Waktu commit mengikuti format lokal.",
+            "it": "L’interfaccia è ora disponibile anche in italiano, indonesiano, thailandese, polacco, vietnamita, turco, ucraino, olandese, svedese, malese, hindi, kazako, filippino, azero, uzbeko, kirghiso, ceco, rumeno, slovacco, khmer, armeno, greco, ungherese, finlandese e danese. Per queste lingue la documentazione per sviluppatori resta in inglese. Git mostra il numero di commit e file aggiornati dopo un pull e una nuova icona dei tag. In FTP puoi cercare la cartella di destinazione e, in caso di nomi uguali, conservare entrambi i file, saltare il file o sostituirlo. Le frasi di Siri e i messaggi dei grafici seguono la lingua dell’app. Quando configuri la sincronizzazione dei comandi rapidi, le istruzioni vengono copiate negli appunti nella lingua dell’app. All’apertura riappaiono i badge Git salvati. Gli orari dei commit seguono il formato locale.",
+            "th": "เพิ่มภาษาไทย อินโดนีเซีย อิตาลี โปแลนด์ เวียดนาม ตุรกี ยูเครน ดัตช์ สวีเดน มาเลย์ ฮินดี คาซัค ฟิลิปปินส์ อาเซอร์ไบจาน อุซเบก คีร์กีซ เช็ก โรมาเนีย สโลวัก เขมร อาร์เมเนีย กรีก ฮังการี ฟินแลนด์ และเดนมาร์ก โดยเอกสารสำหรับนักพัฒนาของทั้ง 25 ภาษาจะแสดงเป็นภาษาอังกฤษ Git แสดงจำนวนคอมมิตและไฟล์ที่อัปเดตหลังดึงข้อมูล พร้อมไอคอนแท็กแบบเส้นใหม่ ใน FTP คุณค้นหาโฟลเดอร์ปลายทางและเลือกเก็บทั้งสองไฟล์ ข้าม หรือแทนที่ไฟล์ที่ชื่อซ้ำกันได้ วลี Siri และข้อความในแผนภูมิจะใช้ภาษาของแอป เมื่อตั้งค่าการซิงค์คำสั่งลัด คำแนะนำที่คัดลอกไปยังคลิปบอร์ดจะใช้ภาษาของแอปด้วย ป้ายสถานะ Git ที่บันทึกไว้จะแสดงอีกครั้งเมื่อเปิดแอป เวลาคอมมิตจะแสดงตามรูปแบบท้องถิ่น",
+            "pl": "Interfejs jest teraz dostępny także po polsku, indonezyjsku, włosku, tajsku, wietnamsku, turecku, ukraińsku, niderlandzku, szwedzku, malajsku, w hindi, po kazachsku, filipińsku, azersku, uzbecku, kirgisku, czesku, rumuńsku, słowacku, khmersku, ormiańsku, grecku, węgiersku, fińsku i duńsku. Dokumentacja dla deweloperów w tych wersjach pozostaje po angielsku. Git pokazuje liczbę pobranych commitów i zmienionych plików oraz nową ikonę tagów. W FTP możesz wyszukać folder docelowy, a przy konflikcie nazw zachować oba pliki, pominąć plik albo go zastąpić. Frazy Siri i komunikaty wykresów są w języku aplikacji. Podczas konfigurowania synchronizacji skrótów instrukcje są kopiowane do schowka w języku aplikacji. Po ponownym otwarciu aplikacji pojawiają się zapisane oznaczenia Git. Czas commitów jest wyświetlany w formacie lokalnym.",
+            "tr": "Arayüze Türkçe, Ukraynaca, Felemenkçe, İsveççe, Malayca, Vietnamca, Endonezce, İtalyanca, Tayca, Lehçe, Hintçe, Kazakça, Filipince, Azerbaycanca, Özbekçe, Kırgızca, Çekçe, Romence, Slovakça, Kmerce, Ermenice, Yunanca, Macarca, Fince ve Danca eklendi. Bu dillerde geliştirici belgeleri İngilizce gösterilir. Git, çekme işleminden sonra kaç commit ve dosyanın güncellendiğini gösterir. Etiketler simgesi yenilendi. FTP’de hedef klasör arayabilir, aynı adlı dosyaların ikisini de tutabilir, dosyayı atlayabilir veya değiştirebilirsiniz. Siri ifadeleri, grafik iletileri ve örnekler uygulamanın dilini kullanır. Kestirme eşzamanlamasını ayarlarken panoya kopyalanan yönergeler de uygulamanın dilindedir. Kaydedilen Git rozetleri uygulama açıldığında geri gelir. Commit saatleri yerel biçimde gösterilir.",
+            "uk": "Додано українську, турецьку, нідерландську, шведську, малайську, в’єтнамську, індонезійську, італійську, тайську, польську, гінді, казахську, філіппінську, азербайджанську, узбецьку, киргизьку, чеську, румунську, словацьку, кхмерську, вірменську, грецьку, угорську, фінську й данську мови. Для цих мов документація розробника відображається англійською. Git показує кількість оновлених комітів і файлів після підтягування та новий контурний значок тегів. У FTP можна шукати цільову папку, залишити обидва однойменні файли, пропустити або замінити файл. Фрази Siri, повідомлення діаграм і приклади використовують мову програми. Під час налаштування синхронізації швидких команд інструкції копіюються в буфер обміну мовою програми. Під час повторного відкриття програми з’являються збережені позначки Git. Час комітів відображається в місцевому форматі.",
+            "nl": "De interface is nu ook beschikbaar in het Nederlands, Turks, Oekraïens, Zweeds, Maleis, Vietnamees, Indonesisch, Italiaans, Thais, Pools, Hindi, Kazachs, Filipijns, Azerbeidzjaans, Oezbeeks, Kirgizisch, Tsjechisch, Roemeens, Slowaaks, Khmer, Armeens, Grieks, Hongaars, Fins en Deens. Bij deze talen zie je de documentatie voor ontwikkelaars in het Engels. Git toont na een pull het aantal bijgewerkte commits en bestanden en heeft een nieuw symbool voor tags. Met FTP kun je doelmappen zoeken en bij een dubbele naam beide bestanden bewaren, een bestand overslaan of vervangen. Siri-zinnen, grafiekmeldingen en voorbeelden volgen de taal van de app. Als je de synchronisatie van opdrachten instelt, worden de instructies in de taal van de app naar het klembord gekopieerd. Opgeslagen Git-badges verschijnen weer als je de app opent. De tijd van elke commit volgt je regionale instellingen.",
+            "sv": "Gränssnittet finns nu även på svenska, turkiska, ukrainska, nederländska, malajiska, vietnamesiska, indonesiska, italienska, thailändska, polska, hindi, kazakiska, filippinska, azerbajdzjanska, uzbekiska, kirgiziska, tjeckiska, rumänska, slovakiska, khmer, armeniska, grekiska, ungerska, finska och danska. På dessa språk visas utvecklardokumentationen på engelska. Git visar antalet uppdaterade incheckningar och filer efter pull och har en ny kontursymbol för taggar. Med FTP kan du söka efter målmappen och välja att behålla båda filerna, hoppa över eller ersätta en fil med samma namn. Siri-fraser, diagrammeddelanden och exempel följer appens språk. När du ställer in synkronisering av genvägar kopieras anvisningarna till urklipp på appens språk. Sparade Git-märken visas igen när appen öppnas. Tider för incheckningar visas i lokalt format.",
+            "ms": "Antara muka kini turut tersedia dalam bahasa Melayu, Turki, Ukraine, Belanda, Sweden, Vietnam, Indonesia, Itali, Thai, Poland, Hindi, Kazakh, Filipina, Azerbaijan, Uzbek, Kyrgyz, Czech, Romania, Slovak, Khmer, Armenia, Yunani, Hungary, Finland dan Denmark. Dokumentasi pembangun dipaparkan dalam bahasa Inggeris untuk kesemua 25 bahasa ini. Git menunjukkan bilangan komit dan fail yang dikemas kini selepas tarikan serta ikon garis luar baharu untuk tag. Dalam FTP, anda boleh mencari folder destinasi serta menyimpan kedua-dua fail, melangkau atau menggantikan fail jika namanya sama. Frasa Siri, mesej carta dan contoh mengikut bahasa app. Apabila anda menyediakan penyegerakan pintasan, arahan disalin ke papan klip dalam bahasa app. Lencana Git yang disimpan muncul semula apabila aplikasi dibuka. Masa komit mengikut format setempat.",
+            "hi": "हिन्दी, कज़ाख़, फ़िलिपीनो, अज़रबैजानी और उज़्बेक समेत 25 नई भाषाएँ जुड़ी हैं। इन भाषाओं के लिए डेवलपर दस्तावेज़ अंग्रेज़ी में हैं। Git में पुल के बाद अपडेट हुई फ़ाइलों और कमिट की संख्या दिखती है और टैग का आइकन नया है। FTP में फ़ोल्डर खोज सकते हैं और नाम एक होने पर दोनों फ़ाइलें रख सकते हैं, छोड़ सकते हैं या बदल सकते हैं। Siri के वाक्यांश, चार्ट के संदेश, उदाहरण और क्लिपबोर्ड में कॉपी होने वाले शॉर्टकट सिंक के निर्देश ऐप की भाषा में हैं। ऐप दोबारा खोलने पर सहेजे गए Git बैज दिखते हैं। कमिट का समय स्थानीय फ़ॉर्मैट में दिखता है।",
+            "kk": "Қазақ, хинди, филиппин, әзербайжан және өзбек тілдерін қоса алғанда 25 жаңа тіл қосылды. Бұл тілдер үшін әзірлеуші құжаттамасы ағылшынша көрсетіледі. Git pull пәрменінен кейін жаңарған коммиттер мен файлдар санын көрсетеді. Тег белгішесі жаңарды. FTP арқылы қалта іздеп, аттас файлдың екеуін де сақтауға, өткізіп жіберуге немесе ауыстыруға болады. Siri тіркестері, диаграмма хабарлары, мысалдар және алмасу буферіне көшірілетін жылдам пәрмендерді синхрондау нұсқаулары қолданба тілінде беріледі. Қолданбаны қайта ашқанда сақталған Git белгілері көрінеді. Коммит уақыты жергілікті пішімде көрсетіледі.",
+            "fil": "May 25 bagong wika, kasama ang Filipino, Hindi, Kazakh, Azerbaijani at Uzbek. Nasa Ingles ang dokumentasyon para sa mga developer sa mga wikang ito. Makikita ang bilang ng na-update na commit at file pagkatapos mag-pull sa Git. May bagong icon ang mga tag. Sa FTP, makakapaghanap ng folder at puwedeng panatilihin ang dalawa, laktawan o palitan ang file kung magkapangalan. Gamit ng mga parirala sa Siri, mensahe sa chart, halimbawa at tagubilin sa pag-sync ng mga shortcut na kinopya sa clipboard ang wika ng app. Bumabalik ang mga naka-save na badge ng Git sa pagbukas ng app. Lokal na format ang oras ng commit.",
+            "az": "Azərbaycan dili, hindi, qazax, filippin və özbək dilləri daxil olmaqla 25 yeni dil əlavə olunub. Bu dillərdə tərtibatçı sənədləri ingiliscə göstərilir. Git pull əməliyyatından sonra yenilənmiş kommit və faylların sayını göstərir. Teq nişanı yenilənib. FTP-də qovluq axtarmaq, eyniadlı faylların hər ikisini saxlamaq, faylı ötürmək və ya əvəz etmək olur. Siri ifadələri, diaqram bildirişləri, nümunələr və qısayolların sinxronlaşdırılması üçün buferə köçürülən təlimatlar tətbiqin dilindədir. Tətbiqi yenidən açanda saxlanmış Git nişanları görünür. Kommit vaxtı yerli formatda göstərilir.",
+            "uz": "Oʻzbek, hind, qozoq, filippin va ozarbayjon tillari bilan birga 25 ta yangi til qoʻshildi. Bu tillarda dasturchilar hujjatlari inglizcha koʻrsatiladi. Git pull bajarilgach yangilangan kommitlar va fayllar soni koʻrinadi. Teg belgisi yangilandi. FTP da jildni qidirish, bir xil nomli fayllarning ikkisini ham saqlash, oʻtkazib yuborish yoki almashtirish mumkin. Siri iboralari, diagramma xabarlari, misollar va tezkor buyruqlarni sinxronlash uchun buferga nusxalanadigan koʻrsatmalar ilova tilida beriladi. Ilovani qayta ochganingizda saqlangan Git belgilari koʻrinadi. Kommit vaqti mahalliy formatda chiqadi.",
+            "ky": "Интерфейске дагы 25 тил кошулуп, жалпы саны 35ке жетти. Жаңы кошулган тилдердин бирин тандасаңыз, иштеп чыгуучуларга арналган макалалар англисче ачылат. Git бөлүмүндө pull буйругунун жыйынтыгы көрсөтүлөт, ал эми «Тегдер» сүрөтчөсү жаңырды. FTP папкаларынан издеп, файлдардын же папкалардын аттары дал келгенде эмне кылууну тандай аласыз. Колдонмону ачканда Git белгилери кайра көрүнөт. Коммит убактысы жергиликтүү форматта көрсөтүлөт. Siri буйруктары, мисалдар жана ыкчам буйруктарды шайкештөө нускамалары колдонмонун тилинде берилет.",
+            "cs": "Rozhraní aplikace je teď k dispozici v 35 jazycích. Pokud zvolíte některý z 25 nově přidaných jazyků, články pro vývojáře se otevřou v angličtině. Git zobrazuje výsledky příkazu pull a novou ikonu u položky Značky. Na FTP můžete prohledávat složky a zvolit způsob řešení kolizí názvů. Po otevření aplikace se obnoví odznaky Gitu. Časy commitů se zobrazují v místním formátu. Fráze pro Siri, příklady a pokyny k synchronizaci zkratek se řídí jazykem aplikace.",
+            "ro": "Interfața aplicației este acum disponibilă în 35 de limbi, dintre care 25 sunt noi. Pentru aceste 25 de limbi, articolele pentru dezvoltatori se deschid în engleză. Git afișează rezultatele operației pull și o pictogramă nouă pentru Etichete. Poți căuta în dosarele FTP și alege cum să rezolvi conflictele de nume. La redeschidere, insignele Git reapar. Orele commiturilor sunt afișate în format local. Expresiile Siri, exemplele și instrucțiunile pentru sincronizarea scurtăturilor sunt în limba aplicației.",
+            "sk": "Apka teraz podporuje 35 jazykov rozhrania, z toho 25 nových. Pri výbere ktoréhokoľvek z týchto 25 nových jazykov sa články pre vývojárov otvárajú v angličtine. Git zobrazuje výsledky príkazu pull a sekcia Značky má novú ikonu. V priečinkoch na serveri FTP môžete vyhľadávať a vybrať si spôsob riešenia konfliktov názvov. Po opätovnom otvorení aplikácie sa obnovia odznaky Gitu. Časy commitov sú v miestnom formáte. Frázy pre Siri, príklady a pokyny na synchronizáciu skratiek používajú jazyk aplikácie.",
+            "km": "ឥឡូវនេះចំណុចប្រទាក់កម្មវិធីមាន 35 ភាសា ក្នុងនោះមានភាសាថ្មីចំនួន 25។ ពេលជ្រើសភាសាណាមួយក្នុងចំណោមភាសាថ្មីទាំង 25 នេះ អត្ថបទសម្រាប់អ្នកអភិវឌ្ឍន៍នឹងបើកជាភាសាអង់គ្លេស។ Git បង្ហាញលទ្ធផលនៃពាក្យបញ្ជា pull និងរូបតំណាងថ្មីសម្រាប់ស្លាក។ អ្នកអាចស្វែងរកក្នុងថត FTP និងជ្រើសរបៀបដោះស្រាយឈ្មោះស្ទួន។ សញ្ញាស្ថានភាព Git បង្ហាញឡើងវិញពេលបើកកម្មវិធី ហើយពេលវេលា commit បង្ហាញតាមទម្រង់ក្នុងតំបន់។ ឃ្លា Siri ឧទាហរណ៍ និងការណែនាំអំពីការធ្វើសមកាលកម្មផ្លូវកាត់ប្រើភាសារបស់កម្មវិធី។",
+            "hy": "Հավելվածի միջերեսն այժմ հասանելի է 35 լեզվով, որոնցից 25-ը նոր են։ Այս 25 լեզուներից որևէ մեկն ընտրելիս մշակողների համար նախատեսված հոդվածները բացվում են անգլերեն։ Git-ում ցուցադրվում են pull հրամանի արդյունքները և «Պիտակներ» բաժնի նոր պատկերակը։ Կարող եք որոնել FTP պանակներում և ընտրել՝ ինչպես վարվել անունների համընկնման դեպքում։ Հավելվածը նորից բացելիս Git-ի նշանները վերականգնվում են։ Կոմիտների ժամը տեղական ձևաչափով է։ Siri-ի արտահայտությունները, օրինակներն ու արագ հրամանների համաժամացման ցուցումները հավելվածի լեզվով են։",
+            "el": "Η διεπαφή της εφαρμογής διατίθεται πλέον σε 35 γλώσσες, 25 από τις οποίες είναι νέες. Αν επιλέξεις μία από τις 25 νέες γλώσσες, τα άρθρα για προγραμματιστές ανοίγουν στα αγγλικά. Το Git εμφανίζει τα αποτελέσματα της εντολής pull και ένα νέο εικονίδιο για τις «Ετικέτες». Μπορείς να κάνεις αναζήτηση σε φακέλους FTP και να επιλέξεις πώς θα αντιμετωπίζονται οι διενέξεις ονομάτων. Οι ενδείξεις Git επανέρχονται όταν ανοίγεις την εφαρμογή. Οι ώρες commit ακολουθούν την τοπική μορφή. Οι φράσεις Siri, τα παραδείγματα και οι οδηγίες συγχρονισμού συντομεύσεων ακολουθούν τη γλώσσα της εφαρμογής.",
+            "hu": "Az app felülete már 35 nyelven érhető el. Ha a 25 új nyelv egyikét választod, a fejlesztői cikkek angolul nyílnak meg. A Git nézetben mostantól látható a pull művelet eredménye, a Címkék pedig új ikont kapott. Kereshetsz az FTP-mappákban, és eldöntheted, hogyan kezeled a névütközéseket. Az alkalmazás újranyitásakor megjelennek a mentett Git-jelvények. A commitok ideje helyi formátumú. A Siri-kifejezések, példák és a parancsok szinkronizálási útmutatói az alkalmazás nyelvét követik.",
+            "fi": "Sovelluksessa on nyt 35 käyttöliittymäkieltä, joista 25 on uusia. Kun jokin uusista kielistä on käytössä, kehittäjäartikkelit avautuvat englanniksi. Git näyttää pull-komennon tulokset, ja Tagit-kohdalla on uusi kuvake. Voit tehdä hakuja FTP-kansioissa ja valita, miten nimiristiriidat ratkaistaan. Tallennetut Git-merkit näkyvät taas, kun avaat sovelluksen. Commitien ajat näkyvät paikallisessa muodossa. Siri-ilmaisut, esimerkit ja pikakomentojen synkronointiohjeet ovat sovelluksen kielellä.",
+            "da": "Appens brugerflade understøtter nu 35 sprog, heraf 25 nye. Hvis du vælger et af de 25 nye sprog, vises udviklerartiklerne på engelsk. Git viser resultaterne af git pull og et nyt ikon for Tags. Søg i FTP-mapper, og vælg, hvordan navnekonflikter skal håndteres. Gemte Git-mærker vises igen, når du åbner appen. Tidspunkter for commits vises i lokalt format. Siri-udtryk, eksempler og vejledningen til synkronisering af genveje følger appens sprog."
           }
         }
       ]

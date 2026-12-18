@@ -194,7 +194,7 @@ dialog{top:0;bottom:0;left:0;right:0;position:fixed;width:min(91vw,504px);max-he
 dialog[open]{animation:appear .26s var(--ease) both}
 dialog::backdrop{background:#06122759;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 body:has(dialog[open]){overflow:hidden}
-#downloads{padding:30px}
+#downloads{padding:30px;overflow-anchor:none}
 .close{background:var(--soft);position:absolute;right:18px;top:18px;z-index:1}
 .close .ico{width:17px;height:17px}
 #downloads h2{line-height:1.23;letter-spacing:-.04em;font-size:27px;padding-right:32px}
@@ -212,7 +212,7 @@ body:has(dialog[open]){overflow:hidden}
 .releaseState{margin-top:22px;background:var(--soft);padding:15px 17px;font-size:14px;line-height:1.58;border-radius:16px}
 .releaseState strong{display:block;font-weight:610}
 .releaseState span{color:var(--sub)}
-#downloads .pill{width:100%;margin-top:20px;min-height:47px}
+#downloads .pill{white-space:normal;text-align:center;width:100%;margin-top:20px;min-height:47px}
 #zoom{width:min(91vw,760px);padding:13px;background:#fff}
 #zoom .close{background:#19273add;color:white;top:10px;right:10px}
 .zoomImage{max-height:74vh;object-fit:contain}
@@ -299,3 +299,39 @@ body:has(dialog[open]){overflow:hidden}
  #toast{min-width:auto;width:90%}
 }
 @media(pointer:coarse){.stagefoot .round,.actions .round,.phoneBtns .round{min-width:44px;min-height:44px}.note .textbutton,.platform{min-height:44px}}
+
+#downloads .pill.secondary{margin-top:6px;background:none;color:var(--sub);box-shadow:none}
+#downloads .pill.secondary:hover{color:inherit}
+#integrity{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:12px;border-top:1px solid var(--line);padding-top:10px}
+#integrity>div{min-width:0;color:var(--sub);font-size:11px}
+#checks{display:block;max-width:32ch;font:12px/1.38 ui-monospace,monospace;letter-spacing:0;overflow-wrap:anywhere;user-select:all}
+#copyHash{flex-shrink:0;width:40px;height:40px;color:var(--sub)}
+#copyHash .ico{width:18px;height:18px}
+@media(max-width:450px){
+ #downloads .osline{margin-top:16px}
+ #downloads .releaseState{margin-top:12px;padding:12px 14px}
+ #downloads .downloadItem{margin:14px 0 10px}
+ #downloads .desc{font-size:14px;line-height:1.5}
+ #downloads #changes{font-size:13px}
+ #downloads #checks{font-size:clamp(10px,2.8vw,12px)}
+ #downloads .pill{margin-top:12px}
+ #downloads .pill.secondary{margin-top:0}
+ #downloads .platform{padding-inline:2px;gap:4px}
+}
+@media(max-width:350px){#downloads .platform .ico{display:none}}
+#changes{font-size:14px;margin:8px 0 0}
+
+#downloads[dir=rtl] .close{left:18px;right:auto}
+#downloads[dir=rtl] h2{padding-right:0;padding-left:44px;letter-spacing:normal}
+#downloads[dir=rtl] #start .ico{transform:scaleX(-1)}
+#downloads[dir=rtl] #osLabel,#downloads[dir=rtl] #osInfo{text-align:right}
+#downloads .downloadItem>div:last-child{min-width:0}
+#downloads h2,#downloads .desc,#downloads .pill,.releaseState{overflow-wrap:anywhere}
+#downloads #install code{display:block;margin-top:8px;white-space:pre-wrap;font-size:.85em}
+#downloads[dir=rtl] #fileInfo[dir=ltr]{display:block;unicode-bidi:isolate;text-align:right}
+#downloads[dir=rtl] #releaseLabel{unicode-bidi:plaintext}
+#checks{direction:ltr;text-align:left;unicode-bidi:isolate}
+#downloads .arch button{min-height:40px}
+#downloads .pill{height:auto;padding-block:10px}
+#downloads .osline .platform{min-width:0}
+#officialReleases{direction:ltr}
