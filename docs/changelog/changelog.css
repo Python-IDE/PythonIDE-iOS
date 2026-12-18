@@ -10,6 +10,8 @@ html.changelog-page {
   padding-block: clamp(34px, 7vw, 74px) 64px;
 }
 
+.changelog-content h1 { overflow-wrap: anywhere; }
+
 .changelog-select {
   display: inline-flex;
   flex-wrap: wrap;
@@ -53,6 +55,7 @@ html.changelog-page {
 }
 
 .changelog-release + .changelog-release { margin-top: 14px; }
+.changelog-introduction { margin: 0 0 1em; color: var(--ink); line-height: 1.65; }
 
 .changelog-release[aria-current="location"] {
   border-color: var(--line-strong);

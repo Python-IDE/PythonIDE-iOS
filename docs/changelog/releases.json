@@ -2,6 +2,794 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "2.0.0",
+      "introduction": {
+        "en": "This is our biggest update to PythonIDE yet. We’ve redesigned navigation, introduced remote development and made the iPad a better place to write code.",
+        "es": "Esta es la mayor actualización de PythonIDE hasta la fecha. Hemos rediseñado la navegación, incorporado el desarrollo remoto y hecho que programar en el iPad sea aún más cómodo.",
+        "pt-BR": "Esta é a maior atualização do PythonIDE até hoje. Redesenhamos a navegação, trouxemos o desenvolvimento remoto e deixamos o iPad ainda melhor para programar.",
+        "de": "Das ist unser bisher größtes Update für PythonIDE. Wir haben die Navigation neu gestaltet, die Remote-Entwicklung eingeführt und das Programmieren auf dem iPad noch komfortabler gemacht.",
+        "fr": "Voici la plus grande mise à jour de PythonIDE à ce jour. Nous avons repensé la navigation, ajouté le développement à distance et rendu la programmation sur iPad encore plus agréable.",
+        "zh-Hans": "这是 PythonIDE 迄今为止最大的一次更新。我们重新设计了导航方式，带来了全新的远程开发体验，也让 iPad 更适合写代码。",
+        "zh-Hant": "這是 PythonIDE 至今最大的一次更新。我們重新設計了導覽方式，帶來全新的遠端開發體驗，也讓 iPad 更適合寫程式。",
+        "ja": "PythonIDE 史上最大のアップデートです。ナビゲーションを一新し、リモート開発に対応しました。iPad でのコーディングもさらに快適になりました。",
+        "ko": "PythonIDE 사상 가장 큰 업데이트입니다. 탐색 방식을 새롭게 설계하고 원격 개발을 도입했으며, iPad에서 코드를 작성하기도 한층 편해졌습니다.",
+        "ru": "Это самое большое обновление PythonIDE за всё время. Мы переработали навигацию, добавили удалённую разработку и сделали работу с кодом на iPad ещё удобнее.",
+        "vi": "Đây là bản cập nhật lớn nhất từ trước đến nay của PythonIDE. Chúng tôi đã thiết kế lại cách điều hướng, bổ sung tính năng phát triển từ xa và giúp bạn viết mã trên iPad thuận tiện hơn.",
+        "id": "Ini pembaruan terbesar PythonIDE sejauh ini. Kami merancang ulang navigasi, menghadirkan pengembangan jarak jauh, dan membuat penulisan kode di iPad lebih nyaman.",
+        "it": "Questo è il più grande aggiornamento di PythonIDE di sempre. Abbiamo riprogettato la navigazione, introdotto lo sviluppo da remoto e reso ancora più comodo scrivere codice su iPad.",
+        "th": "นี่คือการอัปเดตครั้งใหญ่ที่สุดของ PythonIDE เราออกแบบการนำทางใหม่ เพิ่มการพัฒนาจากระยะไกล และทำให้เขียนโค้ดบน iPad ได้สะดวกยิ่งขึ้น",
+        "pl": "To największa jak dotąd aktualizacja PythonIDE. Zmieniliśmy nawigację, dodaliśmy zdalne programowanie i ułatwiliśmy pisanie kodu na iPadzie.",
+        "tr": "Bu, PythonIDE’ın bugüne kadarki en büyük güncellemesi. Gezinmeyi yeniden tasarladık, uzaktan geliştirme özelliğini ekledik ve iPad’de kod yazmayı daha rahat hâle getirdik.",
+        "uk": "Це найбільше оновлення PythonIDE за весь час. Ми змінили навігацію, додали віддалену розробку й зробили написання коду на iPad ще зручнішим.",
+        "nl": "Dit is de grootste update van PythonIDE tot nu toe. We hebben de navigatie vernieuwd, werken op afstand mogelijk gemaakt en het programmeren op de iPad nog prettiger gemaakt.",
+        "sv": "Det här är vår största uppdatering av PythonIDE hittills. Vi har gjort om navigeringen, lagt till fjärrutveckling och gjort det bekvämare att skriva kod på iPad.",
+        "ms": "Inilah kemas kini terbesar PythonIDE setakat ini. Kami mereka bentuk semula navigasi, memperkenalkan pembangunan jarak jauh dan memudahkan anda menulis kod pada iPad.",
+        "hi": "यह PythonIDE का अब तक का सबसे बड़ा अपडेट है। हमने नेविगेशन को नया रूप दिया है, रिमोट डेवलपमेंट जोड़ा है और iPad पर कोड लिखना और आसान बनाया है।",
+        "kk": "Бұл PythonIDE тарихындағы ең ауқымды жаңарту. Қолданбада бөлімдер арасында ауысуды жаңарттық, қашықтан код жазуға мүмкіндік қостық және iPad-та код жазуды ыңғайлы еттік.",
+        "fil": "Ito ang pinakamalaking update ng PythonIDE sa ngayon. Binago namin ang paglipat sa iba’t ibang bahagi ng app, nagdagdag ng bagong paraan ng pag-code nang malayuan, at pinadali ang pagsusulat ng code sa iPad.",
+        "az": "Bu, PythonIDE tarixindəki ən böyük yenilikdir. Tətbiqdə naviqasiyanı yenidən hazırladıq, uzaqdan proqramlaşdırma üçün yeni imkanlar yaratdıq və iPad-də kod yazmağı daha rahat etdik.",
+        "uz": "Bu PythonIDE tarixidagi eng katta yangilanish. Ilova bo‘ylab harakatlanishni qayta ishlab chiqdik, masofadan dasturlash uchun yangi imkoniyatlar qo‘shdik va iPad’da kod yozishni qulayroq qildik.",
+        "ky": "Бул PythonIDE тарыхындагы эң чоң жаңыртуу. Колдонмодогу бөлүмдөргө өтүүнү жаңырттык, алыстан программа жазууга мүмкүнчүлүк түздүк жана iPad’да код жазууну ыңгайлуураак кылдык.",
+        "cs": "Toto je zatím největší aktualizace PythonIDE. Přepracovali jsme navigaci, přidali vzdálený vývoj a zpříjemnili psaní kódu na iPadu.",
+        "ro": "Aceasta este cea mai mare actualizare PythonIDE de până acum. Am regândit navigarea, am adăugat dezvoltarea la distanță și am făcut scrierea codului pe iPad mai comodă.",
+        "sk": "Toto je doteraz najväčšia aktualizácia PythonIDE. Prepracovali sme navigáciu, pridali vzdialený vývoj a spríjemnili písanie kódu na iPade.",
+        "km": "នេះជាការអាប់ដេតធំបំផុតរបស់ PythonIDE មកទល់ពេលនេះ។ យើងបានរៀបចំការផ្លាស់ទីរវាងទំព័រឡើងវិញ បន្ថែមវិធីថ្មីសម្រាប់សរសេរកូដពីចម្ងាយ និងធ្វើឱ្យការសរសេរកូដលើ iPad កាន់តែងាយស្រួល។",
+        "hy": "Սա PythonIDE-ի մինչ օրս ամենախոշոր թարմացումն է։ Մենք վերանայել ենք բաժինների միջև անցումը, ավելացրել ենք հեռավար ծրագրավորման նոր հնարավորություններ և ավելի հարմար դարձրել iPad-ով կոդ գրելը։",
+        "el": "Αυτή είναι η μεγαλύτερη ενημέρωση του PythonIDE μέχρι σήμερα. Επανασχεδιάσαμε την πλοήγηση, προσθέσαμε την απομακρυσμένη ανάπτυξη και κάναμε πιο άνετη τη σύνταξη κώδικα στο iPad.",
+        "hu": "Ez a PythonIDE eddigi legnagyobb frissítése. Átterveztük a navigációt, bevezettük a távoli fejlesztést, és kényelmesebbé tettük a kódírást iPaden.",
+        "fi": "Tämä on PythonIDEn tähän asti suurin päivitys. Uudistimme navigoinnin, lisäsimme etäkehityksen ja teimme koodin kirjoittamisesta iPadilla entistä mukavampaa.",
+        "da": "Dette er vores hidtil største opdatering af PythonIDE. Vi har ændret navigationen, tilføjet fjernudvikling og gjort det mere behageligt at skrive kode på iPad.",
+        "ar": "هذا أكبر تحديث في تاريخ PythonIDE. أعدنا تصميم طريقة التنقل، وأضفنا تجربة جديدة للتطوير عن بُعد، وجعلنا كتابة الشيفرة على iPad أسهل."
+      },
+      "highlights": [
+        {
+          "id": "v200ComputerDevelopment",
+          "localizations": {
+            "en": {
+              "title": "A new way to code remotely",
+              "detail": "You can now use third-party Python libraries that were previously out of reach on iPhone and iPad.\n\nScan a QR code to pair your computer with PythonIDE Connect and use the Python environment, libraries and native extensions you already have there.\n\nWrite code, install dependencies and run scripts from your phone or tablet. Your computer does the work, and the output appears on your device in real time.\n\nYou don’t need to be on the same Wi-Fi network. When you’re away, you can connect over cellular as long as your computer stays online.\n\nYou can also use the remote terminal, work with Git, manage packages, and compile and run C and C++ programs."
+            },
+            "es": {
+              "title": "Una nueva forma de programar a distancia",
+              "detail": "Con el desarrollo remoto, ya puedes usar bibliotecas de Python de terceros que antes no estaban disponibles en el iPhone y el iPad.\n\nEscanea el código QR de PythonIDE Connect para enlazar tu equipo y aprovechar su entorno de Python, sus bibliotecas y sus extensiones nativas.\n\nEscribe código, instala dependencias y ejecuta scripts desde el móvil o la tableta. Tu equipo se encarga del procesamiento y ves los resultados en tiempo real en tu dispositivo.\n\nNo hace falta estar en la misma red wifi. Si tu equipo sigue en línea, puedes continuar trabajando desde fuera con datos móviles.\n\nTambién puedes usar el terminal remoto, trabajar con Git, gestionar paquetes y compilar y ejecutar programas en C y C++."
+            },
+            "pt-BR": {
+              "title": "Um novo jeito de programar remotamente",
+              "detail": "Com o desenvolvimento remoto, você já pode usar bibliotecas Python de terceiros que antes não estavam disponíveis no iPhone e no iPad.\n\nEscaneie o código QR do PythonIDE Connect para emparelhar o computador e usar o ambiente Python, as bibliotecas e as extensões nativas que já estão nele.\n\nEscreva código, instale dependências e execute scripts pelo celular ou tablet. O computador faz o processamento e os resultados aparecem em tempo real no seu dispositivo.\n\nNão é preciso estar na mesma rede Wi-Fi. Se o computador estiver online, você pode continuar o trabalho de onde estiver usando os dados móveis.\n\nVocê também pode usar o terminal remoto, trabalhar com Git, gerenciar pacotes e compilar e executar programas em C e C++."
+            },
+            "de": {
+              "title": "Auf dem eigenen Computer entwickeln",
+              "detail": "Per Remote-Entwicklung kannst du jetzt Python-Bibliotheken von Drittanbietern nutzen, die bisher auf iPhone und iPad nicht verfügbar waren.\n\nScanne den QR-Code von PythonIDE Connect, um deinen Computer zu koppeln. So kannst du direkt mit seiner Python-Umgebung, seinen Bibliotheken und nativen Erweiterungen arbeiten.\n\nSchreibe Code, installiere Abhängigkeiten und starte Skripte auf deinem Smartphone oder Tablet. Die Rechenarbeit übernimmt dein Computer. Die Ausgabe siehst du in Echtzeit auf deinem Gerät.\n\nDu brauchst kein gemeinsames WLAN. Bleibt dein Computer online, kannst du unterwegs über das Mobilfunknetz weiterarbeiten.\n\nAuch das Remote-Terminal, Git und die Paketverwaltung stehen bereit. C- und C++-Programme kannst du kompilieren und ausführen."
+            },
+            "fr": {
+              "title": "Développer à distance",
+              "detail": "Le développement à distance vous permet désormais d’utiliser des bibliothèques Python tierces jusqu’ici inaccessibles sur iPhone et iPad.\n\nScannez le code QR de PythonIDE Connect pour jumeler votre ordinateur et retrouver son environnement Python, ses bibliothèques et ses extensions natives.\n\nÉcrivez du code, installez des dépendances et lancez des scripts depuis votre téléphone ou votre tablette. Votre ordinateur effectue les calculs et les résultats s’affichent en temps réel sur votre appareil.\n\nPas besoin de partager le même réseau Wi-Fi. Tant que votre ordinateur reste en ligne, poursuivez votre travail en déplacement grâce aux données mobiles.\n\nVous pouvez aussi utiliser le terminal distant, Git et le gestionnaire de paquets, et compiler et exécuter des programmes en C et C++."
+            },
+            "zh-Hans": {
+              "title": "全新的远程开发体验",
+              "detail": "那些曾经无法在 iPhone 和 iPad 上使用的 Python 第三方库，现在也可以通过远程开发使用了。\n\n通过 PythonIDE Connect，扫码连接你的电脑，即可直接使用电脑上已有的 Python 环境、第三方库和原生扩展。\n\n从编写代码、安装依赖到运行脚本，所有操作都可以在手机或平板上完成。代码由电脑执行，充分利用电脑的计算资源，运行结果实时呈现在你的设备上。\n\n无需连接同一个 Wi-Fi，即使出门在外，也可以通过移动网络连接保持在线的电脑，随时继续开发。\n\n同时支持远程终端、Git、包管理以及 C、C++ 程序的编译与运行。"
+            },
+            "zh-Hant": {
+              "title": "全新的遠端開發體驗",
+              "detail": "過去無法在 iPhone 和 iPad 上使用的 Python 第三方函式庫，現在也能透過遠端開發使用了。\n\n透過 PythonIDE Connect 掃描行動條碼連接電腦，即可直接使用電腦上現有的 Python 環境、第三方函式庫和原生擴充模組。\n\n從撰寫程式碼、安裝相依套件到執行指令稿，都能在手機或平板上完成。程式由電腦執行，充分運用電腦的運算資源，結果會即時顯示在你的裝置上。\n\n無須連上同一個 Wi-Fi。即使外出，也能透過行動網路連接保持上線的電腦，繼續開發。\n\n同時支援遠端終端機、Git、套件管理，以及編譯和執行 C、C++ 程式。"
+            },
+            "ja": {
+              "title": "新しいリモート開発体験",
+              "detail": "これまで iPhone や iPad では使えなかった Python のサードパーティ製ライブラリが、リモート開発で使えるようになりました。\n\nPythonIDE Connect の QR コードをスキャンしてパソコンとペアリングすれば、パソコンの Python 環境やライブラリ、ネイティブ拡張をそのまま利用できます。\n\nコードの編集から依存パッケージのインストール、スクリプトの実行まで、すべて手元のデバイスから操作できます。処理はパソコンが行い、結果はリアルタイムで表示されます。\n\n同じ Wi-Fi に接続する必要はありません。パソコンがオンラインなら、外出先からモバイル通信で開発を続けられます。\n\nリモートターミナル、Git、パッケージ管理のほか、C と C++ のコンパイルと実行にも対応しています。"
+            },
+            "ko": {
+              "title": "새로워진 원격 개발",
+              "detail": "이제 원격 개발을 통해 그동안 iPhone과 iPad에서 사용할 수 없었던 Python 외부 라이브러리도 사용할 수 있습니다.\n\nPythonIDE Connect의 QR 코드를 스캔해 컴퓨터와 페어링하면 컴퓨터에 있는 Python 환경과 라이브러리, 네이티브 확장 모듈을 그대로 활용할 수 있습니다.\n\n코드 작성부터 의존성 설치, 스크립트 실행까지 휴대폰이나 태블릿에서 모두 제어하세요. 코드는 컴퓨터의 자원으로 실행되고 결과는 기기에 실시간으로 표시됩니다.\n\n같은 Wi-Fi에 연결할 필요가 없습니다. 컴퓨터가 온라인 상태라면 외출 중에도 셀룰러 데이터로 연결해 작업을 이어갈 수 있습니다.\n\n원격 터미널과 Git, 패키지 관리뿐 아니라 C 및 C++ 프로그램 컴파일과 실행도 지원합니다."
+            },
+            "ru": {
+              "title": "Новые возможности удалённой разработки",
+              "detail": "Теперь на iPhone и iPad можно работать со сторонними библиотеками Python, которые раньше на них были недоступны.\n\nОтсканируйте QR-код в PythonIDE Connect для сопряжения с компьютером. Вам станут доступны настроенное на нём окружение Python, библиотеки и нативные расширения.\n\nПишите код, устанавливайте зависимости и запускайте скрипты с телефона или планшета. Код выполняется на компьютере, а результат в реальном времени виден на вашем устройстве.\n\nОбщая сеть Wi-Fi не нужна. Пока компьютер в сети, вы можете подключаться к нему по мобильной сети и работать даже в дороге.\n\nДоступны удалённый терминал, Git, управление пакетами, а также компиляция и запуск программ на C и C++."
+            },
+            "vi": {
+              "title": "Trải nghiệm lập trình từ xa",
+              "detail": "Giờ đây bạn có thể dùng từ xa các thư viện Python của bên thứ ba mà trước kia iPhone và iPad không dùng được.\n\nQuét mã QR của PythonIDE Connect để ghép đôi với máy tính và dùng ngay môi trường Python, các thư viện và phần mở rộng gốc trên máy.\n\nViết mã, cài các gói phụ thuộc và chạy tập lệnh từ điện thoại hoặc máy tính bảng. Máy tính xử lý mã và kết quả hiện trên thiết bị của bạn theo thời gian thực.\n\nHai thiết bị không cần dùng chung Wi-Fi. Khi ra ngoài, bạn có thể kết nối qua mạng di động nếu máy tính vẫn trực tuyến.\n\nBạn cũng có thể dùng terminal từ xa, Git, trình quản lý gói và biên dịch, chạy chương trình C và C++."
+            },
+            "id": {
+              "title": "Pengembangan jarak jauh",
+              "detail": "Kini Anda bisa memakai pustaka Python pihak ketiga yang sebelumnya tidak tersedia di iPhone dan iPad lewat pengembangan jarak jauh.\n\nPindai kode QR PythonIDE Connect untuk memasangkan komputer dan memakai lingkungan Python, pustaka, serta ekstensi native yang sudah terpasang.\n\nTulis kode, instal dependensi, dan jalankan skrip dari ponsel atau tablet. Komputer menjalankan kode dan hasilnya langsung muncul di perangkat Anda.\n\nTidak perlu berada di jaringan Wi-Fi yang sama. Selama komputer tetap online, Anda bisa melanjutkan pekerjaan lewat data seluler saat bepergian.\n\nAnda juga bisa memakai terminal jarak jauh, Git, pengelola paket, serta mengompilasi dan menjalankan program C dan C++."
+            },
+            "it": {
+              "title": "Un nuovo modo di sviluppare da remoto",
+              "detail": "Grazie allo sviluppo da remoto puoi usare librerie Python di terze parti finora non disponibili su iPhone e iPad.\n\nScansiona il codice QR di PythonIDE Connect per abbinare il computer e usare il suo ambiente Python, le librerie e le estensioni native già installate.\n\nScrivi codice, installa dipendenze e avvia script dal telefono o dal tablet. Il computer esegue il codice e i risultati appaiono in tempo reale sul tuo dispositivo.\n\nNon serve la stessa rete Wi-Fi. Se il computer è online, puoi continuare a lavorare fuori casa tramite la rete cellulare.\n\nPuoi anche usare il terminale remoto, Git e la gestione dei pacchetti, oltre a compilare ed eseguire programmi in C e C++."
+            },
+            "th": {
+              "title": "การพัฒนาจากระยะไกลรูปแบบใหม่",
+              "detail": "ไลบรารี Python ของบุคคลที่สามที่เคยใช้บน iPhone และ iPad ไม่ได้ ตอนนี้ใช้งานผ่านการพัฒนาจากระยะไกลได้แล้ว\n\nสแกนรหัส QR ของ PythonIDE Connect เพื่อจับคู่คอมพิวเตอร์ แล้วใช้สภาพแวดล้อม Python ไลบรารี และส่วนขยายเนทีฟที่ติดตั้งไว้ในคอมพิวเตอร์ได้ทันที\n\nเขียนโค้ด ติดตั้งแพ็กเกจที่จำเป็น และเรียกใช้สคริปต์จากโทรศัพท์หรือแท็บเล็ต คอมพิวเตอร์จะประมวลผลโค้ดและแสดงผลบนอุปกรณ์ของคุณแบบเรียลไทม์\n\nไม่จำเป็นต้องใช้ Wi-Fi เดียวกัน เมื่อออกไปข้างนอก คุณเชื่อมต่อผ่านเครือข่ายมือถือได้ตราบใดที่คอมพิวเตอร์ยังออนไลน์อยู่\n\nรองรับเทอร์มินัลระยะไกล Git การจัดการแพ็กเกจ รวมถึงการคอมไพล์และเรียกใช้โปรแกรม C และ C++"
+            },
+            "pl": {
+              "title": "Nowe możliwości zdalnego programowania",
+              "detail": "Teraz możesz zdalnie korzystać z zewnętrznych bibliotek Pythona, które wcześniej były niedostępne na iPhonie i iPadzie.\n\nZeskanuj kod QR w PythonIDE Connect, aby połączyć się z komputerem i korzystać z jego środowiska Pythona, bibliotek i rozszerzeń natywnych.\n\nPisz kod, instaluj zależności i uruchamiaj skrypty z telefonu lub tabletu. Komputer wykonuje obliczenia, a wyniki pojawiają się na Twoim urządzeniu w czasie rzeczywistym.\n\nWspólna sieć Wi-Fi nie jest potrzebna. Gdy komputer jest online, możesz kontynuować pracę poza domem przez sieć komórkową.\n\nDo dyspozycji masz też zdalny terminal, Git, menedżer pakietów oraz kompilowanie i uruchamianie programów w C i C++."
+            },
+            "tr": {
+              "title": "Yeni uzaktan geliştirme deneyimi",
+              "detail": "Daha önce iPhone ve iPad’de kullanamadığınız üçüncü taraf Python kütüphanelerini artık uzaktan geliştirme ile kullanabilirsiniz.\n\nPythonIDE Connect’teki QR kodunu tarayarak bilgisayarınızı eşleyin. Bilgisayarınızdaki Python ortamını, kütüphaneleri ve yerel uzantıları doğrudan kullanın.\n\nTelefonunuzdan veya tabletinizden kod yazın, bağımlılıkları yükleyin ve betikleri çalıştırın. Kodu bilgisayarınız çalıştırır, sonuçlar cihazınıza anında yansır.\n\nAynı Wi-Fi ağına bağlı olmanız gerekmez. Bilgisayarınız çevrimiçi kaldığı sürece dışarıdayken mobil veriyle çalışmaya devam edebilirsiniz.\n\nUzak terminali, Git’i ve paket yöneticisini kullanabilir, C ve C++ programlarını derleyip çalıştırabilirsiniz."
+            },
+            "uk": {
+              "title": "Нові можливості віддаленої розробки",
+              "detail": "Завдяки віддаленій розробці на iPhone та iPad тепер можна використовувати сторонні бібліотеки Python, які раніше були недоступні на цих пристроях.\n\nВідскануйте QR-код у PythonIDE Connect, щоб створити пару з комп’ютером і скористатися його середовищем Python, бібліотеками та нативними розширеннями.\n\nПишіть код, установлюйте залежності та запускайте скрипти з телефона чи планшета. Комп’ютер виконує код, а результати з’являються на вашому пристрої в реальному часі.\n\nСпільна мережа Wi-Fi не потрібна. Поки комп’ютер онлайн, до нього можна під’єднатися через мобільну мережу й продовжити роботу в дорозі.\n\nДоступні віддалений термінал, Git, керування пакетами, компіляція й запуск програм на C та C++."
+            },
+            "nl": {
+              "title": "Programmeren op afstand",
+              "detail": "Via je computer kun je nu Python-bibliotheken van derden gebruiken die eerder niet beschikbaar waren op iPhone en iPad.\n\nScan de QR-code van PythonIDE Connect om je computer te koppelen. Je hebt meteen toegang tot de Python-omgeving, bibliotheken en native uitbreidingen op je computer.\n\nSchrijf code, installeer afhankelijkheden en start scripts vanaf je telefoon of tablet. Je computer voert de code uit en je ziet de uitvoer direct op je apparaat.\n\nJe hoeft niet op hetzelfde wifinetwerk te zitten. Zolang je computer online blijft, kun je onderweg via mobiele data verder werken.\n\nGebruik ook de externe terminal, Git en pakketbeheer of compileer en draai programma’s in C en C++."
+            },
+            "sv": {
+              "title": "Utveckla på distans",
+              "detail": "Med fjärrutveckling kan du nu använda Python-bibliotek från tredje part som tidigare inte gick att använda på iPhone och iPad.\n\nSkanna QR-koden i PythonIDE Connect för att parkoppla datorn och använda dess Python-miljö, bibliotek och inbyggda tillägg.\n\nSkriv kod, installera beroenden och kör skript från mobilen eller surfplattan. Datorn kör koden och du ser resultatet i realtid på din enhet.\n\nDu behöver inte vara på samma wifi-nätverk. Så länge datorn är online kan du fortsätta arbeta via mobilnätet när du är på språng.\n\nDu kan också använda fjärrterminalen, Git och pakethanteraren samt kompilera och köra program i C och C++."
+            },
+            "ms": {
+              "title": "Pembangunan jarak jauh",
+              "detail": "Kini anda boleh menggunakan pustaka Python pihak ketiga yang sebelum ini tidak tersedia pada iPhone dan iPad melalui pembangunan jarak jauh.\n\nImbas kod QR PythonIDE Connect untuk memasangkan komputer dan menggunakan persekitaran Python, pustaka dan sambungan natif yang sudah dipasang.\n\nTulis kod, pasang kebergantungan dan jalankan skrip daripada telefon atau tablet. Komputer menjalankan kod dan hasilnya dipaparkan pada peranti anda dalam masa nyata.\n\nPeranti tidak perlu berkongsi rangkaian Wi-Fi. Selagi komputer dalam talian, anda boleh terus bekerja melalui data mudah alih di luar rumah.\n\nAnda juga boleh menggunakan terminal jarak jauh, Git dan pengurus pakej serta menyusun dan menjalankan program C dan C++."
+            },
+            "hi": {
+              "title": "रिमोट डेवलपमेंट का नया अनुभव",
+              "detail": "रिमोट डेवलपमेंट के ज़रिए अब आप उन थर्ड-पार्टी Python लाइब्रेरी का भी इस्तेमाल कर सकते हैं जो पहले iPhone और iPad पर उपलब्ध नहीं थीं।\n\nPythonIDE Connect का QR कोड स्कैन करके कंप्यूटर को पेयर करें। उस पर पहले से मौजूद Python एनवायरनमेंट, लाइब्रेरी और नेटिव एक्सटेंशन सीधे इस्तेमाल करें।\n\nफ़ोन या टैबलेट से कोड लिखें, ज़रूरी पैकेज इंस्टॉल करें और स्क्रिप्ट चलाएँ। कोड कंप्यूटर पर चलता है और नतीजे आपके डिवाइस पर तुरंत दिखते हैं।\n\nएक ही Wi-Fi नेटवर्क से जुड़े रहने की ज़रूरत नहीं है। अगर कंप्यूटर ऑनलाइन है, तो बाहर भी मोबाइल डेटा से जुड़कर काम जारी रख सकते हैं।\n\nरिमोट टर्मिनल, Git और पैकेज मैनेजर का इस्तेमाल करें और C व C++ प्रोग्राम कंपाइल करके चलाएँ।"
+            },
+            "kk": {
+              "title": "Қашықтан код жазу",
+              "detail": "Бұрын iPhone мен iPad-та қолжетімсіз болған үшінші тараптың Python кітапханаларын енді қашықтан пайдалана аласыз.\n\nPythonIDE Connect арқылы QR кодын сканерлеп, компьютеріңізге қосылыңыз. Онда орнатылған Python ортасы, кітапханалар мен платформаның төл кеңейтімдері бірден қолжетімді болады.\n\nКод жазу, тәуелділіктерді орнату және скрипттерді іске қосу үшін телефон немесе планшет жеткілікті. Код компьютерде орындалады, нәтижесі құрылғыңызда бірден көрінеді.\n\nБір Wi-Fi желісіне қосылу міндетті емес. Компьютеріңіз интернетке қосулы болса, оған сыртта жүргенде де мобильді желі арқылы қосыла аласыз.\n\nҚашықтағы терминалды, Git пен пакет менеджерін пайдаланып, C және C++ бағдарламаларын компиляциялап, іске қоса аласыз."
+            },
+            "fil": {
+              "title": "Pag-code nang malayuan",
+              "detail": "Magagamit mo na ang mga third-party na Python library na dati ay hindi gumagana sa iPhone at iPad.\n\nI-scan ang QR code sa PythonIDE Connect para kumonekta sa computer mo at magamit ang Python environment, mga library, at mga native extension na naka-install na roon.\n\nMagsulat ng code, mag-install ng mga dependency, at magpatakbo ng mga script mula sa telepono o tablet mo. Sa computer tumatakbo ang code, at makikita mo agad ang mga resulta sa device mo.\n\nHindi kailangang iisa ang Wi-Fi network ninyo. Kahit nasa labas ka, puwede kang gumamit ng mobile data para kumonekta basta online ang computer mo.\n\nMagagamit mo rin ang remote terminal at Git, mapapamahalaan ang mga package, at makakapag-compile at makakapagpatakbo ka ng mga programang C at C++."
+            },
+            "az": {
+              "title": "Uzaqdan proqramlaşdırma",
+              "detail": "Əvvəllər iPhone və iPad-də istifadə edə bilmədiyiniz üçüncü tərəf Python kitabxanaları artıq uzaqdan əlçatandır.\n\nPythonIDE Connect ilə QR kodu skan edib kompüterinizə qoşulun. Oradakı Python mühitindən, quraşdırılmış kitabxanalardan və sistemə uyğun genişlənmələrdən birbaşa istifadə edin.\n\nTelefon və ya planşetdə kod yazın, asılılıqları quraşdırın və skriptləri işə salın. Kod kompüterdə icra olunur, nəticələr isə dərhal cihazınızda görünür.\n\nEyni Wi-Fi şəbəkəsində olmağa ehtiyac yoxdur. Kompüteriniz internetə qoşuludursa, evdən kənarda da mobil şəbəkə ilə ona qoşula bilərsiniz.\n\nUzaq terminal, Git və paketlərin idarə edilməsi də dəstəklənir. C və C++ proqramlarını kompilyasiya edib işə sala bilərsiniz."
+            },
+            "uz": {
+              "title": "Masofadan dasturlash",
+              "detail": "Avval iPhone va iPad’da ishlatib bo‘lmagan uchinchi tomon Python kutubxonalaridan endi masofadan foydalana olasiz.\n\nPythonIDE Connect orqali QR kodni skanerlab, kompyuteringizga ulaning. Undagi Python muhiti, o‘rnatilgan kutubxonalar va tizimga mos kengaytmalardan bevosita foydalaning.\n\nTelefon yoki planshetda kod yozing, kerakli paketlarni o‘rnating va skriptlarni ishga tushiring. Kod kompyuterda bajariladi, natija esa qurilmangizda darhol ko‘rinadi.\n\nBir xil Wi-Fi tarmog‘iga ulanish shart emas. Kompyuteringiz internetga ulangan bo‘lsa, yo‘lda ham mobil internet orqali unga ulana olasiz.\n\nMasofaviy terminal va Git bilan ishlash, paketlarni boshqarish, C va C++ dasturlarini kompilyatsiya qilish va ishga tushirish ham mumkin."
+            },
+            "ky": {
+              "title": "Алыстан программа жазуу",
+              "detail": "Мурда iPhone менен iPad’да жеткиликсиз болгон үчүнчү тараптын Python китепканаларын эми алыстан колдоно аласыз.\n\nPythonIDE Connect аркылуу QR кодду сканерлеп, компьютериңизге туташыңыз. Андагы Python чөйрөсүн, орнотулган китепканаларды жана тутумга ылайыкталган кеңейтүүлөрдү дароо колдоно аласыз.\n\nТелефондон же планшеттен код жазып, керектүү топтомдорду орнотуп, скрипттерди иштетиңиз. Код компьютерде аткарылып, жыйынтыгы түзмөгүңүздө дароо көрүнөт.\n\nБир Wi-Fi тармагына туташуу шарт эмес. Компьютериңиз интернетке туташып турса, ага жолдо жүргөндө да мобилдик интернет аркылуу кошула аласыз.\n\nАлыскы терминалды жана Git’ти колдонуп, топтомдорду башкарып, C жана C++ программаларын компиляциялап, иштете аласыз."
+            },
+            "cs": {
+              "title": "Nové možnosti vzdáleného vývoje",
+              "detail": "Díky vzdálenému vývoji můžete na iPhonu a iPadu používat i knihovny Pythonu od třetích stran, které dříve nebyly k dispozici.\n\nNaskenujte QR kód v PythonIDE Connect, spárujte počítač a využijte jeho prostředí Pythonu, knihovny a nativní rozšíření.\n\nPište kód, instalujte závislosti a spouštějte skripty z telefonu či tabletu. Výpočty provádí počítač a výstup vidíte na svém zařízení v reálném čase.\n\nNemusíte být ve stejné síti Wi-Fi. Pokud je počítač online, můžete se na cestách připojit přes mobilní data.\n\nK dispozici je i vzdálený terminál, Git, správa balíčků a kompilace a spouštění programů v C a C++."
+            },
+            "ro": {
+              "title": "Dezvoltare la distanță",
+              "detail": "Acum poți folosi la distanță biblioteci Python de la terți care înainte nu erau disponibile pe iPhone și iPad.\n\nScanează codul QR din PythonIDE Connect pentru a asocia computerul și a folosi mediul Python, bibliotecile și extensiile native instalate pe el.\n\nScrie cod, instalează dependențe și rulează scripturi de pe telefon sau tabletă. Computerul execută codul, iar rezultatele apar în timp real pe dispozitivul tău.\n\nNu trebuie să fii în aceeași rețea Wi-Fi. Cât timp computerul e online, poți continua lucrul prin date mobile când ești în deplasare.\n\nPoți folosi și terminalul la distanță, Git și managerul de pachete, precum și compila și rula programe C și C++."
+            },
+            "sk": {
+              "title": "Nové možnosti vzdialeného vývoja",
+              "detail": "Vďaka vzdialenému vývoju môžete používať knižnice Pythonu od tretích strán, ktoré predtým na iPhone a iPade neboli dostupné.\n\nNaskenujte QR kód v PythonIDE Connect, spárujte počítač a využite jeho prostredie Pythonu, knižnice a natívne rozšírenia.\n\nPíšte kód, inštalujte závislosti a spúšťajte skripty z telefónu alebo tabletu. Výpočty vykoná počítač a výsledky vidíte na svojom zariadení v reálnom čase.\n\nNemusíte byť v tej istej sieti Wi-Fi. Ak je počítač online, na cestách sa môžete pripojiť cez mobilné dáta.\n\nK dispozícii je aj vzdialený terminál, Git, správa balíkov a možnosť kompilovať a spúšťať programy v C a C++."
+            },
+            "km": {
+              "title": "សរសេរកូដពីចម្ងាយ",
+              "detail": "ឥឡូវនេះ អ្នកអាចប្រើបណ្ណាល័យ Python របស់ភាគីទីបីដែលពីមុនមិនអាចប្រើបានលើ iPhone និង iPad។\n\nស្កេនកូដ QR ដើម្បីភ្ជាប់ទៅកុំព្យូទ័ររបស់អ្នកតាម PythonIDE Connect ហើយប្រើបរិស្ថាន Python បណ្ណាល័យ និងផ្នែកបន្ថែមដែលដំណើរការផ្ទាល់លើប្រព័ន្ធនោះ។\n\nសរសេរកូដ ដំឡើងកញ្ចប់ដែលត្រូវការ និងដំណើរការស្គ្រីបពីទូរសព្ទ ឬថេប្លេត។ កុំព្យូទ័រជាអ្នកដំណើរការកូដ ហើយលទ្ធផលបង្ហាញភ្លាមៗលើឧបករណ៍របស់អ្នក។\n\nអ្នកមិនចាំបាច់ប្រើបណ្ដាញ Wi-Fi តែមួយទេ។ ពេលនៅក្រៅផ្ទះ អ្នកអាចភ្ជាប់តាមអ៊ីនធឺណិតចល័តបាន ឱ្យតែកុំព្យូទ័រនៅតែភ្ជាប់អ៊ីនធឺណិត។\n\nអ្នកក៏អាចប្រើស្ថានីយបញ្ជាពីចម្ងាយ ប្រើ Git គ្រប់គ្រងកញ្ចប់ ព្រមទាំងចងក្រង និងដំណើរការកម្មវិធី C និង C++ ផងដែរ។"
+            },
+            "hy": {
+              "title": "Հեռավար ծրագրավորում",
+              "detail": "Այժմ կարող եք հեռավար օգտագործել երրորդ կողմի Python գրադարանները, որոնք նախկինում հասանելի չէին iPhone-ում և iPad-ում։\n\nՍկանավորեք QR կոդը և PythonIDE Connect-ի միջոցով միացեք ձեր համակարգչին։ Անմիջապես կարող եք օգտվել այնտեղ տեղադրված Python միջավայրից, գրադարաններից և համակարգի համար կազմարկված ընդլայնումներից։\n\nՀեռախոսով կամ պլանշետով գրեք կոդ, տեղադրեք կախվածությունները և գործարկեք սկրիպտները։ Կոդը կատարվում է համակարգչում, իսկ արդյունքն անմիջապես երևում է ձեր սարքում։\n\nՊարտադիր չէ միացած լինել նույն Wi-Fi ցանցին։ Եթե համակարգիչը միացած է համացանցին, դրսում էլ կարող եք միանալ դրան բջջային ինտերնետով։\n\nԿարող եք նաև օգտվել հեռավար տերմինալից և Git-ից, կառավարել փաթեթները, կազմարկել ու գործարկել C և C++ ծրագրեր։"
+            },
+            "el": {
+              "title": "Νέα εμπειρία απομακρυσμένης ανάπτυξης",
+              "detail": "Με την απομακρυσμένη ανάπτυξη μπορείτε πλέον να χρησιμοποιείτε βιβλιοθήκες Python τρίτων που δεν ήταν διαθέσιμες στο iPhone και το iPad.\n\nΣαρώστε τον κωδικό QR του PythonIDE Connect για να συνδέσετε τον υπολογιστή σας και να χρησιμοποιήσετε το περιβάλλον Python, τις βιβλιοθήκες και τις εγγενείς επεκτάσεις του.\n\nΓράψτε κώδικα, εγκαταστήστε εξαρτήσεις και εκτελέστε σενάρια από το κινητό ή το tablet. Ο υπολογιστής εκτελεί τον κώδικα και βλέπετε τα αποτελέσματα στη συσκευή σας σε πραγματικό χρόνο.\n\nΔεν χρειάζεται να είστε στο ίδιο δίκτυο Wi-Fi. Όσο ο υπολογιστής παραμένει συνδεδεμένος στο διαδίκτυο, μπορείτε να συνεχίζετε τη δουλειά σας μέσω δεδομένων κινητής τηλεφωνίας.\n\nΔιατίθενται επίσης απομακρυσμένο τερματικό, Git, διαχείριση πακέτων, μεταγλώττιση και εκτέλεση προγραμμάτων C και C++."
+            },
+            "hu": {
+              "title": "Távoli fejlesztés új lehetőségekkel",
+              "detail": "A távoli fejlesztéssel most olyan külső Python-könyvtárakat is használhatsz, amelyek eddig nem voltak elérhetők iPhone-on és iPaden.\n\nOlvasd be a PythonIDE Connect QR-kódját a számítógép párosításához, és használd a gépen lévő Python-környezetet, könyvtárakat és natív bővítményeket.\n\nÍrj kódot, telepíts függőségeket és indíts szkripteket telefonról vagy táblagépről. A kód a számítógépen fut, az eredményt pedig valós időben látod az eszközödön.\n\nNem kell azonos Wi-Fi-hálózaton lenned. Amíg a gép online van, útközben mobilhálózaton is folytathatod a munkát.\n\nA távoli terminál, a Git és a csomagkezelő mellett a C- és C++-programok fordítása és futtatása is elérhető."
+            },
+            "fi": {
+              "title": "Uusi tapa kehittää etänä",
+              "detail": "Etäkehityksen ansiosta voit nyt käyttää kolmansien osapuolten Python-kirjastoja, joita ei aiemmin voinut käyttää iPhonella tai iPadilla.\n\nMuodosta laitepari skannaamalla PythonIDE Connectin QR-koodi. Voit käyttää suoraan tietokoneesi Python-ympäristöä, kirjastoja ja natiivilaajennuksia.\n\nKirjoita koodia, asenna riippuvuuksia ja käynnistä komentosarjoja puhelimella tai tabletilla. Tietokone suorittaa koodin ja näet tulokset laitteellasi reaaliajassa.\n\nLaitteiden ei tarvitse olla samassa Wi-Fi-verkossa. Kun tietokone on verkossa, voit jatkaa työtä matkoilla mobiilidatan kautta.\n\nVoit myös käyttää etäpäätettä, Gitiä ja paketinhallintaa sekä kääntää ja suorittaa C- ja C++-ohjelmia."
+            },
+            "da": {
+              "title": "En ny måde at udvikle på afstand",
+              "detail": "Med fjernudvikling kan du nu bruge Python-biblioteker fra tredjeparter, som tidligere ikke var tilgængelige på iPhone og iPad.\n\nScan QR-koden i PythonIDE Connect for at parre din computer og bruge det Python-miljø, de biblioteker og de native udvidelser, du allerede har på den.\n\nSkriv kode, installer afhængigheder og start scripts fra telefonen eller tabletten. Computeren kører koden, og du ser resultatet på din enhed i realtid.\n\nDu behøver ikke være på samme Wi-Fi-netværk. Så længe computeren er online, kan du fortsætte via mobildata, når du er på farten.\n\nDu kan også bruge fjernterminalen, Git og pakkehåndtering samt kompilere og køre programmer i C og C++."
+            },
+            "ar": {
+              "title": "تجربة جديدة للتطوير عن بُعد",
+              "detail": "بفضل التطوير عن بُعد، يمكنك الآن استخدام مكتبات Python من جهات خارجية لم يكن بإمكانك استخدامها من قبل على iPhone وiPad.\n\nامسح رمز QR في PythonIDE Connect لإقران جهازك بالكمبيوتر واستخدام بيئة Python والمكتبات والامتدادات الأصلية المثبتة عليه.\n\nيمكنك كتابة الشيفرة وتثبيت التبعيات وتشغيل البرامج النصية من هاتفك أو جهازك اللوحي. يتولى الكمبيوتر تنفيذ الشيفرة باستخدام موارده، وتظهر النتائج على جهازك لحظة بلحظة.\n\nلا حاجة إلى اتصال الجهازين بشبكة Wi-Fi نفسها. ما دام الكمبيوتر متصلًا بالإنترنت، يمكنك متابعة العمل خارج المنزل عبر بيانات الهاتف المحمول.\n\nيمكنك أيضًا استخدام الطرفية عن بُعد وإدارة الحزم والعمل مع Git وترجمة برامج C وC++‎ وتشغيلها."
+            }
+          }
+        },
+        {
+          "id": "v200Sidebar",
+          "localizations": {
+            "en": {
+              "title": "A redesigned sidebar",
+              "detail": "Local files, iCloud, computers, servers and your favorite tools now share one sidebar. Touch and hold to pin an item, drag to reorder, and pick up where you left off the next time you open PythonIDE."
+            },
+            "es": {
+              "title": "Barra lateral rediseñada",
+              "detail": "Los archivos locales, iCloud, los equipos, los servidores y tus herramientas habituales comparten una barra lateral. Mantén pulsado un elemento para fijarlo y arrástralo para cambiar el orden. Cuando vuelvas a abrir PythonIDE, podrás seguir donde lo dejaste."
+            },
+            "pt-BR": {
+              "title": "Barra lateral redesenhada",
+              "detail": "Arquivos locais, iCloud, computadores, servidores e ferramentas frequentes ficam na mesma barra lateral. Mantenha um item pressionado para fixá-lo e arraste para mudar a ordem. Ao reabrir o PythonIDE, continue de onde parou."
+            },
+            "de": {
+              "title": "Neu gestaltete Seitenleiste",
+              "detail": "Lokale Dateien, iCloud, Computer, Server und häufig genutzte Werkzeuge findest du jetzt an einem Ort. Halte Einträge gedrückt, um sie anzuheften, und ziehe sie an die gewünschte Stelle. Beim nächsten Öffnen von PythonIDE machst du dort weiter, wo du aufgehört hast."
+            },
+            "fr": {
+              "title": "Une barre latérale repensée",
+              "detail": "Retrouvez vos fichiers locaux, iCloud, vos ordinateurs, vos serveurs et vos outils favoris au même endroit. Appuyez longuement pour épingler un élément et faites-le glisser pour le déplacer. À la réouverture de PythonIDE, reprenez là où vous en étiez."
+            },
+            "zh-Hans": {
+              "title": "重新设计的侧边栏",
+              "detail": "本机、iCloud、电脑、服务器和常用功能，如今都汇聚在一个侧边栏中。长按置顶、拖动排序，按照自己的习惯组织工作区。再次打开 PythonIDE，还能从上次离开的地方继续。"
+            },
+            "zh-Hant": {
+              "title": "重新設計的側邊欄",
+              "detail": "本機、iCloud、電腦、伺服器和常用功能，現在都集中在同一個側邊欄。長按即可置頂，拖移即可排序，依照自己的習慣整理工作區。再次開啟 PythonIDE，就能從上次離開的地方繼續。"
+            },
+            "ja": {
+              "title": "サイドバーを一新",
+              "detail": "このデバイス、iCloud、パソコン、サーバ、よく使うツールを 1 つのサイドバーにまとめました。長押しでピン留め、ドラッグで並べ替えができます。次に PythonIDE を開くと、前回の続きから作業できます。"
+            },
+            "ko": {
+              "title": "새로 디자인한 사이드바",
+              "detail": "기기 내 파일, iCloud, 컴퓨터, 서버와 자주 쓰는 도구를 한곳에 모았습니다. 길게 눌러 고정하고 드래그해 순서를 바꾸세요. PythonIDE를 다시 열면 마지막으로 작업한 곳에서 이어갈 수 있습니다."
+            },
+            "ru": {
+              "title": "Обновлённая боковая панель",
+              "detail": "Локальные файлы, iCloud, компьютеры, серверы и любимые инструменты теперь на одной панели. Нажмите и удерживайте элемент, чтобы закрепить его, или перетащите для изменения порядка. При следующем открытии PythonIDE вы вернётесь к месту, где остановились."
+            },
+            "vi": {
+              "title": "Thanh bên mới",
+              "detail": "Tệp trên thiết bị, iCloud, máy tính, máy chủ và các công cụ thường dùng nay nằm trên cùng một thanh bên. Nhấn giữ để ghim, kéo để sắp xếp. Lần sau mở PythonIDE, bạn có thể tiếp tục từ chỗ đã dừng."
+            },
+            "id": {
+              "title": "Bar samping baru",
+              "detail": "File lokal, iCloud, komputer, server, dan alat favorit kini ada di satu tempat. Tekan lama untuk menyematkan item dan seret untuk mengatur urutan. Saat membuka PythonIDE lagi, lanjutkan dari posisi terakhir."
+            },
+            "it": {
+              "title": "Barra laterale ridisegnata",
+              "detail": "File locali, iCloud, computer, server e strumenti preferiti sono ora riuniti nella barra laterale. Tieni premuto per fissare un elemento e trascinalo per riordinarlo. Quando riapri PythonIDE, riparti da dove avevi lasciato."
+            },
+            "th": {
+              "title": "แถบด้านข้างโฉมใหม่",
+              "detail": "ไฟล์ในเครื่อง iCloud คอมพิวเตอร์ เซิร์ฟเวอร์ และเครื่องมือที่ใช้บ่อยรวมอยู่ในแถบเดียว แตะค้างเพื่อปักหมุด ลากเพื่อเรียงลำดับ เมื่อเปิด PythonIDE ครั้งถัดไปก็ทำงานต่อจากจุดเดิมได้ทันที"
+            },
+            "pl": {
+              "title": "Nowy pasek boczny",
+              "detail": "Pliki lokalne, iCloud, komputery, serwery i ulubione narzędzia są teraz w jednym miejscu. Przytrzymaj element, aby go przypiąć, lub przeciągnij, by zmienić kolejność. Po ponownym otwarciu PythonIDE wrócisz do miejsca, w którym kończysz pracę."
+            },
+            "tr": {
+              "title": "Yeniden tasarlanan kenar çubuğu",
+              "detail": "Yerel dosyalar, iCloud, bilgisayarlar, sunucular ve sık kullandığınız araçlar artık tek yerde. Sabitlemek için basılı tutun, sıralamak için sürükleyin. PythonIDE’ı yeniden açtığınızda kaldığınız yerden devam edin."
+            },
+            "uk": {
+              "title": "Оновлена бічна панель",
+              "detail": "Локальні файли, iCloud, комп’ютери, сервери й улюблені інструменти зібрано разом. Натисніть і утримуйте елемент, щоб закріпити його, або перетягніть, щоб змінити порядок. Коли знову відкриєте PythonIDE, продовжуйте з того ж місця."
+            },
+            "nl": {
+              "title": "Een nieuwe zijbalk",
+              "detail": "Lokale bestanden, iCloud, computers, servers en veelgebruikte hulpmiddelen staan bij elkaar. Houd een onderdeel ingedrukt om het vast te zetten en sleep het naar de gewenste plek. Open PythonIDE opnieuw en ga verder waar je was gebleven."
+            },
+            "sv": {
+              "title": "Nytt sidofält",
+              "detail": "Lokala filer, iCloud, datorer, servrar och vanliga verktyg finns nu på samma ställe. Håll ned för att fästa ett objekt och dra för att ändra ordningen. Nästa gång du öppnar PythonIDE kan du fortsätta där du slutade."
+            },
+            "ms": {
+              "title": "Bar sisi baharu",
+              "detail": "Fail setempat, iCloud, komputer, pelayan dan alat kegemaran kini berada pada satu bar sisi. Tekan lama untuk menyematkan item dan seret untuk menyusun semula. Apabila membuka PythonIDE semula, sambung dari tempat terakhir."
+            },
+            "hi": {
+              "title": "नए रूप में साइडबार",
+              "detail": "लोकल फ़ाइलें, iCloud, कंप्यूटर, सर्वर और पसंदीदा टूल अब एक जगह हैं। पिन करने के लिए दबाकर रखें और क्रम बदलने के लिए खींचें। PythonIDE दोबारा खोलने पर वहीं से शुरू करें जहाँ छोड़ा था।"
+            },
+            "kk": {
+              "title": "Жаңарған бүйірлік тақта",
+              "detail": "Құрылғыдағы файлдар, iCloud, компьютерлер, серверлер мен жиі қолданатын құралдар бір жерде. Элементті жоғарыға бекіту үшін басып тұрыңыз, ретін өзгерту үшін сүйреңіз. PythonIDE қолданбасын қайта ашқанда, жұмысты тоқтаған жеріңізден жалғастырасыз."
+            },
+            "fil": {
+              "title": "Bagong ayos ng sidebar",
+              "detail": "Nasa iisang sidebar na ang mga lokal na file, iCloud, mga computer, mga server, at mga tool na madalas mong gamitin. Pindutin nang matagal para i-pin ang isang item at i-drag para baguhin ang pagkakasunod-sunod. Pagbukas mo ulit ng PythonIDE, makakapagpatuloy ka kung saan ka huminto."
+            },
+            "az": {
+              "title": "Yenilənmiş yan panel",
+              "detail": "Yerli fayllar, iCloud, kompüterlər, serverlər və tez-tez istifadə etdiyiniz alətlər bir paneldədir. Elementi yuxarıda bərkitmək üçün basıb saxlayın, sıralamanı dəyişmək üçün sürüşdürün. PythonIDE-ni yenidən açdıqda qaldığınız yerdən davam edin."
+            },
+            "uz": {
+              "title": "Yangilangan yon panel",
+              "detail": "Mahalliy fayllar, iCloud, kompyuterlar, serverlar va ko‘p ishlatadigan vositalaringiz bitta panelga jamlandi. Kerakli bandni tepaga mahkamlash uchun bosib turing, tartibini o‘zgartirish uchun sudrang. PythonIDE’ni yana ochganingizda to‘xtagan joyingizdan davom etasiz."
+            },
+            "ky": {
+              "title": "Жаңыртылган каптал панель",
+              "detail": "Түзмөктөгү файлдар, iCloud, компьютерлер, серверлер жана көп колдонулган куралдар бир жерге топтолду. Керектүү нерсени жогоруга бекитүү үчүн басып туруңуз, иретин өзгөртүү үчүн сүйрөңүз. PythonIDE’ни кайра ачканда токтогон жериңизден улантасыз."
+            },
+            "cs": {
+              "title": "Nový postranní panel",
+              "detail": "Místní soubory, iCloud, počítače, servery a oblíbené nástroje najdete na jednom místě. Podržením položku připnete a přetažením změníte pořadí. Po opětovném otevření PythonIDE můžete navázat tam, kde jste skončili."
+            },
+            "ro": {
+              "title": "Bară laterală reproiectată",
+              "detail": "Fișierele locale, iCloud, computerele, serverele și instrumentele preferate se află acum într-un singur loc. Ține apăsat pentru a fixa un element și trage pentru a-l reordona. Când redeschizi PythonIDE, poți continua de unde ai rămas."
+            },
+            "sk": {
+              "title": "Nový postranný panel",
+              "detail": "Lokálne súbory, iCloud, počítače, servery a obľúbené nástroje nájdete na jednom mieste. Podržaním položku pripnete a potiahnutím ju presuniete. Keď znova otvoríte PythonIDE, môžete pokračovať tam, kde ste skončili."
+            },
+            "km": {
+              "title": "របារចំហៀងថ្មី",
+              "detail": "ឯកសារលើឧបករណ៍ iCloud កុំព្យូទ័រ ម៉ាស៊ីនមេ និងឧបករណ៍ដែលអ្នកប្រើញឹកញាប់ ស្ថិតក្នុងរបារចំហៀងតែមួយ។ ចុចឱ្យជាប់ដើម្បីខ្ទាស់ធាតុទៅខាងលើ ហើយអូសដើម្បីប្ដូរលំដាប់។ ពេលបើក PythonIDE ម្ដងទៀត អ្នកអាចបន្តពីកន្លែងដែលបានឈប់។"
+            },
+            "hy": {
+              "title": "Նորացված կողային վահանակ",
+              "detail": "Սարքի ֆայլերը, iCloud-ը, համակարգիչները, սերվերներն ու հաճախ օգտագործվող գործիքները մեկ վահանակում են։ Սեղմած պահեք տարրը՝ վերևում ամրացնելու համար, կամ քաշեք՝ հերթականությունը փոխելու համար։ PythonIDE-ն կրկին բացելիս կշարունակեք ընդհատված տեղից։"
+            },
+            "el": {
+              "title": "Νέα πλευρική στήλη",
+              "detail": "Τα τοπικά αρχεία, το iCloud, οι υπολογιστές, οι διακομιστές και τα αγαπημένα σας εργαλεία βρίσκονται μαζί. Πατήστε παρατεταμένα για καρφίτσωμα ή σύρετε για αναδιάταξη. Ανοίξτε ξανά το PythonIDE και συνεχίστε από εκεί που σταματήσατε."
+            },
+            "hu": {
+              "title": "Áttervezett oldalsáv",
+              "detail": "A helyi fájlok, az iCloud, a számítógépek, a szerverek és a gyakori eszközök egy helyre kerültek. Hosszan megérintve rögzíthetsz elemeket, húzással rendezheted őket. A PythonIDE következő megnyitásakor onnan folytathatod, ahol abbahagytad."
+            },
+            "fi": {
+              "title": "Uudistettu sivupalkki",
+              "detail": "Paikalliset tiedostot, iCloud, tietokoneet, palvelimet ja tutut työkalut löytyvät samasta sivupalkista. Kiinnitä kohde pitkällä painalluksella ja vaihda järjestystä vetämällä. Kun avaat PythonIDEn uudelleen, jatka siitä, mihin jäit."
+            },
+            "da": {
+              "title": "Ny indholdsoversigt",
+              "detail": "Lokale arkiver, iCloud, computere, servere og dine foretrukne værktøjer er samlet ét sted. Hold fingeren på et emne for at fastgøre det, og træk for at ændre rækkefølgen. Næste gang du åbner PythonIDE, kan du fortsætte, hvor du slap."
+            },
+            "ar": {
+              "title": "شريط جانبي بتصميم جديد",
+              "detail": "تجد الآن الملفات المحلية وiCloud وأجهزة الكمبيوتر والخوادم وأدواتك المفضلة في شريط جانبي واحد. اضغط مطولًا على أي عنصر لتثبيته واسحبه لتغيير ترتيبه. عند فتح PythonIDE مجددًا، يمكنك المتابعة من حيث توقفت."
+            }
+          }
+        },
+        {
+          "id": "v200PadNavigation",
+          "localizations": {
+            "en": {
+              "title": "Designed for iPad",
+              "detail": "One sidebar adapts to what you’re doing. Browse the file tree as you code, switch conversations in Agent or change servers in SSH. Collapse it for more room to code and bring it back whenever you need it."
+            },
+            "es": {
+              "title": "Un diseño pensado para el iPad",
+              "detail": "La misma barra lateral muestra el árbol de archivos al programar, las conversaciones en Agent y los servidores en SSH. Ábrela cuando la necesites u ocúltala para dejar más espacio al código."
+            },
+            "pt-BR": {
+              "title": "Pensado para o iPad",
+              "detail": "Use a mesma barra lateral para navegar na árvore de arquivos, trocar de conversa no Agent e alternar entre servidores SSH. Recolha a barra para ter mais espaço para o código e abra quando quiser."
+            },
+            "de": {
+              "title": "Für das iPad neu gestaltet",
+              "detail": "Dieselbe Seitenleiste zeigt beim Programmieren den Dateibaum, in Agent deine Unterhaltungen und in SSH deine Server. Blende sie bei Bedarf ein oder schaffe mehr Platz für den Code."
+            },
+            "fr": {
+              "title": "Une interface pensée pour l’iPad",
+              "detail": "La même barre latérale affiche l’arborescence des fichiers quand vous codez, les conversations dans Agent et les serveurs dans SSH. Masquez-la pour laisser plus de place au code et rouvrez-la à tout moment."
+            },
+            "zh-Hans": {
+              "title": "为 iPad 重新设计",
+              "detail": "一个侧边栏，随使用场景自然切换。编写代码时浏览文件树，与 Agent 对话时切换会话，管理 SSH 时切换服务器。随时展开，随时收起，为代码留出更多空间。"
+            },
+            "zh-Hant": {
+              "title": "為 iPad 重新設計",
+              "detail": "側邊欄會隨著你手邊的工作切換。寫程式時瀏覽檔案樹，與 Agent 對話時切換對話，管理 SSH 時切換伺服器。隨時展開或收合，為程式碼留出更多空間。"
+            },
+            "ja": {
+              "title": "iPad に合わせた新しいデザイン",
+              "detail": "コードを書くときはファイルツリー、Agent では会話、SSH ではサーバを同じサイドバーで切り替えられます。いつでも開閉でき、コードを広く表示できます。"
+            },
+            "ko": {
+              "title": "iPad에 맞춘 디자인",
+              "detail": "코드를 쓸 때는 파일 트리를 탐색하고, Agent에서는 대화를, SSH에서는 서버를 전환하세요. 사이드바 하나로 모두 가능하며, 언제든 접어서 코드 공간을 넓힐 수 있습니다."
+            },
+            "ru": {
+              "title": "Новый дизайн для iPad",
+              "detail": "Боковая панель меняется в зависимости от задачи. В редакторе можно просматривать дерево файлов, в Agent переключаться между беседами, а в SSH выбирать серверы. Панель легко скрыть, чтобы освободить место для кода."
+            },
+            "vi": {
+              "title": "Thiết kế dành cho iPad",
+              "detail": "Duyệt cây tệp khi viết mã, đổi cuộc trò chuyện trong Agent hay chuyển máy chủ SSH ngay trên cùng một thanh bên. Thu gọn để có thêm chỗ viết mã và mở lại khi cần."
+            },
+            "id": {
+              "title": "Dirancang untuk iPad",
+              "detail": "Gunakan bar samping yang sama untuk menelusuri struktur file saat menulis kode, berganti percakapan di Agent, atau berganti server SSH. Tutup untuk memperluas ruang menulis kode dan buka lagi kapan saja."
+            },
+            "it": {
+              "title": "Ripensato per iPad",
+              "detail": "La stessa barra laterale mostra l’albero dei file mentre scrivi codice, le conversazioni in Agent e i server in SSH. Chiudila per dare più spazio al codice e riaprila quando vuoi."
+            },
+            "th": {
+              "title": "ออกแบบใหม่สำหรับ iPad",
+              "detail": "ใช้แถบด้านข้างเดียวกันเพื่อดูโครงสร้างไฟล์ขณะเขียนโค้ด สลับบทสนทนาใน Agent หรือเปลี่ยนเซิร์ฟเวอร์ SSH พับเก็บได้ทุกเมื่อเพื่อเพิ่มพื้นที่เขียนโค้ด"
+            },
+            "pl": {
+              "title": "Z myślą o iPadzie",
+              "detail": "Na tym samym pasku przeglądaj drzewo plików w edytorze, przełączaj rozmowy w Agent i zmieniaj serwery SSH. Schowaj pasek, by mieć więcej miejsca na kod, i przywróć go w dowolnej chwili."
+            },
+            "tr": {
+              "title": "iPad için yenilendi",
+              "detail": "Kod yazarken dosya ağacına göz atın, Agent’ta sohbetler veya SSH’de sunucular arasında geçiş yapın. Tüm bunlar için aynı kenar çubuğunu kullanın ve koda daha fazla yer açmak için dilediğinizde gizleyin."
+            },
+            "uk": {
+              "title": "Новий дизайн для iPad",
+              "detail": "Під час роботи з кодом переглядайте дерево файлів, в Agent переходьте між розмовами, а в SSH змінюйте сервери на одній бічній панелі. Приховайте її, щоб звільнити місце для коду, і відкрийте, коли потрібно."
+            },
+            "nl": {
+              "title": "Opnieuw ontworpen voor iPad",
+              "detail": "Dezelfde zijbalk toont de bestandsstructuur in de editor, gesprekken in Agent en servers in SSH. Klap de balk in voor meer ruimte voor je code en open hem weer wanneer je wilt."
+            },
+            "sv": {
+              "title": "Utformat för iPad",
+              "detail": "Bläddra i filträdet när du skriver kod, växla mellan samtal i Agent och byt server i SSH i samma sidofält. Dölj det för att få mer plats för koden och öppna det igen när du vill."
+            },
+            "ms": {
+              "title": "Direka semula untuk iPad",
+              "detail": "Layari pepohon fail semasa menulis kod, tukar perbualan dalam Agent atau tukar pelayan SSH pada bar sisi yang sama. Sembunyikannya untuk meluaskan ruang menulis kod dan buka semula apabila perlu."
+            },
+            "hi": {
+              "title": "iPad के लिए नया डिज़ाइन",
+              "detail": "एक ही साइडबार में कोड लिखते समय फ़ाइल ट्री देखें, Agent में बातचीत बदलें या SSH में दूसरा सर्वर चुनें। कोड के लिए ज़्यादा जगह चाहिए तो साइडबार छिपाएँ और ज़रूरत पर फिर खोलें।"
+            },
+            "kk": {
+              "title": "iPad үшін ыңғайлырақ",
+              "detail": "Бүйірлік тақтада код жазғанда файлдар ағашын шолуға, Agent ішінде чаттарды, ал SSH ішінде серверлерді ауыстыруға болады. Кодқа көбірек орын керек болса, тақтаны жасырып, кейін қайта ашыңыз."
+            },
+            "fil": {
+              "title": "Idinisenyo para sa iPad",
+              "detail": "Sa iisang sidebar, puwede mong tingnan ang mga file at folder habang nagsusulat ng code, lumipat ng usapan sa Agent, o pumili ng ibang server sa SSH. Itago ito para lumuwag ang espasyo para sa code at buksan ulit kung kailangan."
+            },
+            "az": {
+              "title": "iPad üçün yeni dizayn",
+              "detail": "Eyni yan paneldə kod yazarkən fayl ağacına baxın, Agent-də söhbətlər, SSH-də isə serverlər arasında keçid edin. Koda daha çox yer ayırmaq üçün paneli gizlədin, lazım olanda yenidən açın."
+            },
+            "uz": {
+              "title": "iPad uchun yangi dizayn",
+              "detail": "Bitta yon panelda kod yozayotganda fayllar daraxtini ko‘ring, Agent’da suhbatlar, SSH’da esa serverlar orasida almashing. Kod uchun kengroq joy kerak bo‘lsa, panelni yig‘ib qo‘ying va istalgan payt qayta oching."
+            },
+            "ky": {
+              "title": "iPad үчүн жаңы көрүнүш",
+              "detail": "Бир эле каптал панелден код жазганда файлдар дарагын көрүп, Agent’те маектерди, SSH’та серверлерди алмаштыра аласыз. Кодго көбүрөөк орун керек болсо, панелди жаап, каалаган убакта кайра ачыңыз."
+            },
+            "cs": {
+              "title": "Navrženo pro iPad",
+              "detail": "Na stejném panelu můžete při psaní kódu procházet strom souborů, v Agentu přepínat konverzace a v SSH měnit servery. Panel kdykoli skryjete, abyste měli víc místa na kód."
+            },
+            "ro": {
+              "title": "Regândit pentru iPad",
+              "detail": "Aceeași bară laterală îți arată arborele de fișiere în editor, conversațiile în Agent și serverele în SSH. Ascunde-o când ai nevoie de mai mult spațiu pentru cod și redeschide-o oricând."
+            },
+            "sk": {
+              "title": "Navrhnuté pre iPad",
+              "detail": "Na jednom paneli prechádzajte strom súborov pri písaní kódu, prepínajte konverzácie v Agentovi alebo meňte servery SSH. Panel kedykoľvek skryte a získajte viac miesta na kód."
+            },
+            "km": {
+              "title": "រចនាឡើងសម្រាប់ iPad",
+              "detail": "ប្រើរបារចំហៀងតែមួយដើម្បីមើលរចនាសម្ព័ន្ធឯកសារពេលសរសេរកូដ ប្ដូរការសន្ទនាក្នុង Agent ឬប្ដូរម៉ាស៊ីនមេក្នុង SSH។ លាក់របារនេះដើម្បីទុកកន្លែងសម្រាប់កូដ ហើយបើកវិញពេលត្រូវការ។"
+            },
+            "hy": {
+              "title": "Հարմարեցված է iPad-ին",
+              "detail": "Նույն կողային վահանակում կոդ գրելիս դիտեք ֆայլերի ծառը, Agent-ում անցեք մի զրույցից մյուսը, իսկ SSH-ում փոխեք սերվերը։ Ծալեք վահանակը՝ կոդին ավելի շատ տեղ հատկացնելու համար, և բացեք այն, երբ պետք լինի։"
+            },
+            "el": {
+              "title": "Σχεδιασμένο για iPad",
+              "detail": "Στην ίδια πλευρική στήλη βλέπετε το δέντρο αρχείων στον επεξεργαστή, αλλάζετε συνομιλίες στο Agent και επιλέγετε διακομιστές SSH. Κρύψτε τη για περισσότερο χώρο και εμφανίστε τη όποτε θέλετε."
+            },
+            "hu": {
+              "title": "iPadre tervezve",
+              "detail": "Ugyanabban az oldalsávban böngészheted a fájlfát a szerkesztőben, válthatsz az Agent beszélgetései és az SSH-szerverek között. Bármikor összecsukhatod, ha több hely kell a kódnak."
+            },
+            "fi": {
+              "title": "Suunniteltu iPadille",
+              "detail": "Samassa sivupalkissa selaat tiedostopuuta koodatessasi, vaihdat keskustelua Agentissa tai valitset SSH-palvelimen. Piilota palkki, kun haluat lisää tilaa koodille, ja avaa se taas tarvittaessa."
+            },
+            "da": {
+              "title": "Udviklet til iPad",
+              "detail": "Brug den samme indholdsoversigt til at gennemse filtræet, skifte samtale i Agent eller vælge en anden SSH-server. Skjul den for at få mere plads til kode, og åbn den igen efter behov."
+            },
+            "ar": {
+              "title": "تصميم مخصص لجهاز iPad",
+              "detail": "يتكيف الشريط الجانبي مع عملك. تصفّح شجرة الملفات أثناء البرمجة، وتنقّل بين المحادثات في Agent أو بين الخوادم في SSH. أخفِ الشريط لتوسيع مساحة الكتابة وأظهره متى احتجت إليه."
+            }
+          }
+        },
+        {
+          "id": "v200AgentConversations",
+          "localizations": {
+            "en": {
+              "title": "Give Agent your project context",
+              "detail": "Search past conversations and pin the ones you want to keep handy. Choose an environment and project just above the message field so Agent knows what you’re working on when you pick up a task."
+            },
+            "es": {
+              "title": "Agent se centra en tu proyecto",
+              "detail": "Busca conversaciones anteriores y fija las importantes. Elige el entorno y el proyecto encima del campo de mensaje para que Agent entienda mejor el contexto al retomar una tarea."
+            },
+            "pt-BR": {
+              "title": "Agent com foco no projeto",
+              "detail": "Pesquise conversas anteriores e fixe as mais importantes. Selecione o ambiente e o projeto logo acima do campo de mensagem para dar contexto ao Agent e retomar suas tarefas."
+            },
+            "de": {
+              "title": "Agent kennt dein Projekt",
+              "detail": "Durchsuche frühere Unterhaltungen und hefte wichtige an. Wähle Umgebung und Projekt direkt über dem Eingabefeld, damit Agent beim Fortsetzen einer Aufgabe den passenden Kontext hat."
+            },
+            "fr": {
+              "title": "Agent au cœur de votre projet",
+              "detail": "Recherchez d’anciennes conversations et épinglez les plus utiles. Choisissez votre environnement et votre projet au-dessus du champ de saisie pour donner à Agent le contexte nécessaire à la reprise de votre travail."
+            },
+            "zh-Hans": {
+              "title": "更专注于项目的 Agent",
+              "detail": "全新的会话管理体验，支持搜索历史会话、置顶重要对话。现在还可以直接在输入框上方选择工作环境和项目，让 Agent 更好地理解你正在处理的内容，随时继续未完成的工作。"
+            },
+            "zh-Hant": {
+              "title": "更專注於專案的 Agent",
+              "detail": "現在可以搜尋過去的對話、置頂重要對話，也能直接在輸入框上方選擇工作環境和專案，讓 Agent 更了解你正在處理的內容，隨時接續未完成的工作。"
+            },
+            "ja": {
+              "title": "プロジェクトに寄り添う Agent",
+              "detail": "過去の会話を検索し、大切な会話をピン留めできます。入力欄の上で作業環境とプロジェクトを選ぶと、Agent が作業内容を把握しやすくなり、中断したタスクもスムーズに再開できます。"
+            },
+            "ko": {
+              "title": "프로젝트에 집중하는 Agent",
+              "detail": "이전 대화를 검색하고 중요한 대화를 고정하세요. 입력란 바로 위에서 작업 환경과 프로젝트를 선택하면 Agent가 작업 내용을 더 잘 파악해 중단한 작업을 이어가기 편합니다."
+            },
+            "ru": {
+              "title": "Agent с учётом контекста проекта",
+              "detail": "Ищите прошлые беседы и закрепляйте важные. Выберите окружение и проект над полем ввода, чтобы Agent лучше понимал задачу и помог продолжить начатое."
+            },
+            "vi": {
+              "title": "Agent tập trung vào dự án",
+              "detail": "Tìm lại và ghim các cuộc trò chuyện quan trọng. Chọn môi trường và dự án ngay trên ô nhập để Agent hiểu rõ hơn công việc bạn muốn tiếp tục."
+            },
+            "id": {
+              "title": "Agent memahami konteks proyek",
+              "detail": "Cari percakapan lama dan sematkan yang penting. Pilih lingkungan dan proyek tepat di atas kolom pesan agar Agent memahami konteks saat Anda melanjutkan pekerjaan."
+            },
+            "it": {
+              "title": "Agent si concentra sul tuo progetto",
+              "detail": "Cerca nelle conversazioni passate e fissa quelle importanti. Scegli ambiente e progetto sopra il campo del messaggio per dare ad Agent il contesto giusto quando riprendi un’attività."
+            },
+            "th": {
+              "title": "Agent ที่เข้าใจโปรเจกต์ของคุณ",
+              "detail": "ค้นหาบทสนทนาเก่าและปักหมุดเรื่องสำคัญ เลือกสภาพแวดล้อมและโปรเจกต์เหนือช่องข้อความได้โดยตรง เพื่อให้ Agent เข้าใจบริบทเมื่อคุณกลับมาทำงานต่อ"
+            },
+            "pl": {
+              "title": "Agent w kontekście projektu",
+              "detail": "Wyszukuj wcześniejsze rozmowy i przypinaj ważne wątki. Wybierz środowisko i projekt nad polem wiadomości, aby Agent lepiej rozumiał zadanie, do którego wracasz."
+            },
+            "tr": {
+              "title": "Projenize odaklanan Agent",
+              "detail": "Geçmiş sohbetlerde arama yapın ve önemli olanları sabitleyin. Agent’ın üzerinde çalıştığınız işi daha iyi anlaması için mesaj alanının hemen üstünden ortamı ve projeyi seçin."
+            },
+            "uk": {
+              "title": "Agent у контексті проєкту",
+              "detail": "Шукайте минулі розмови та закріплюйте важливі. Виберіть середовище й проєкт над полем введення, щоб Agent краще розумів завдання й допоміг продовжити роботу."
+            },
+            "nl": {
+              "title": "Agent krijgt meer projectcontext",
+              "detail": "Doorzoek oude gesprekken en zet belangrijke gesprekken vast. Kies de omgeving en het project boven het berichtveld, zodat Agent beter begrijpt waaraan je verder wilt werken."
+            },
+            "sv": {
+              "title": "Agent med fokus på projektet",
+              "detail": "Sök i tidigare samtal och fäst de viktiga. Välj miljö och projekt ovanför meddelandefältet så får Agent rätt sammanhang när du återupptar arbetet."
+            },
+            "ms": {
+              "title": "Agent yang memahami projek anda",
+              "detail": "Cari perbualan lama dan sematkan yang penting. Pilih persekitaran dan projek di atas medan mesej supaya Agent memahami konteks semasa anda menyambung tugas."
+            },
+            "hi": {
+              "title": "आपके प्रोजेक्ट पर केंद्रित Agent",
+              "detail": "पुरानी बातचीत खोजें और ज़रूरी चैट पिन करें। मैसेज बॉक्स के ऊपर एनवायरनमेंट और प्रोजेक्ट चुनें ताकि काम दोबारा शुरू करते समय Agent को उसका संदर्भ मिल सके।"
+            },
+            "kk": {
+              "title": "Agent пен жобаларыңыз",
+              "detail": "Бұрынғы чаттарды іздеп, маңыздыларын жоғарыға бекітіңіз. Хабар енгізу өрісінің үстінен ортаны және жобаны таңдасаңыз, Agent қай жұмысты жалғастырғыңыз келетінін жақсырақ түсінеді."
+            },
+            "fil": {
+              "title": "Mas alam ng Agent ang proyekto mo",
+              "detail": "Maghanap sa mga nakaraang usapan at i-pin ang mahahalaga. Piliin ang environment at proyekto sa itaas ng kahon ng mensahe para alam ng Agent kung ano ang ginagawa mo pagbalik mo."
+            },
+            "az": {
+              "title": "Agent layihənizi daha yaxşı anlayır",
+              "detail": "Əvvəlki söhbətləri axtarın və vacib olanları yuxarıda bərkidin. Mesaj sahəsinin üstündən mühiti və layihəni seçin ki, Agent işə qayıtdıqda nə üzərində işlədiyinizi bilsin."
+            },
+            "uz": {
+              "title": "Agent loyihangizni yaxshiroq tushunadi",
+              "detail": "Avvalgi suhbatlarni qidiring va muhimlarini tepaga mahkamlang. Xabar yozish maydonining tepasidan muhit va loyihani tanlasangiz, ishni davom ettirganingizda Agent nima ustida ishlayotganingizni biladi."
+            },
+            "ky": {
+              "title": "Agent долбооруңузду жакшыраак түшүнөт",
+              "detail": "Мурунку маектерди издеп, маанилүүлөрүн жогоруга бекитиңиз. Билдирүү талаасынын үстүнөн чөйрө менен долбоорду тандаңыз. Ошондо ишти улантканыңызда Agent эмне менен алек экениңизди билет."
+            },
+            "cs": {
+              "title": "Agent zná kontext projektu",
+              "detail": "Vyhledávejte ve starších konverzacích a připněte si důležité. Nad polem zprávy vyberte prostředí a projekt, aby Agent při návratu k rozdělané práci lépe chápal souvislosti."
+            },
+            "ro": {
+              "title": "Agent înțelege contextul proiectului",
+              "detail": "Caută conversațiile vechi și fixează-le pe cele importante. Alege mediul și proiectul deasupra câmpului de mesaj pentru ca Agent să înțeleagă mai bine sarcina pe care o reiei."
+            },
+            "sk": {
+              "title": "Agent pozná kontext projektu",
+              "detail": "Vyhľadajte staršie konverzácie a pripnite tie dôležité. Nad poľom správy vyberte prostredie a projekt, aby Agent lepšie rozumel úlohe, ku ktorej sa vraciate."
+            },
+            "km": {
+              "title": "Agent យល់ពីគម្រោងរបស់អ្នកកាន់តែច្បាស់",
+              "detail": "ស្វែងរកការសន្ទនាពីមុន និងខ្ទាស់ការសន្ទនាសំខាន់ៗ។ ជ្រើសរើសបរិស្ថាន និងគម្រោងនៅខាងលើប្រអប់សរសេរសារ ដើម្បីឱ្យ Agent ដឹងថាអ្នកកំពុងធ្វើអ្វី នៅពេលអ្នកត្រឡប់មកបន្តការងារ។"
+            },
+            "hy": {
+              "title": "Agent-ն ավելի լավ է հասկանում ձեր նախագիծը",
+              "detail": "Որոնեք նախկին զրույցները և ամրացրեք կարևորները։ Հաղորդագրության դաշտի վերևում ընտրեք միջավայրն ու նախագիծը, որպեսզի աշխատանքին վերադառնալիս Agent-ն իմանա՝ ինչի վրա եք աշխատում։"
+            },
+            "el": {
+              "title": "Το Agent εστιάζει στο έργο σας",
+              "detail": "Αναζητήστε παλιές συνομιλίες και καρφιτσώστε τις σημαντικές. Επιλέξτε περιβάλλον και έργο πάνω από το πεδίο μηνύματος, ώστε το Agent να κατανοεί καλύτερα την εργασία που συνεχίζετε."
+            },
+            "hu": {
+              "title": "A projektedre figyelő Agent",
+              "detail": "Kereshetsz a korábbi beszélgetésekben, és rögzítheted a fontosakat. Válaszd ki a környezetet és a projektet az üzenetmező felett, hogy az Agent jobban értse a folytatni kívánt feladatot."
+            },
+            "fi": {
+              "title": "Agent keskittyy projektiisi",
+              "detail": "Etsi aiempia keskusteluja ja kiinnitä tärkeimmät. Valitse ympäristö ja projekti viestikentän yläpuolelta, jotta Agent ymmärtää paremmin tehtävää, jota jatkat."
+            },
+            "da": {
+              "title": "Agent med fokus på projektet",
+              "detail": "Søg i tidligere samtaler, og fastgør de vigtigste. Vælg miljø og projekt lige over beskedfeltet, så Agent har den rette kontekst, når du genoptager en opgave."
+            },
+            "ar": {
+              "title": "مشروعك في صميم محادثات Agent",
+              "detail": "ابحث في المحادثات السابقة وثبّت ما يهمك منها. اختر بيئة العمل والمشروع من أعلى حقل الرسالة مباشرةً ليتمكن Agent من فهم سياق عملك ومساعدتك على إكمال ما بدأته."
+            }
+          }
+        },
+        {
+          "id": "v200DailyImprovements",
+          "localizations": {
+            "en": {
+              "title": "More to explore",
+              "detail": "We’ve redesigned SSH management, improved Git diffs and file search, and added photo and video imports from your library. Files open faster and switching views feels smoother. With Arabic now available, you can choose from 36 languages right in the app."
+            },
+            "es": {
+              "title": "Más detalles por descubrir",
+              "detail": "Renovamos la gestión de SSH y mejoramos la vista de diferencias de Git y la búsqueda de archivos. Importa fotos y vídeos directamente de tu fototeca. Los archivos se abren más rápido y las transiciones son más fluidas. Con el árabe, ya puedes elegir entre 36 idiomas en la app."
+            },
+            "pt-BR": {
+              "title": "Mais novidades",
+              "detail": "Renovamos o gerenciamento de SSH e melhoramos a visualização de diferenças no Git e a busca de arquivos. Importe fotos e vídeos da fototeca. Os arquivos abrem mais rápido e a navegação ficou mais fluida. Com o árabe, já são 36 idiomas disponíveis no app."
+            },
+            "de": {
+              "title": "Weitere Verbesserungen",
+              "detail": "Wir haben die SSH-Verwaltung überarbeitet und die Git-Diff-Ansicht sowie die Dateisuche verbessert. Importiere Fotos und Videos direkt aus deiner Mediathek. Dateien öffnen sich schneller, Ansichtswechsel sind flüssiger. Mit Arabisch stehen jetzt 36 Sprachen direkt in der App zur Wahl."
+            },
+            "fr": {
+              "title": "D’autres nouveautés à découvrir",
+              "detail": "Nous avons revu la gestion SSH et amélioré la comparaison des modifications Git et la recherche de fichiers. Importez photos et vidéos depuis votre photothèque. Les fichiers s’ouvrent plus vite et la navigation est plus fluide. Avec l’arabe, 36 langues sont disponibles dans l’app."
+            },
+            "zh-Hans": {
+              "title": "更多值得发现的细节",
+              "detail": "重新设计了 SSH 管理，增强了 Git 差异查看与文件搜索，支持从相册直接导入照片和视频。进一步提升了文件打开速度和页面切换的流畅度，新增阿拉伯语，并支持在应用内自由切换 36 种界面语言。"
+            },
+            "zh-Hant": {
+              "title": "更多值得發現的細節",
+              "detail": "重新設計 SSH 管理，改進 Git 差異檢視和檔案搜尋，還能直接從相簿匯入照片和影片。開啟檔案更快，切換頁面更流暢。新增阿拉伯文，可在 App 內自由切換 36 種介面語言。"
+            },
+            "ja": {
+              "title": "細部もさらに使いやすく",
+              "detail": "SSH 管理を一新し、Git の差分表示とファイル検索を改善しました。写真やビデオをライブラリから直接読み込めます。ファイルを開くのが速くなり、画面の切り替えも滑らかになりました。アラビア語が加わり、アプリ内で 36 言語から選べます。"
+            },
+            "ko": {
+              "title": "더 편리해진 기능",
+              "detail": "SSH 관리를 새로 디자인하고 Git 변경 사항 보기와 파일 검색을 개선했습니다. 사진 보관함에서 사진과 비디오를 바로 가져올 수 있습니다. 파일은 더 빨리 열리고 화면 전환은 더 부드러워졌습니다. 아랍어가 추가되어 앱에서 36개 언어를 선택할 수 있습니다."
+            },
+            "ru": {
+              "title": "Другие улучшения",
+              "detail": "Мы обновили управление SSH, улучшили просмотр изменений в Git и поиск файлов. Фото и видео можно импортировать из медиатеки. Файлы открываются быстрее, а переходы стали плавнее. С добавлением арабского в приложении доступно 36 языков."
+            },
+            "vi": {
+              "title": "Những cải tiến khác",
+              "detail": "Giao diện quản lý SSH được thiết kế lại, chế độ xem thay đổi Git và tìm tệp được cải tiến. Nhập ảnh và video trực tiếp từ thư viện. Tệp mở nhanh hơn và chuyển trang mượt hơn. Ứng dụng nay có 36 ngôn ngữ, bao gồm tiếng Ả Rập."
+            },
+            "id": {
+              "title": "Penyempurnaan lainnya",
+              "detail": "Kami memperbarui pengelolaan SSH serta meningkatkan tampilan perbedaan Git dan pencarian file. Impor foto dan video dari galeri. File terbuka lebih cepat dan perpindahan layar lebih mulus. Dengan tambahan bahasa Arab, kini ada 36 pilihan bahasa di aplikasi."
+            },
+            "it": {
+              "title": "Altre novità da scoprire",
+              "detail": "Abbiamo ridisegnato la gestione SSH e migliorato la vista delle differenze Git e la ricerca dei file. Importa foto e video dalla libreria. I file si aprono più velocemente e la navigazione è più fluida. Con l’arabo, ora puoi scegliere fra 36 lingue nell’app."
+            },
+            "th": {
+              "title": "รายละเอียดอื่น ๆ ที่น่าสนใจ",
+              "detail": "ออกแบบการจัดการ SSH ใหม่ ปรับปรุงมุมมองผลต่างใน Git และการค้นหาไฟล์ นำเข้ารูปภาพและวิดีโอจากคลังได้โดยตรง เปิดไฟล์เร็วขึ้นและเปลี่ยนหน้าลื่นไหลขึ้น เพิ่มภาษาอาหรับ รวมเป็น 36 ภาษาที่เลือกได้ในแอป"
+            },
+            "pl": {
+              "title": "Pozostałe ulepszenia",
+              "detail": "Odświeżyliśmy zarządzanie SSH oraz usprawniliśmy widok różnic w Git i wyszukiwanie plików. Możesz importować zdjęcia i filmy z biblioteki. Pliki otwierają się szybciej, a przejścia są płynniejsze. Po dodaniu arabskiego w aplikacji masz do wyboru 36 języków."
+            },
+            "tr": {
+              "title": "Diğer yenilikler",
+              "detail": "SSH yönetimini yeniledik, Git fark görünümünü ve dosya aramayı iyileştirdik. Arşivinizden fotoğraf ve video aktarabilirsiniz. Dosyalar daha hızlı açılıyor, geçişler daha akıcı. Arapçanın eklenmesiyle uygulamada 36 dil arasından seçim yapabilirsiniz."
+            },
+            "uk": {
+              "title": "Інші поліпшення",
+              "detail": "Ми оновили керування SSH, поліпшили перегляд змін Git і пошук файлів. Імпортуйте фото та відео з медіатеки. Файли відкриваються швидше, а переходи стали плавнішими. З появою арабської у застосунку можна вибрати одну з 36 мов."
+            },
+            "nl": {
+              "title": "Meer om te ontdekken",
+              "detail": "We hebben SSH-beheer vernieuwd en de weergave van Git-verschillen en het zoeken naar bestanden verbeterd. Importeer foto’s en video’s uit je bibliotheek. Bestanden openen sneller en je wisselt soepeler van scherm. Met Arabisch erbij kun je in de app uit 36 talen kiezen."
+            },
+            "sv": {
+              "title": "Fler nyheter",
+              "detail": "Vi har gjort om SSH-hanteringen och förbättrat Git-diffar och filsökning. Importera bilder och videor direkt från bildbiblioteket. Filer öppnas snabbare och vybyten är smidigare. Med arabiska kan du nu välja mellan 36 språk i appen."
+            },
+            "ms": {
+              "title": "Penambahbaikan lain",
+              "detail": "Kami mereka bentuk semula pengurusan SSH serta menambah baik paparan perbezaan Git dan carian fail. Import foto dan video daripada pustaka. Fail dibuka lebih cepat dan peralihan lebih lancar. Dengan tambahan bahasa Arab, anda boleh memilih 36 bahasa dalam app."
+            },
+            "hi": {
+              "title": "और भी सुधार",
+              "detail": "SSH प्रबंधन को नया रूप दिया गया है। Git के बदलाव देखना और फ़ाइलें खोजना आसान हुआ है। लाइब्रेरी से सीधे फ़ोटो और वीडियो इंपोर्ट करें। फ़ाइलें जल्दी खुलती हैं और स्क्रीन बदलना ज़्यादा सहज है। अरबी के साथ अब ऐप में 36 भाषाएँ चुन सकते हैं।"
+            },
+            "kk": {
+              "title": "Басқа жаңалықтар",
+              "detail": "SSH басқаруын жаңарттық, Git өзгерістерін салыстыруды және файл іздеуді жақсарттық. Енді галереядан фото мен видео импорттай аласыз. Файлдар жылдамырақ ашылып, беттер бірқалыпты ауысады. Араб тілі қосылды. Қолданба ішінен 36 тілдің бірін таңдай аласыз."
+            },
+            "fil": {
+              "title": "Iba pang pagbabago",
+              "detail": "Binago namin ang pamamahala sa SSH at pinahusay ang paghahambing ng mga pagbabago sa Git at paghahanap ng file. Makakapag-import ka na ng mga larawan at video mula sa gallery. Mas mabilis nang magbukas ng file at mas maayos ang paglipat ng pahina. Kasama na ang Arabic sa 36 na wikang mapagpipilian sa app."
+            },
+            "az": {
+              "title": "Digər yeniliklər",
+              "detail": "SSH idarəetməsini yenilədik, Git-də dəyişikliklərin müqayisəsini və fayl axtarışını təkmilləşdirdik. Qalereyadan foto və video idxal edə bilərsiniz. Fayllar daha tez açılır, səhifələr arasında keçid daha rəvandır. Ərəb dili də daxil olmaqla 36 dili tətbiqin özündə seçə bilərsiniz."
+            },
+            "uz": {
+              "title": "Boshqa yangiliklar",
+              "detail": "SSH boshqaruvini yangiladik, Git’dagi o‘zgarishlarni solishtirish va fayl qidirishni yaxshiladik. Galereyadan rasm va video import qilishingiz mumkin. Fayllar tezroq ochiladi, sahifalar ravon almashadi. Arab tili qo‘shildi. Ilovaning o‘zida 36 tildan birini tanlay olasiz."
+            },
+            "ky": {
+              "title": "Башка жаңылыктар",
+              "detail": "SSH башкаруусун жаңыртып, Git’теги өзгөрүүлөрдү салыштырууну жана файл издөөнү жакшырттык. Эми галереядан сүрөттөр менен видеолорду импорттой аласыз. Файлдар тезирээк ачылып, барактар бир калыпта алмашат. Араб тили кошулду. Колдонмодон 36 тилдин бирин тандасаңыз болот."
+            },
+            "cs": {
+              "title": "Další novinky",
+              "detail": "Přepracovali jsme správu SSH, vylepšili zobrazení rozdílů v Gitu a hledání souborů. Fotky a videa můžete importovat přímo z knihovny. Soubory se otevírají rychleji a přechody jsou plynulejší. Včetně nové arabštiny máte v aplikaci na výběr 36 jazyků."
+            },
+            "ro": {
+              "title": "Alte îmbunătățiri",
+              "detail": "Am refăcut gestionarea SSH și am îmbunătățit afișarea diferențelor Git și căutarea fișierelor. Importă poze și videoclipuri din bibliotecă. Fișierele se deschid mai repede, iar tranzițiile sunt mai fluide. Cu araba, ai acum 36 de limbi la alegere în aplicație."
+            },
+            "sk": {
+              "title": "Ďalšie vylepšenia",
+              "detail": "Prepracovali sme správu SSH a vylepšili zobrazenie rozdielov v Gite aj hľadanie súborov. Fotky a videá môžete importovať priamo z knižnice. Súbory sa otvárajú rýchlejšie a prechody sú plynulejšie. S arabčinou je v apke k dispozícii 36 jazykov."
+            },
+            "km": {
+              "title": "ចំណុចថ្មីផ្សេងទៀត",
+              "detail": "យើងបានរៀបចំការគ្រប់គ្រង SSH ឡើងវិញ កែលម្អការប្រៀបធៀបការផ្លាស់ប្ដូរក្នុង Git និងការស្វែងរកឯកសារ។ ឥឡូវនេះ អ្នកអាចនាំចូលរូបថត និងវីដេអូពីបណ្ណាល័យរូបថត។ ឯកសារបើកបានលឿនជាងមុន ហើយការប្ដូរទំព័រកាន់តែរលូន។ យើងបានបន្ថែមភាសាអារ៉ាប់ ហើយអ្នកអាចជ្រើសរើសក្នុងចំណោម 36 ភាសានៅក្នុងកម្មវិធី។"
+            },
+            "hy": {
+              "title": "Այլ նորություններ",
+              "detail": "Վերափոխել ենք SSH-ի կառավարումը, բարելավել Git-ի փոփոխությունների համեմատությունն ու ֆայլերի որոնումը։ Այժմ կարող եք ձեր լուսադարանից ներմուծել լուսանկարներ և տեսանյութեր։ Ֆայլերն ավելի արագ են բացվում, էջերի անցումներն ավելի սահուն են։ Ավելացրել ենք արաբերենը։ Հավելվածում կարող եք ընտրել 36 լեզվից մեկը։"
+            },
+            "el": {
+              "title": "Περισσότερες βελτιώσεις",
+              "detail": "Ανανεώσαμε τη διαχείριση SSH και βελτιώσαμε την προβολή διαφορών Git και την αναζήτηση αρχείων. Εισαγάγετε φωτογραφίες και βίντεο από τη βιβλιοθήκη σας. Τα αρχεία ανοίγουν ταχύτερα και οι μεταβάσεις είναι πιο ομαλές. Με την προσθήκη των αραβικών επιλέγετε ανάμεσα σε 36 γλώσσες μέσα στην εφαρμογή."
+            },
+            "hu": {
+              "title": "További újdonságok",
+              "detail": "Megújult az SSH-kezelés, javult a Git-eltérések megjelenítése és a fájlkeresés. Közvetlenül importálhatsz képeket és videókat a fotókönyvtárból. A fájlok gyorsabban nyílnak meg, a nézetváltás gördülékenyebb. Az arabbal együtt már 36 nyelvből választhatsz az appban."
+            },
+            "fi": {
+              "title": "Muita parannuksia",
+              "detail": "Uudistimme SSH-hallinnan sekä paransimme Git-muutosten tarkastelua ja tiedostohakua. Tuo kuvia ja videoita suoraan kuvakirjastosta. Tiedostot avautuvat nopeammin ja siirtymät ovat sulavampia. Arabian myötä voit nyt valita sovelluksessa 36 kielestä."
+            },
+            "da": {
+              "title": "Flere forbedringer",
+              "detail": "Vi har fornyet SSH-administrationen og forbedret visningen af Git-forskelle og søgning efter arkiver. Importer billeder og videoer fra fotobiblioteket. Arkiver åbnes hurtigere, og skift mellem visninger er mere flydende. Med arabisk kan du nu vælge mellem 36 sprog i appen."
+            },
+            "ar": {
+              "title": "المزيد من التحسينات",
+              "detail": "أعدنا تصميم إدارة SSH وحسّنا عرض الفروق في Git والبحث عن الملفات. يمكنك الآن استيراد الصور والفيديوهات من مكتبة الصور مباشرةً. أصبح فتح الملفات أسرع والتنقل بين الشاشات أكثر سلاسة. ومع إضافة العربية، يمكنك الآن الاختيار من بين 36 لغة داخل التطبيق."
+            }
+          }
+        }
+      ]
+    },
+    {
       "version": "1.9.1",
       "highlights": [
         {
